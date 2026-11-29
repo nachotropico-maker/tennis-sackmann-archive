@@ -1,608 +1,116 @@
 {
  "matchs": [
   {
-   "id": "2026-11-28-sp1-betis-seville-rayo-vallecano",
-   "date": "2026-11-28",
-   "heure": "14:00",
-   "comp": "SP1",
-   "competition": "Liga",
-   "tour": "14e journée",
-   "dom": "Betis",
-   "ext": "Vallecano",
-   "dom_affiche": "Betis Séville",
-   "ext_affiche": "Rayo Vallecano",
-   "neutre": false,
-   "p1": 0.637,
-   "pN": 0.224,
-   "p2": 0.14,
-   "pronostic": "1",
-   "favori": "Betis Séville",
-   "double_chance": null,
-   "p_modele": {
-    "p1": 0.637,
-    "pN": 0.224,
-    "p2": 0.14
-   },
-   "proba_favori": 0.637,
-   "confiance": "Net favori",
-   "score_probable": "1-0",
-   "buts_dom": 1.92,
-   "buts_ext": 0.82,
-   "plus_2_5": 0.515,
-   "facteurs": {
-    "dom": {
-     "rang": 4,
-     "pts": 27,
-     "j": 13,
-     "v": 8,
-     "n": 3,
-     "d": 2,
-     "bp": 21,
-     "bc": 16,
-     "elo": 1817,
-     "elo_septembre": 1763,
-     "derniers": [
-      {
-       "date": "2026-11-24",
-       "comp": "UCL",
-       "adv": "Slovan Bratislava",
-       "lieu": "ext",
-       "score": "2-0",
-       "res": "V"
-      }
-     ],
-     "buts_par_match": 2.85,
-     "jours_repos": 4
-    },
-    "ext": {
-     "rang": 15,
-     "pts": 12,
-     "j": 12,
-     "v": 3,
-     "n": 3,
-     "d": 6,
-     "bp": 15,
-     "bc": 22,
-     "elo": 1667,
-     "elo_septembre": 1682,
-     "derniers": [],
-     "buts_par_match": 3.08
-    }
-   },
-   "raisons": [
-    "Écart d'Elo : Betis Séville 1817, Rayo Vallecano 1667 (150 pts en faveur de Betis Séville).",
-    "Avantage du terrain pour Betis Séville (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
-    "Betis Séville en forme depuis septembre (+54 pts d'Elo).",
-    "Classement : Betis Séville 4e (27 pts en 13 matchs), Rayo Vallecano 15e (12 pts en 12 matchs)."
-   ],
-   "lecture": "Victoire du Betis (64 %), score probable 1-0. Le Betis a 150 points d'Elo de plus, a gagné 5 de ses 6 matchs à domicile, et le Rayo n'a pas encore gagné à l'extérieur. Sans Ceballos ni Lo Celso, le Betis peut manquer d'idées : un nul serre (22 %) n'est pas exclu.",
-   "repere_sportradar": null,
-   "contexte": [
-    {
-     "equipe": "Betis Séville",
-     "type": "physique",
-     "fait": "Dani Ceballos (dos) n'est pas convoqué et Lo Celso (contusion au genou) est forfait.",
-     "source": "https://www.comuniate.com/partido/26/7/14/betis-rayo-vallecano",
-     "date": "2026-11-28"
-    },
-    {
-     "equipe": "Betis Séville",
-     "type": "enjeu",
-     "fait": "Le Betis, 4e, a gagné 5 de ses 6 matchs à domicile (12 buts marqués, 8 encaissés).",
-     "source": "https://www.comuniate.com/partido/26/7/14/betis-rayo-vallecano",
-     "date": "2026-11-28"
-    },
-    {
-     "equipe": "Rayo Vallecano",
-     "type": "physique",
-     "fait": "Le gardien Batalla (fracture, absent jusqu'en janvier) et Luiz Felipe (ligament croisé) sont forfaits, Óscar Valentín est incertain (genou).",
-     "source": "https://www.comuniate.com/partido/26/7/14/betis-rayo-vallecano",
-     "date": "2026-11-28"
-    },
-    {
-     "equipe": "Rayo Vallecano",
-     "type": "enjeu",
-     "fait": "Le Rayo n'a gagné aucun de ses 6 matchs à l'extérieur (2 nuls, 4 défaites, 6 buts marqués, 14 encaissés).",
-     "source": "https://www.comuniate.com/partido/26/7/14/betis-rayo-vallecano",
-     "date": "2026-11-28"
-    }
-   ],
-   "ajustement": 0,
-   "resultat": null,
-   "correct": null
-  },
-  {
-   "id": "2026-11-28-t1-samsunspor-genclerbirligi",
-   "date": "2026-11-28",
-   "heure": "14:00",
+   "id": "2026-11-29-t1-corum-fk-kocaelispor",
+   "date": "2026-11-29",
+   "heure": "11:30",
    "comp": "T1",
    "competition": "Süper Lig",
    "tour": "13e journée",
-   "dom": "Samsunspor",
-   "ext": "Genclerbirligi",
-   "dom_affiche": "Samsunspor",
-   "ext_affiche": "Gençlerbirliği",
+   "dom": "Corum",
+   "ext": "Kocaelispor",
+   "dom_affiche": "Çorum FK",
+   "ext_affiche": "Kocaelispor",
    "neutre": false,
-   "p1": 0.456,
-   "pN": 0.285,
-   "p2": 0.259,
+   "p1": 0.529,
+   "pN": 0.261,
+   "p2": 0.21,
    "pronostic": "1",
-   "favori": "Samsunspor",
+   "favori": "Çorum FK",
    "double_chance": null,
    "p_modele": {
-    "p1": 0.456,
-    "pN": 0.285,
-    "p2": 0.259
+    "p1": 0.529,
+    "pN": 0.261,
+    "p2": 0.21
    },
-   "proba_favori": 0.456,
-   "confiance": "Léger avantage",
+   "proba_favori": 0.529,
+   "confiance": "Favori",
    "score_probable": "1-0",
-   "buts_dom": 1.56,
-   "buts_ext": 1.16,
-   "plus_2_5": 0.512,
+   "buts_dom": 1.74,
+   "buts_ext": 1.04,
+   "plus_2_5": 0.525,
    "facteurs": {
     "dom": {
-     "rang": 17,
-     "pts": 7,
+     "rang": 10,
+     "pts": 16,
      "j": 12,
-     "v": 2,
+     "v": 5,
      "n": 1,
-     "d": 9,
-     "bp": 12,
-     "bc": 28,
-     "elo": 1330,
-     "elo_septembre": 1467,
-     "derniers": [],
-     "buts_par_match": 3.33
-    },
-    "ext": {
-     "rang": 12,
-     "pts": 14,
-     "j": 12,
-     "v": 4,
-     "n": 2,
      "d": 6,
-     "bp": 13,
-     "bc": 21,
-     "elo": 1319,
-     "elo_septembre": 1359,
-     "derniers": [],
-     "buts_par_match": 2.83
-    }
-   },
-   "raisons": [
-    "Écart d'Elo : Samsunspor 1330, Gençlerbirliği 1319 (11 pts en faveur de Samsunspor).",
-    "Avantage du terrain pour Samsunspor (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
-    "Samsunspor en baisse depuis septembre (-137 pts d'Elo).",
-    "Gençlerbirliği en baisse depuis septembre (-40 pts d'Elo).",
-    "Classement : Samsunspor 17e (7 pts en 12 matchs), Gençlerbirliği 12e (14 pts en 12 matchs)."
-   ],
-   "lecture": "Léger avantage à Samsunspor (46 %), score probable 1-0. Les deux équipes ont un Elo presque égal : c'est surtout l'avantage du terrain qui fait pencher le pronostic. Samsunspor est 17e et a déjà changé d'entraîneur (Bjelica à la place de Fink) : Gençlerbirliği, 12e, peut tout à fait repartir avec un résultat (54 % de chances de ne pas perdre).",
-   "repere_sportradar": null,
-   "contexte": [
-    {
-     "equipe": "Samsunspor",
-     "type": "coach",
-     "fait": "Samsunspor s'est séparé de Thorsten Fink et a nommé Nenad Bjelica entraîneur jusqu'à la fin de la saison.",
-     "source": "https://fanatik.com.tr/samsunspor/samsunspor-nenad-bjelica-ile-sozlesme-imzaladi-2641094",
-     "date": "2026-10-15"
-    }
-   ],
-   "ajustement": 0,
-   "resultat": null,
-   "correct": null
-  },
-  {
-   "id": "2026-11-28-i1-frosinone-parme",
-   "date": "2026-11-28",
-   "heure": "15:00",
-   "comp": "I1",
-   "competition": "Serie A",
-   "tour": "13e journée",
-   "dom": "Frosinone",
-   "ext": "Parma",
-   "dom_affiche": "Frosinone",
-   "ext_affiche": "Parme",
-   "neutre": false,
-   "p1": 0.516,
-   "pN": 0.273,
-   "p2": 0.211,
-   "pronostic": "1",
-   "favori": "Frosinone",
-   "double_chance": null,
-   "p_modele": {
-    "p1": 0.516,
-    "pN": 0.273,
-    "p2": 0.211
-   },
-   "proba_favori": 0.516,
-   "confiance": "Favori",
-   "score_probable": "1-0",
-   "buts_dom": 1.66,
-   "buts_ext": 1.0,
-   "plus_2_5": 0.497,
-   "facteurs": {
-    "dom": {
-     "rang": 6,
-     "pts": 20,
-     "j": 11,
-     "v": 6,
-     "n": 2,
-     "d": 3,
-     "bp": 24,
-     "bc": 15,
-     "elo": 1695,
-     "elo_septembre": 1591,
-     "derniers": [],
-     "buts_par_match": 3.55
-    },
-    "ext": {
-     "rang": 18,
-     "pts": 8,
-     "j": 11,
-     "v": 2,
-     "n": 2,
-     "d": 7,
-     "bp": 9,
-     "bc": 17,
-     "elo": 1610,
-     "elo_septembre": 1630,
-     "derniers": [],
-     "buts_par_match": 2.36
-    }
-   },
-   "raisons": [
-    "Écart d'Elo : Frosinone 1695, Parme 1610 (84 pts en faveur de Frosinone).",
-    "Avantage du terrain pour Frosinone (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
-    "Frosinone en forme depuis septembre (+103 pts d'Elo).",
-    "Classement : Frosinone 6e (20 pts en 11 matchs), Parme 18e (8 pts en 11 matchs)."
-   ],
-   "lecture": "Victoire de Frosinone (52 %), score probable 1-0. Le promu est 6e et a 84 points d'Elo de plus que Parme, 18e, qui a très peu gagné depuis l'arrivée de Gilardino en octobre. Parme reste une équipe de Serie A plus expérimentée : une surprise à 21 % est possible.",
-   "repere_sportradar": null,
-   "contexte": [
-    {
-     "equipe": "Parme",
-     "type": "coach",
-     "fait": "Parme s'est séparé de Carlos Cuesta le 27/09/2026 et a nommé Alberto Gilardino le 1er octobre.",
-     "source": "https://www.fantacalcio.it/news/calcio-italia/01_10_2026/parma-conferenza-stampa-presentazione-gilardino-498620",
-     "date": "2026-10-01"
-    },
-    {
-     "equipe": "Parme",
-     "type": "coach",
-     "fait": "Au 1er novembre, le nul contre l'Udinese était le premier point pris sous Gilardino.",
-     "source": "https://www.tuttomercatoweb.com/serie-a/parma-breve-conferenza-gilardino-vigilia-atalanta-2289480",
-     "date": "2026-11-01"
-    }
-   ],
-   "ajustement": 0,
-   "resultat": null,
-   "correct": null
-  },
-  {
-   "id": "2026-11-28-d1-mayence-union-berlin",
-   "date": "2026-11-28",
-   "heure": "15:30",
-   "comp": "D1",
-   "competition": "Bundesliga",
-   "tour": "11e journée",
-   "dom": "Mainz",
-   "ext": "Union Berlin",
-   "dom_affiche": "Mayence",
-   "ext_affiche": "Union Berlin",
-   "neutre": false,
-   "p1": 0.581,
-   "pN": 0.235,
-   "p2": 0.184,
-   "pronostic": "1",
-   "favori": "Mayence",
-   "double_chance": null,
-   "p_modele": {
-    "p1": 0.581,
-    "pN": 0.235,
-    "p2": 0.184
-   },
-   "proba_favori": 0.581,
-   "confiance": "Favori",
-   "score_probable": "2-1",
-   "buts_dom": 1.99,
-   "buts_ext": 1.05,
-   "plus_2_5": 0.588,
-   "facteurs": {
-    "dom": {
-     "rang": 12,
-     "pts": 10,
-     "j": 9,
-     "v": 3,
-     "n": 1,
-     "d": 5,
-     "bp": 18,
-     "bc": 19,
-     "elo": 1647,
-     "elo_septembre": 1673,
-     "derniers": [],
-     "buts_par_match": 4.11
-    },
-    "ext": {
-     "rang": 16,
-     "pts": 7,
-     "j": 10,
-     "v": 1,
-     "n": 4,
-     "d": 5,
-     "bp": 8,
-     "bc": 26,
-     "elo": 1537,
-     "elo_septembre": 1614,
-     "derniers": [],
-     "buts_par_match": 3.4
-    }
-   },
-   "raisons": [
-    "Écart d'Elo : Mayence 1647, Union Berlin 1537 (110 pts en faveur de Mayence).",
-    "Avantage du terrain pour Mayence (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
-    "Mayence en baisse depuis septembre (-26 pts d'Elo).",
-    "Union Berlin en baisse depuis septembre (-77 pts d'Elo).",
-    "Classement : Mayence 12e (10 pts en 9 matchs), Union Berlin 16e (7 pts en 10 matchs)."
-   ],
-   "lecture": "Victoire de Mayence (58 %), score probable 2-1. Le modèle se fie à l'Elo et à l'avantage du terrain, et Union arrive très diminué (Khedira, Skov, Uduokhai, Juranovic absents, Van den Bosch suspendu) avec 26 buts encaissés en 10 journées. Mais Mayence a perdu ses quatre derniers matchs et n'a encore jamais gagné chez lui : c'est ce qui pourrait faire mentir le pronostic.",
-   "repere_sportradar": null,
-   "contexte": [
-    {
-     "equipe": "Mayence",
-     "type": "mental",
-     "fait": "Mayence reste sur quatre défaites de suite en Bundesliga et n'a encore gagné aucun match à domicile cette saison.",
-     "source": "https://www.thestatszone.com/mainz-vs-union-berlin-preview-team-news-prediction-242690",
-     "date": "2026-11-27"
-    },
-    {
-     "equipe": "Mayence",
-     "type": "physique",
-     "fait": "Dominik Kohr et Silas Katompa Mvumpa sont forfaits.",
-     "source": "https://www.thestatszone.com/mainz-vs-union-berlin-preview-team-news-prediction-242690",
-     "date": "2026-11-27"
-    },
-    {
-     "equipe": "Union Berlin",
-     "type": "physique",
-     "fait": "Van den Bosch est suspendu ; Burcu, Markgraf, Nsoki, Skov, Uduokhai et Khedira sont blessés et Juranovic est malade.",
-     "source": "https://starting11.com/fixtures/fsv-mainz-05-vs-union-berlin",
-     "date": "2026-11-28"
-    },
-    {
-     "equipe": "Union Berlin",
-     "type": "mental",
-     "fait": "Union n'a gagné aucun de ses cinq derniers matchs (3 nuls, 2 défaites) et a encaissé 26 buts en 10 journées.",
-     "source": "https://www.thestatszone.com/mainz-vs-union-berlin-preview-team-news-prediction-242690",
-     "date": "2026-11-27"
-    },
-    {
-     "equipe": "Union Berlin",
-     "type": "coach",
-     "fait": "Mauro Lustrinelli entraîne Union depuis le 1er juillet 2026 ; il a succédé à l'intérimaire Marie-Louise Eta. Le changement a eu lieu avant la saison.",
-     "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Bundesliga",
-     "date": "2026-07-01"
-    }
-   ],
-   "ajustement": 0,
-   "resultat": null,
-   "correct": null
-  },
-  {
-   "id": "2026-11-28-d1-hambourg-bayern-munich",
-   "date": "2026-11-28",
-   "heure": "15:30",
-   "comp": "D1",
-   "competition": "Bundesliga",
-   "tour": "11e journée",
-   "dom": "Hamburg",
-   "ext": "Bayern Munich",
-   "dom_affiche": "Hambourg",
-   "ext_affiche": "Bayern Munich",
-   "neutre": false,
-   "p1": 0.159,
-   "pN": 0.196,
-   "p2": 0.645,
-   "pronostic": "2",
-   "favori": "Bayern Munich",
-   "double_chance": null,
-   "p_modele": {
-    "p1": 0.137,
-    "pN": 0.168,
-    "p2": 0.695
-   },
-   "proba_favori": 0.645,
-   "confiance": "Net favori",
-   "score_probable": "0-2",
-   "buts_dom": 0.84,
-   "buts_ext": 2.55,
-   "plus_2_5": 0.658,
-   "facteurs": {
-    "dom": {
-     "rang": 11,
-     "pts": 12,
-     "j": 9,
-     "v": 4,
-     "n": 0,
-     "d": 5,
-     "bp": 10,
-     "bc": 20,
-     "elo": 1601,
-     "elo_septembre": 1598,
-     "derniers": [],
-     "buts_par_match": 3.33
-    },
-    "ext": {
-     "rang": 2,
-     "pts": 22,
-     "j": 10,
-     "v": 6,
-     "n": 4,
-     "d": 0,
-     "bp": 30,
-     "bc": 10,
-     "elo": 1964,
-     "elo_septembre": 1972,
+     "bp": 23,
+     "bc": 25,
+     "elo": 1499,
+     "elo_septembre": 1484,
      "derniers": [
       {
-       "date": "2026-11-25",
-       "comp": "UCL",
-       "adv": "Lille",
+       "date": "2026-11-23",
+       "comp": "T1",
+       "adv": "Buyuksehyr",
        "lieu": "ext",
-       "score": "1-2",
+       "score": "2-4",
        "res": "D"
       }
      ],
      "buts_par_match": 4.0,
-     "jours_repos": 3
-    }
-   },
-   "raisons": [
-    "Écart d'Elo : Hambourg 1601, Bayern Munich 1964 (363 pts en faveur de Bayern Munich).",
-    "Avantage du terrain pour Hambourg (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
-    "Classement : Hambourg 11e (12 pts en 9 matchs), Bayern Munich 2e (22 pts en 10 matchs).",
-    "Bayern Munich a joué il y a 3 jours : peu de récupération."
-   ],
-   "lecture": "Victoire du Bayern (65 % après ajustement), score probable 0-2. Le Bayern reste bien plus fort (363 points d'Elo d'écart), mais Kompany est privé de Kane, Olise, Musiala et Neuer, et l'équipe sort d'une défaite à Lille : on a retiré 5 points à sa victoire. Hambourg, lui aussi décimé (Muheim, Remberg, Poulsen…), n'a pas les armes pour en profiter souvent.",
-   "repere_sportradar": null,
-   "contexte": [
-    {
-     "equipe": "Bayern Munich",
-     "type": "physique",
-     "fait": "En conférence de presse, Kompany a confirmé le forfait d'Olise (contusion au pied) ; Kane, Neuer, Saibari et Musiala (blessure musculaire, absent pour un moment) sont aussi absents.",
-     "source": "https://sports.yahoo.com/soccer/articles/bayern-looking-reaction-hamburg-155900975.html",
-     "date": "2026-11-27"
-    },
-    {
-     "equipe": "Bayern Munich",
-     "type": "physique",
-     "fait": "Davies et Gnabry sont donnés absents, mais un autre article (Bulinews/Yahoo) indique qu'ils ont repris l'entraînement collectif vendredi : leur présence reste incertaine.",
-     "source": "https://sports.yahoo.com/soccer/articles/michael-olise-ruled-bayerns-trip-102500982.html",
-     "date": "2026-11-27"
-    },
-    {
-     "equipe": "Bayern Munich",
-     "type": "physique",
-     "fait": "Jonas Urbig devrait garder les buts à la place de Manuel Neuer, blessé au pied.",
-     "source": "https://thehardtackle.com/round-up/2026/11/27/hamburg-vs-bayern-munich-preview-prediction-probable-lineups-tactics-team-news-stats/",
-     "date": "2026-11-27"
-    },
-    {
-     "equipe": "Bayern Munich",
-     "type": "logistique",
-     "fait": "Le Bayern a perdu 2-1 à Lille en Ligue des champions mercredi, sa première défaite de la saison ; Kompany parle de quatre matchs en neuf jours.",
-     "source": "https://sports.yahoo.com/soccer/articles/bayern-looking-reaction-hamburg-155900975.html",
-     "date": "2026-11-27"
-    },
-    {
-     "equipe": "Hambourg",
-     "type": "physique",
-     "fait": "Hambourg (entraîneur Merlin Polzin) est privé de Muheim, son meilleur buteur (mollet), ainsi que de Remberg, Nadir, Sambi Lokonga et Poulsen, et sort d'une lourde défaite dans le derby du Nord.",
-     "source": "https://sports.yahoo.com/soccer/articles/bayern-expect-hamburger-sv-180900053.html",
-     "date": "2026-11-26"
-    }
-   ],
-   "ajustement": 5,
-   "resultat": null,
-   "correct": null,
-   "ajustement_raison": "Bayern privé de quatre titulaires dont son gardien (Kane, Olise, Musiala, Neuer), confirmé par Kompany : -5 points sur la victoire du Bayern."
-  },
-  {
-   "id": "2026-11-28-d1-cologne-elversberg",
-   "date": "2026-11-28",
-   "heure": "15:30",
-   "comp": "D1",
-   "competition": "Bundesliga",
-   "tour": "11e journée",
-   "dom": "FC Koln",
-   "ext": "Elversberg",
-   "dom_affiche": "Cologne",
-   "ext_affiche": "Elversberg",
-   "neutre": false,
-   "p1": 0.428,
-   "pN": 0.29,
-   "p2": 0.282,
-   "pronostic": "1",
-   "favori": "Cologne",
-   "double_chance": {
-    "issue": "1N",
-    "proba": 0.718
-   },
-   "p_modele": {
-    "p1": 0.428,
-    "pN": 0.29,
-    "p2": 0.282
-   },
-   "proba_favori": 0.428,
-   "confiance": "Léger avantage",
-   "score_probable": "2-1",
-   "buts_dom": 1.62,
-   "buts_ext": 1.3,
-   "plus_2_5": 0.559,
-   "facteurs": {
-    "dom": {
-     "rang": 13,
-     "pts": 10,
-     "j": 10,
-     "v": 2,
-     "n": 4,
-     "d": 4,
-     "bp": 11,
-     "bc": 15,
-     "elo": 1561,
-     "elo_septembre": 1570,
-     "derniers": [],
-     "buts_par_match": 2.6
+     "jours_repos": 6
     },
     "ext": {
-     "rang": 8,
-     "pts": 13,
-     "j": 10,
-     "v": 4,
+     "rang": 9,
+     "pts": 19,
+     "j": 11,
+     "v": 6,
      "n": 1,
-     "d": 5,
-     "bp": 17,
-     "bc": 19,
-     "elo": 1565,
-     "elo_septembre": 1548,
+     "d": 4,
+     "bp": 13,
+     "bc": 9,
+     "elo": 1431,
+     "elo_septembre": 1385,
      "derniers": [],
-     "buts_par_match": 3.6
+     "buts_par_match": 2.0
     }
    },
    "raisons": [
-    "Écart d'Elo : Cologne 1561, Elversberg 1565 (4 pts en faveur de Elversberg).",
-    "Avantage du terrain pour Cologne (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
-    "Classement : Cologne 13e (10 pts en 10 matchs), Elversberg 8e (13 pts en 10 matchs)."
+    "Écart d'Elo : Çorum FK 1499, Kocaelispor 1431 (69 pts en faveur de Çorum FK).",
+    "Avantage du terrain pour Çorum FK (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
+    "Kocaelispor en forme depuis septembre (+46 pts d'Elo).",
+    "Classement : Çorum FK 10e (16 pts en 12 matchs), Kocaelispor 9e (19 pts en 11 matchs)."
    ],
-   "lecture": "Match très ouvert, léger avantage à Cologne (43 %), double chance 1N à 72 %. Les deux Elo sont identiques : seul le terrain départage. Cologne a une infirmerie pleine (Skhiri, Dallinga…) et un match de coupe mardi ; Elversberg reste sur deux défaites.",
+   "lecture": "Victoire de Çorum FK (53 %), score probable 1-0 : l'Elo et le terrain penchent pour Çorum, qui a son meilleur buteur Jesús Ramírez (7 buts). Mais Çorum a encaissé 9 buts sur ses deux derniers matchs et Kocaelispor reste sur 5 matchs sans défaite : un nul ne surprendrait pas.",
    "repere_sportradar": null,
    "contexte": [
     {
-     "equipe": "Cologne",
-     "type": "physique",
-     "fait": "Skhiri, Castro-Montes, Dallinga, Rondic et Van den Berg sont blessés ; Ache revient mais est resté sur le banc le week-end dernier.",
-     "source": "https://sports.yahoo.com/soccer/articles/1-fc-k-ln-vs-181200473.html",
-     "date": "2026-11-27"
+     "equipe": "Çorum FK",
+     "type": "coach",
+     "fait": "Burak Yılmaz a été nommé entraîneur de Çorum FK vers le 25/09/2026, après le départ d'Uğur Uçar, qui avait commencé la saison.",
+     "source": "https://www.karar.com/spor-haberleri/burak-yilmaz-corum-fk-ile-anlasti-2074217",
+     "date": "2026-09-25"
     },
     {
-     "equipe": "Cologne",
-     "type": "logistique",
-     "fait": "Cologne joue mardi à Holstein Kiel en huitième de finale de Coupe d'Allemagne ; Elversberg n'a pas de match de coupe cette semaine.",
-     "source": "https://sports.yahoo.com/soccer/articles/1-fc-k-ln-vs-181200473.html",
-     "date": "2026-11-27"
-    },
-    {
-     "equipe": "Cologne",
-     "type": "enjeu",
-     "fait": "Cologne, entraîné par René Wagner, n'a que trois points d'avance sur la zone de relégation et a fait nul contre le Bayern vendredi dernier.",
-     "source": "https://sports.yahoo.com/soccer/articles/1-fc-k-ln-vs-181200473.html",
-     "date": "2026-11-27"
-    },
-    {
-     "equipe": "Elversberg",
+     "equipe": "Çorum FK",
      "type": "mental",
-     "fait": "Elversberg, promu et entraîné par Vincent Wagner, a perdu ses deux derniers matchs de championnat (Dortmund, Fribourg) ; Mickelson est forfait, et Darvich, Günther et Kristof sont incertains.",
-     "source": "https://sports.yahoo.com/soccer/articles/1-fc-k-ln-vs-181200473.html",
+     "fait": "Çorum reste sur deux défaites de suite avec 9 buts encaissés, et n'a gardé sa cage inviolée dans aucun de ses 5 derniers matchs.",
+     "source": "https://www.sportsmole.co.uk/football/orum-belediyespor/preview/orum-belediyespor-vs-kocaelispor-prediction-team-news-lineups_610044.html",
+     "date": "2026-11-27"
+    },
+    {
+     "equipe": "Çorum FK",
+     "type": "physique",
+     "fait": "Berat Özdemir est forfait (cuisse) et Gökhan Sazdağı est incertain (test de dernière minute). Jesús Ramírez, meilleur buteur avec 7 buts en championnat, est disponible.",
+     "source": "https://www.sportsmole.co.uk/football/orum-belediyespor/preview/orum-belediyespor-vs-kocaelispor-prediction-team-news-lineups_610044.html",
+     "date": "2026-11-27"
+    },
+    {
+     "equipe": "Kocaelispor",
+     "type": "physique",
+     "fait": "Haidara, Petković, Show et Jovanović sont touchés et Zoukrou est incertain, ce qui réduit les options de Selçuk İnan à plusieurs postes.",
+     "source": "https://www.sportsmole.co.uk/football/orum-belediyespor/preview/orum-belediyespor-vs-kocaelispor-prediction-team-news-lineups_610044.html",
+     "date": "2026-11-27"
+    },
+    {
+     "equipe": "Kocaelispor",
+     "type": "mental",
+     "fait": "Kocaelispor est invaincu en 5 matchs toutes compétitions confondues (3 victoires, 2 nuls) et a gagné ses deux derniers matchs à l'extérieur.",
+     "source": "https://www.sportsmole.co.uk/football/orum-belediyespor/preview/orum-belediyespor-vs-kocaelispor-prediction-team-news-lineups_610044.html",
      "date": "2026-11-27"
     }
    ],
@@ -611,109 +119,129 @@
    "correct": null
   },
   {
-   "id": "2026-11-28-d1-paderborn-schalke-04",
-   "date": "2026-11-28",
-   "heure": "15:30",
-   "comp": "D1",
-   "competition": "Bundesliga",
-   "tour": "11e journée",
-   "dom": "Paderborn",
-   "ext": "Schalke 04",
-   "dom_affiche": "Paderborn",
-   "ext_affiche": "Schalke 04",
+   "id": "2026-11-29-i1-udinese-fiorentina",
+   "date": "2026-11-29",
+   "heure": "12:30",
+   "comp": "I1",
+   "competition": "Serie A",
+   "tour": "13e journée",
+   "dom": "Udinese",
+   "ext": "Fiorentina",
+   "dom_affiche": "Udinese",
+   "ext_affiche": "Fiorentina",
    "neutre": false,
-   "p1": 0.419,
-   "pN": 0.305,
-   "p2": 0.276,
-   "pronostic": "1",
-   "favori": "Paderborn",
+   "p1": 0.326,
+   "pN": 0.28,
+   "p2": 0.394,
+   "pronostic": "2",
+   "favori": "Fiorentina",
    "double_chance": {
-    "issue": "1N",
-    "proba": 0.724
+    "issue": "N2",
+    "proba": 0.674
    },
    "p_modele": {
-    "p1": 0.419,
-    "pN": 0.305,
-    "p2": 0.276
+    "p1": 0.326,
+    "pN": 0.28,
+    "p2": 0.394
    },
-   "proba_favori": 0.419,
-   "confiance": "Léger avantage",
-   "score_probable": "2-1",
-   "buts_dom": 1.64,
-   "buts_ext": 1.29,
-   "plus_2_5": 0.56,
+   "proba_favori": 0.394,
+   "confiance": "Très ouvert",
+   "score_probable": "0-1",
+   "buts_dom": 1.18,
+   "buts_ext": 1.42,
+   "plus_2_5": 0.481,
    "facteurs": {
     "dom": {
-     "rang": 14,
-     "pts": 10,
-     "j": 10,
-     "v": 2,
-     "n": 4,
-     "d": 4,
-     "bp": 8,
-     "bc": 15,
+     "rang": 20,
+     "pts": 5,
+     "j": 11,
+     "v": 1,
+     "n": 2,
+     "d": 8,
+     "bp": 12,
+     "bc": 25,
      "elo": 1547,
-     "elo_septembre": 1539,
+     "elo_septembre": 1668,
      "derniers": [],
-     "buts_par_match": 2.3
+     "buts_par_match": 3.36
     },
     "ext": {
-     "rang": 17,
-     "pts": 7,
-     "j": 10,
-     "v": 1,
-     "n": 4,
-     "d": 5,
-     "bp": 5,
-     "bc": 11,
-     "elo": 1545,
-     "elo_septembre": 1535,
-     "derniers": [],
-     "buts_par_match": 1.6
+     "rang": 16,
+     "pts": 9,
+     "j": 12,
+     "v": 2,
+     "n": 3,
+     "d": 7,
+     "bp": 17,
+     "bc": 28,
+     "elo": 1648,
+     "elo_septembre": 1685,
+     "derniers": [
+      {
+       "date": "2026-11-23",
+       "comp": "I1",
+       "adv": "Monza",
+       "lieu": "ext",
+       "score": "0-3",
+       "res": "D"
+      }
+     ],
+     "buts_par_match": 3.75,
+     "jours_repos": 6
     }
    },
    "raisons": [
-    "Écart d'Elo : Paderborn 1547, Schalke 04 1545 (3 pts en faveur de Paderborn).",
-    "Avantage du terrain pour Paderborn (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
-    "Classement : Paderborn 14e (10 pts en 10 matchs), Schalke 04 17e (7 pts en 10 matchs)."
+    "Écart d'Elo : Udinese 1547, Fiorentina 1648 (101 pts en faveur de Fiorentina).",
+    "Avantage du terrain pour Udinese (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
+    "Udinese en baisse depuis septembre (-122 pts d'Elo).",
+    "Fiorentina en baisse depuis septembre (-37 pts d'Elo).",
+    "Classement : Udinese 20e (5 pts en 11 matchs), Fiorentina 16e (9 pts en 12 matchs).",
+    "Match serré : le nul est une vraie option (28 %)."
    ],
-   "lecture": "Match ouvert, léger avantage à Paderborn (42 %), double chance 1N à 72 %. Duel de mal classés à Elo égal : le terrain fait la différence. Schalke n'a pas gagné depuis sept matchs et n'a marqué que cinq buts, mais Paderborn encaisse beaucoup ces derniers temps : le nul (31 %) est très plausible.",
+   "lecture": "Match très ouvert, léger avantage à la Fiorentina (39 %), double chance N2 à 67 %, score probable 0-1. La Viola a plus de qualité, mais elle encaisse au moins 2 buts par match depuis 7 rencontres ; l'Udinese, relégable et battue lors de ses 5 derniers matchs à domicile, se reconstruit sous Zanetti.",
    "repere_sportradar": null,
    "contexte": [
     {
-     "equipe": "Paderborn",
-     "type": "mental",
-     "fait": "Paderborn (entraîneur Ralf Kettemann) n'a gagné aucun de ses trois derniers matchs et a encaissé six buts lors des deux derniers, dont un 4-0 à Leverkusen.",
-     "source": "https://www.thestatszone.com/paderborn-vs-schalke-04-preview-team-news-prediction-242712",
-     "date": "2026-11-26"
+     "equipe": "Udinese",
+     "type": "coach",
+     "fait": "Paolo Zanetti a officiellement remplacé Kosta Runjaic le 02/11/2026. Runjaic a été limogé après un seul point pris sur ses 8 derniers matchs.",
+     "source": "https://www.fantacalcio.it/news/calcio-italia/02_11_2026/ufficiale-udinese-c-e-l-annuncio-arriva-paolo-zanetti-500156",
+     "date": "2026-11-02"
     },
     {
-     "equipe": "Paderborn",
-     "type": "physique",
-     "fait": "Awortwie-Grant et Gayret sont forfaits ; Hoffmeier est déclaré apte.",
-     "source": "https://www.thestatszone.com/paderborn-vs-schalke-04-preview-team-news-prediction-242712",
-     "date": "2026-11-26"
-    },
-    {
-     "equipe": "Schalke 04",
-     "type": "mental",
-     "fait": "Schalke (entraîneur Miron Muslic) n'a gagné aucun de ses sept derniers matchs et n'a marqué que cinq buts, la pire attaque de Bundesliga.",
-     "source": "https://www.thestatszone.com/paderborn-vs-schalke-04-preview-team-news-prediction-242712",
-     "date": "2026-11-26"
-    },
-    {
-     "equipe": "Schalke 04",
-     "type": "physique",
-     "fait": "T. Becker, Hojlund, Lasme, Schallenberg et Wöber sont blessés.",
-     "source": "https://www.thestatszone.com/paderborn-vs-schalke-04-preview-team-news-prediction-242712",
-     "date": "2026-11-26"
-    },
-    {
-     "equipe": "Paderborn",
+     "equipe": "Udinese",
      "type": "enjeu",
-     "fait": "Duel direct pour le maintien : seulement trois points et une place séparent les deux équipes en bas de classement.",
-     "source": "https://www.thestatszone.com/paderborn-vs-schalke-04-preview-team-news-prediction-242712",
-     "date": "2026-11-26"
+     "fait": "Udinese est en zone de relégation : 2 points sur ses 10 derniers matchs et 5 défaites de suite à domicile. Sous Zanetti, l'équipe a perdu contre Venezia puis fait 1-1 contre Bologne.",
+     "source": "https://www.sportsmole.co.uk/football/udinese/preview/udinese-vs-fiorentina-prediction-team-news-lineups_609951.html",
+     "date": "2026-11-27"
+    },
+    {
+     "equipe": "Udinese",
+     "type": "physique",
+     "fait": "Bertola et Idrissa Gueye sont absents. Keinan Davis, meilleur buteur de la saison dernière, est incertain (adducteurs). Zaniolo est attendu en pointe.",
+     "source": "https://www.sportsmole.co.uk/football/udinese/preview/udinese-vs-fiorentina-prediction-team-news-lineups_609951.html",
+     "date": "2026-11-27"
+    },
+    {
+     "equipe": "Fiorentina",
+     "type": "coach",
+     "fait": "La Fiorentina a limogé Fabio Grosso et a rappelé Paolo Vanoli le 07/09/2026.",
+     "source": "https://tg24.sky.it/sport/2026/09/07/fiorentina-vanoli-allenatore",
+     "date": "2026-09-07"
+    },
+    {
+     "equipe": "Fiorentina",
+     "type": "enjeu",
+     "fait": "La Fiorentina est 16e, avec un point d'avance sur la zone rouge. C'est son pire départ depuis 2001 (7 défaites en 12 matchs), et elle a encaissé au moins 2 buts lors de chacun de ses 7 derniers matchs.",
+     "source": "https://www.sportsmole.co.uk/football/udinese/preview/udinese-vs-fiorentina-prediction-team-news-lineups_609951.html",
+     "date": "2026-11-27"
+    },
+    {
+     "equipe": "Fiorentina",
+     "type": "physique",
+     "fait": "Parisi et Pongračić sont absents et Viery est forfait pour environ un mois. Njie est remis d'une petite blessure à la cuisse.",
+     "source": "https://www.sportsmole.co.uk/football/udinese/preview/udinese-vs-fiorentina-prediction-team-news-lineups_609951.html",
+     "date": "2026-11-27"
     }
    ],
    "ajustement": 0,
@@ -721,1330 +249,870 @@
    "correct": null
   },
   {
-   "id": "2026-11-28-e0-leeds-coventry",
-   "date": "2026-11-28",
-   "heure": "16:00",
+   "id": "2026-11-29-e0-everton-liverpool",
+   "date": "2026-11-29",
+   "heure": "13:00",
    "comp": "E0",
    "competition": "Premier League",
    "tour": "12e journée",
-   "dom": "Leeds",
-   "ext": "Coventry",
-   "dom_affiche": "Leeds",
-   "ext_affiche": "Coventry",
+   "dom": "Everton",
+   "ext": "Liverpool",
+   "dom_affiche": "Everton",
+   "ext_affiche": "Liverpool",
    "neutre": false,
-   "p1": 0.62,
-   "pN": 0.223,
-   "p2": 0.157,
-   "pronostic": "1",
-   "favori": "Leeds",
-   "double_chance": null,
-   "p_modele": {
-    "p1": 0.62,
-    "pN": 0.223,
-    "p2": 0.157
+   "p1": 0.306,
+   "pN": 0.267,
+   "p2": 0.427,
+   "pronostic": "2",
+   "favori": "Liverpool",
+   "double_chance": {
+    "issue": "N2",
+    "proba": 0.694
    },
-   "proba_favori": 0.62,
-   "confiance": "Net favori",
-   "score_probable": "1-0",
-   "buts_dom": 1.97,
-   "buts_ext": 0.89,
-   "plus_2_5": 0.546,
+   "p_modele": {
+    "p1": 0.306,
+    "pN": 0.267,
+    "p2": 0.427
+   },
+   "proba_favori": 0.427,
+   "confiance": "Léger avantage",
+   "score_probable": "0-1",
+   "buts_dom": 1.17,
+   "buts_ext": 1.52,
+   "plus_2_5": 0.504,
    "facteurs": {
     "dom": {
-     "rang": 7,
-     "pts": 17,
+     "rang": 9,
+     "pts": 16,
      "j": 11,
      "v": 4,
-     "n": 5,
+     "n": 4,
+     "d": 3,
+     "bp": 12,
+     "bc": 14,
+     "elo": 1796,
+     "elo_septembre": 1798,
+     "derniers": [
+      {
+       "date": "2026-11-23",
+       "comp": "E0",
+       "adv": "Brentford",
+       "lieu": "ext",
+       "score": "0-4",
+       "res": "D"
+      }
+     ],
+     "buts_par_match": 2.36,
+     "jours_repos": 6
+    },
+    "ext": {
+     "rang": 7,
+     "pts": 18,
+     "j": 10,
+     "v": 5,
+     "n": 3,
      "d": 2,
      "bp": 14,
-     "bc": 9,
-     "elo": 1821,
-     "elo_septembre": 1794,
-     "derniers": [],
-     "buts_par_match": 2.09
-    },
-    "ext": {
-     "rang": 13,
-     "pts": 12,
-     "j": 11,
-     "v": 4,
-     "n": 0,
-     "d": 7,
-     "bp": 13,
-     "bc": 21,
-     "elo": 1666,
-     "elo_septembre": 1621,
-     "derniers": [],
-     "buts_par_match": 3.09
-    }
-   },
-   "raisons": [
-    "Écart d'Elo : Leeds 1821, Coventry 1666 (155 pts en faveur de Leeds).",
-    "Avantage du terrain pour Leeds (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
-    "Leeds en forme depuis septembre (+27 pts d'Elo).",
-    "Coventry en forme depuis septembre (+44 pts d'Elo).",
-    "Classement : Leeds 7e (17 pts en 11 matchs), Coventry 13e (12 pts en 11 matchs)."
-   ],
-   "lecture": "Victoire de Leeds (62 %), score probable 1-0. Leeds a 155 points d'Elo de plus, est invaincu à domicile et a quasiment tout son effectif ; Coventry est privé de cinq joueurs dont ses attaquants Wright et Awoniyi. Le promu de Lampard a toutefois gagné 4 de ses 7 derniers matchs.",
-   "repere_sportradar": null,
-   "contexte": [
-    {
-     "equipe": "Leeds",
-     "type": "physique",
-     "fait": "Daniel Farke annonce un groupe au complet, seul Mateo Joseph (genou) reste indisponible.",
-     "source": "https://www.leedsunited.com/en/news/the-latest-team-news-and-daniel-farkes-coventry-expectations",
-     "date": "2026-11-26"
-    },
-    {
-     "equipe": "Leeds",
-     "type": "mental",
-     "fait": "Leeds n'a pas perdu en novembre (dont un 4-1 à Chelsea) et est invaincu à Elland Road (2 victoires, 3 nuls).",
-     "source": "https://thefalse9.com/2026/11/leeds-united-vs-coventry-city-predicted-lineup-team-news-28-november.html",
-     "date": "2026-11-27"
-    },
-    {
-     "equipe": "Coventry",
-     "type": "physique",
-     "fait": "Cinq joueurs manquent le match : Awoniyi, Haji Wright, Eccles, Amenda et Mason-Clark (Woolfenden aussi cité blessé au genou).",
-     "source": "https://www.goal.com/en-gb/news/leeds-united-v-coventry-city-preview-team-news-injury-latest/blt54f08fea8a825aaa",
-     "date": "2026-11-27"
-    },
-    {
-     "equipe": "Coventry",
-     "type": "enjeu",
-     "fait": "Coventry (promu, entraîné par Frank Lampard) a 3 points d'avance sur la zone rouge et a gagné 4 de ses 7 derniers matchs, dont le dernier contre Crystal Palace.",
-     "source": "https://thefalse9.com/2026/11/leeds-united-vs-coventry-city-predicted-lineup-team-news-28-november.html",
-     "date": "2026-11-27"
-    }
-   ],
-   "ajustement": 0,
-   "resultat": null,
-   "correct": null
-  },
-  {
-   "id": "2026-11-28-e0-manchester-united-brentford",
-   "date": "2026-11-28",
-   "heure": "16:00",
-   "comp": "E0",
-   "competition": "Premier League",
-   "tour": "12e journée",
-   "dom": "Man United",
-   "ext": "Brentford",
-   "dom_affiche": "Manchester United",
-   "ext_affiche": "Brentford",
-   "neutre": false,
-   "p1": 0.4,
-   "pN": 0.281,
-   "p2": 0.319,
-   "pronostic": "1",
-   "favori": "Manchester United",
-   "double_chance": {
-    "issue": "1N",
-    "proba": 0.681
-   },
-   "p_modele": {
-    "p1": 0.4,
-    "pN": 0.281,
-    "p2": 0.319
-   },
-   "proba_favori": 0.4,
-   "confiance": "Léger avantage",
-   "score_probable": "1-0",
-   "buts_dom": 1.39,
-   "buts_ext": 1.28,
-   "plus_2_5": 0.498,
-   "facteurs": {
-    "dom": {
-     "rang": 19,
-     "pts": 8,
-     "j": 10,
-     "v": 1,
-     "n": 5,
-     "d": 4,
-     "bp": 14,
-     "bc": 19,
-     "elo": 1805,
-     "elo_septembre": 1889,
+     "bc": 10,
+     "elo": 1924,
+     "elo_septembre": 1895,
      "derniers": [
       {
        "date": "2026-11-25",
        "comp": "UCL",
-       "adv": "Sp Lisbon",
+       "adv": "Club Brugge",
+       "lieu": "ext",
+       "score": "3-0",
+       "res": "V"
+      }
+     ],
+     "buts_par_match": 2.4,
+     "jours_repos": 4
+    }
+   },
+   "raisons": [
+    "Écart d'Elo : Everton 1796, Liverpool 1924 (128 pts en faveur de Liverpool).",
+    "Avantage du terrain pour Everton (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
+    "Liverpool en forme depuis septembre (+29 pts d'Elo).",
+    "Classement : Everton 9e (16 pts en 11 matchs), Liverpool 7e (18 pts en 10 matchs)."
+   ],
+   "lecture": "Léger avantage à Liverpool (43 %) dans le derby, double chance N2 à 69 %, score probable 0-1. Liverpool reste plus fort selon l'Elo malgré les absences de Gakpo et Ekitike ; Everton, privé de Tarkowski (suspendu), compte sur un derby qui nivelle souvent les écarts.",
+   "repere_sportradar": null,
+   "contexte": [
+    {
+     "equipe": "Everton",
+     "type": "enjeu",
+     "fait": "C'est le derby du Merseyside, et le premier derby d'Andoni Iraola. Everton est 9e avec 16 points, à 2 points de la 5e place.",
+     "source": "https://www.sportsmole.co.uk/football/everton/merseyside-derby/preview/everton-vs-liverpool-prediction-team-news-lineups_610053.html",
+     "date": "2026-11-28"
+    },
+    {
+     "equipe": "Everton",
+     "type": "physique",
+     "fait": "Le défenseur central James Tarkowski est suspendu après son carton rouge à Brentford. Michael Keane devrait être associé à Branthwaite.",
+     "source": "https://www.sportsmole.co.uk/football/everton/merseyside-derby/team-news/everton-vs-liverpool-injury-suspension-list-predicted-xis_610061.html",
+     "date": "2026-11-28"
+    },
+    {
+     "equipe": "Liverpool",
+     "type": "physique",
+     "fait": "Gakpo est forfait (mollet, blessé en sélection) et Ekitike vise un retour en janvier (Achille). D'après Iraola, Gravenberch (talon) et Muñoz (genou) sont incertains.",
+     "source": "https://www.sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/gakpo-gravenberch-munoz-latest-liverpool-injury-suspension-list-vs-everton_609909.html",
+     "date": "2026-11-27"
+    },
+    {
+     "equipe": "Liverpool",
+     "type": "logistique",
+     "fait": "Liverpool a battu le Club Brugge 3-0 en Ligue des champions le mercredi 25/11, ce qui lui laisse 3 jours de repos avant le derby.",
+     "source": "https://www.sportsmole.co.uk/football/everton/merseyside-derby/preview/everton-vs-liverpool-prediction-team-news-lineups_610053.html",
+     "date": "2026-11-28"
+    },
+    {
+     "equipe": "Liverpool",
+     "type": "coach",
+     "fait": "Andoni Iraola est l'entraîneur de Liverpool depuis le 04/06/2026, en remplacement d'Arne Slot. Il n'y a pas eu de changement depuis le début de la saison.",
+     "source": "https://www.beinsports.com/en-us/soccer/premier-league/articles/liverpool-confirm-iraola-appointment-following-slot-dismissal-2026-06-04",
+     "date": "2026-06-04"
+    }
+   ],
+   "ajustement": 0,
+   "resultat": null,
+   "correct": null
+  },
+  {
+   "id": "2026-11-29-sp1-valence-cf-osasuna",
+   "date": "2026-11-29",
+   "heure": "14:00",
+   "comp": "SP1",
+   "competition": "Liga",
+   "tour": "14e journée",
+   "dom": "Valencia",
+   "ext": "Osasuna",
+   "dom_affiche": "Valence CF",
+   "ext_affiche": "Osasuna",
+   "neutre": false,
+   "p1": 0.52,
+   "pN": 0.276,
+   "p2": 0.205,
+   "pronostic": "1",
+   "favori": "Valence CF",
+   "double_chance": null,
+   "p_modele": {
+    "p1": 0.52,
+    "pN": 0.276,
+    "p2": 0.205
+   },
+   "proba_favori": 0.52,
+   "confiance": "Favori",
+   "score_probable": "1-0",
+   "buts_dom": 1.62,
+   "buts_ext": 0.97,
+   "plus_2_5": 0.479,
+   "facteurs": {
+    "dom": {
+     "rang": 17,
+     "pts": 12,
+     "j": 13,
+     "v": 3,
+     "n": 3,
+     "d": 7,
+     "bp": 9,
+     "bc": 20,
+     "elo": 1636,
+     "elo_septembre": 1674,
+     "derniers": [],
+     "buts_par_match": 2.23
+    },
+    "ext": {
+     "rang": 16,
+     "pts": 12,
+     "j": 12,
+     "v": 3,
+     "n": 3,
+     "d": 6,
+     "bp": 12,
+     "bc": 23,
+     "elo": 1578,
+     "elo_septembre": 1663,
+     "derniers": [],
+     "buts_par_match": 2.92
+    }
+   },
+   "raisons": [
+    "Écart d'Elo : Valence CF 1636, Osasuna 1578 (58 pts en faveur de Valence CF).",
+    "Avantage du terrain pour Valence CF (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
+    "Valence CF en baisse depuis septembre (-37 pts d'Elo).",
+    "Osasuna en baisse depuis septembre (-85 pts d'Elo).",
+    "Classement : Valence CF 17e (12 pts en 13 matchs), Osasuna 16e (12 pts en 12 matchs)."
+   ],
+   "lecture": "Victoire de Valence (52 %), score probable 1-0. Valence a gagné 2 de ses 3 derniers matchs et Osasuna, privé de Catena (suspendu), n'a pris que 3 points en 6 déplacements. Mais Valence n'a pris que 2 points en 7 matchs à domicile.",
+   "repere_sportradar": null,
+   "contexte": [
+    {
+     "equipe": "Valence CF",
+     "type": "coach",
+     "fait": "Carlos Corberán a été limogé le 13/09/2026 après un début de Liga sans victoire. Javier Aguirre a été officialisé le 23/09/2026.",
+     "source": "https://www.fichajes.net/noticias/oficial-javier-aguirre-ficha-valencia-20260923.html",
+     "date": "2026-09-23"
+    },
+    {
+     "equipe": "Valence CF",
+     "type": "enjeu",
+     "fait": "Valence est 17e avec 12 points (3 victoires, 3 nuls, 7 défaites). L'équipe n'a pris que 2 points en 7 matchs à domicile, mais a gagné 2 de ses 3 derniers matchs.",
+     "source": "https://www.sportsmole.co.uk/football/valencia/preview/valencia-vs-osasuna-prediction-team-news-lineups_609997.html",
+     "date": "2026-11-27"
+    },
+    {
+     "equipe": "Valence CF",
+     "type": "physique",
+     "fait": "Canos, Diego López et Jesús Vázquez sont absents. José Gayà revient de suspension et Danjuma devrait être de retour.",
+     "source": "https://www.sportsmole.co.uk/football/valencia/preview/valencia-vs-osasuna-prediction-team-news-lineups_609997.html",
+     "date": "2026-11-27"
+    },
+    {
+     "equipe": "Osasuna",
+     "type": "coach",
+     "fait": "Osasuna a limogé Ramis (8 points en 8 journées) et a confirmé le retour de Jagoba Arrasate le 12/10/2026.",
+     "source": "https://www.comuniate.com/noticias/38397/osasuna-sacude-su-banquillo-destituye-a-ramis-y-confirma-el-esperado-regreso-de-jagoba-arrasate",
+     "date": "2026-10-12"
+    },
+    {
+     "equipe": "Osasuna",
+     "type": "physique",
+     "fait": "Catena est suspendu après son rouge contre Málaga, et Herrando (de retour de blessure) pourrait le remplacer. Bretones, Aitor Fernández et Yeboah sont blessés. Budimir (9 buts) sera en pointe.",
+     "source": "https://www.sportsmole.co.uk/football/valencia/preview/valencia-vs-osasuna-prediction-team-news-lineups_609997.html",
+     "date": "2026-11-27"
+    },
+    {
+     "equipe": "Osasuna",
+     "type": "mental",
+     "fait": "Osasuna n'a pris que 3 points en 6 matchs à l'extérieur.",
+     "source": "https://www.sportsmole.co.uk/football/valencia/preview/valencia-vs-osasuna-prediction-team-news-lineups_609997.html",
+     "date": "2026-11-27"
+    }
+   ],
+   "ajustement": 0,
+   "resultat": null,
+   "correct": null
+  },
+  {
+   "id": "2026-11-29-t1-eyupspor-basaksehir",
+   "date": "2026-11-29",
+   "heure": "14:00",
+   "comp": "T1",
+   "competition": "Süper Lig",
+   "tour": "13e journée",
+   "dom": "Eyupspor",
+   "ext": "Buyuksehyr",
+   "dom_affiche": "Eyüpspor",
+   "ext_affiche": "Başakşehir",
+   "neutre": false,
+   "p1": 0.188,
+   "pN": 0.204,
+   "p2": 0.608,
+   "pronostic": "2",
+   "favori": "Başakşehir",
+   "double_chance": null,
+   "p_modele": {
+    "p1": 0.188,
+    "pN": 0.204,
+    "p2": 0.608
+   },
+   "proba_favori": 0.608,
+   "confiance": "Net favori",
+   "score_probable": "0-2",
+   "buts_dom": 0.89,
+   "buts_ext": 2.05,
+   "plus_2_5": 0.564,
+   "facteurs": {
+    "dom": {
+     "rang": 18,
+     "pts": 3,
+     "j": 11,
+     "v": 1,
+     "n": 0,
+     "d": 10,
+     "bp": 3,
+     "bc": 30,
+     "elo": 1218,
+     "elo_septembre": 1357,
+     "derniers": [],
+     "buts_par_match": 3.0
+    },
+    "ext": {
+     "rang": 5,
+     "pts": 20,
+     "j": 12,
+     "v": 6,
+     "n": 2,
+     "d": 4,
+     "bp": 23,
+     "bc": 19,
+     "elo": 1510,
+     "elo_septembre": 1498,
+     "derniers": [
+      {
+       "date": "2026-11-23",
+       "comp": "T1",
+       "adv": "Corum",
+       "lieu": "dom",
+       "score": "4-2",
+       "res": "V"
+      }
+     ],
+     "buts_par_match": 3.5,
+     "jours_repos": 6
+    }
+   },
+   "raisons": [
+    "Écart d'Elo : Eyüpspor 1218, Başakşehir 1510 (293 pts en faveur de Başakşehir).",
+    "Avantage du terrain pour Eyüpspor (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
+    "Eyüpspor en baisse depuis septembre (-140 pts d'Elo).",
+    "Classement : Eyüpspor 18e (3 pts en 11 matchs), Başakşehir 5e (20 pts en 12 matchs)."
+   ],
+   "lecture": "Victoire de Başakşehir (61 %), score probable 0-2. Eyüpspor, dernier, reste sur 9 défaites de suite avec 3 buts marqués en 12 matchs, quand Başakşehir a gagné ses 3 derniers matchs. Il faudrait une réaction d'orgueil du dernier pour changer la donne.",
+   "repere_sportradar": null,
+   "contexte": [
+    {
+     "equipe": "Eyüpspor",
+     "type": "coach",
+     "fait": "Mustafa Dalcı a été nommé le 29/09/2026. Il remplace Özhan Pulat, qui a démissionné après la défaite 8-0 contre Fenerbahçe.",
+     "source": "https://beinsports.com.tr/haber/eyupsporda-mustafa-dalci-donemi-resmen-basladi",
+     "date": "2026-09-29"
+    },
+    {
+     "equipe": "Eyüpspor",
+     "type": "enjeu",
+     "fait": "Eyüpspor est dernier avec 3 points en 12 matchs et reste sur 9 défaites de suite en championnat. L'équipe a marqué 3 buts (pire attaque) et en a encaissé 31 (pire défense).",
+     "source": "https://www.sportsmole.co.uk/football/eyupspor/preview/eyupspor-vs-istanbul-prediction-team-news-lineups_610045.html",
+     "date": "2026-11-27"
+    },
+    {
+     "equipe": "Eyüpspor",
+     "type": "physique",
+     "fait": "Pintor, Talha Ulvan et Giordano sont blessés.",
+     "source": "https://www.sportsmole.co.uk/football/eyupspor/preview/eyupspor-vs-istanbul-prediction-team-news-lineups_610045.html",
+     "date": "2026-11-27"
+    },
+    {
+     "equipe": "Başakşehir",
+     "type": "mental",
+     "fait": "Başakşehir a gagné ses 3 derniers matchs de championnat, dont un 4-2 contre Çorum avec un triplé de Bertuğ Yıldırım sorti du banc. C'est la meilleure attaque sur les 5 dernières journées (13 buts).",
+     "source": "https://www.sportsmole.co.uk/football/eyupspor/preview/eyupspor-vs-istanbul-prediction-team-news-lineups_610045.html",
+     "date": "2026-11-27"
+    },
+    {
+     "equipe": "Başakşehir",
+     "type": "logistique",
+     "fait": "Başakşehir n'a pas de match européen : le club a été éliminé dès le 2e tour de qualification de la Ligue Conférence par Inter Turku (1-1, 0-2) le 30/07/2026.",
+     "source": "https://www.ntv.com.tr/sporskor/basaksehirden-avrupaya-erken-veda-inter-turkuya-karsi-maglubiyet-1735300",
+     "date": "2026-07-30"
+    }
+   ],
+   "ajustement": 0,
+   "resultat": null,
+   "correct": null
+  },
+  {
+   "id": "2026-11-29-i1-sassuolo-naples",
+   "date": "2026-11-29",
+   "heure": "15:00",
+   "comp": "I1",
+   "competition": "Serie A",
+   "tour": "13e journée",
+   "dom": "Sassuolo",
+   "ext": "Napoli",
+   "dom_affiche": "Sassuolo",
+   "ext_affiche": "Naples",
+   "neutre": false,
+   "p1": 0.238,
+   "pN": 0.257,
+   "p2": 0.505,
+   "pronostic": "2",
+   "favori": "Naples",
+   "double_chance": null,
+   "p_modele": {
+    "p1": 0.219,
+    "pN": 0.236,
+    "p2": 0.545
+   },
+   "proba_favori": 0.505,
+   "confiance": "Favori",
+   "score_probable": "0-1",
+   "buts_dom": 0.93,
+   "buts_ext": 1.8,
+   "plus_2_5": 0.514,
+   "facteurs": {
+    "dom": {
+     "rang": 17,
+     "pts": 8,
+     "j": 11,
+     "v": 2,
+     "n": 2,
+     "d": 7,
+     "bp": 16,
+     "bc": 29,
+     "elo": 1571,
+     "elo_septembre": 1644,
+     "derniers": [],
+     "buts_par_match": 4.09
+    },
+    "ext": {
+     "rang": 10,
+     "pts": 15,
+     "j": 11,
+     "v": 4,
+     "n": 3,
+     "d": 4,
+     "bp": 18,
+     "bc": 14,
+     "elo": 1798,
+     "elo_septembre": 1831,
+     "derniers": [
+      {
+       "date": "2026-11-24",
+       "comp": "UCL",
+       "adv": "Man City",
        "lieu": "ext",
        "score": "2-2",
        "res": "N"
+      }
+     ],
+     "buts_par_match": 2.91,
+     "jours_repos": 5
+    }
+   },
+   "raisons": [
+    "Écart d'Elo : Sassuolo 1571, Naples 1798 (227 pts en faveur de Naples).",
+    "Avantage du terrain pour Sassuolo (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
+    "Sassuolo en baisse depuis septembre (-73 pts d'Elo).",
+    "Naples en baisse depuis septembre (-33 pts d'Elo).",
+    "Classement : Sassuolo 17e (8 pts en 11 matchs), Naples 10e (15 pts en 11 matchs)."
+   ],
+   "lecture": "Victoire de Naples (50 %), score probable 0-1. Naples a bien plus de qualité, mais il est privé de De Bruyne, Lobotka et Buongiorno (ajustement de 4 points) et peine sous Allegri. Sassuolo, battu 6 fois de suite avec la pire défense, joue son 2e match sous D'Aversa.",
+   "repere_sportradar": null,
+   "contexte": [
+    {
+     "equipe": "Sassuolo",
+     "type": "coach",
+     "fait": "Aquilani a été limogé le 09/11/2026 et Roberto D'Aversa a été nommé le 10/11/2026. Ce sera son 2e match sur le banc.",
+     "source": "https://www.sosfanta.com/squadra/sassuolo/sassuolo-daversa-ufficiale-nuovo-allenatore-comunicato-contratto-durata/",
+     "date": "2026-11-10"
+    },
+    {
+     "equipe": "Sassuolo",
+     "type": "enjeu",
+     "fait": "Sassuolo est en zone de relégation. L'équipe a perdu ses 6 derniers matchs, n'a gardé sa cage inviolée dans aucun match et a la pire défense du championnat.",
+     "source": "https://www.sportsmole.co.uk/football/sassuolo/preview/sassuolo-vs-napoli-prediction-team-news-lineups_610038.html",
+     "date": "2026-11-27"
+    },
+    {
+     "equipe": "Sassuolo",
+     "type": "physique",
+     "fait": "Adžić (opéré du genou), Volpato, Boloca, Leysen et Koné sont absents. Berardi est attendu titulaire.",
+     "source": "https://www.sportsmole.co.uk/football/sassuolo/preview/sassuolo-vs-napoli-prediction-team-news-lineups_610038.html",
+     "date": "2026-11-27"
+    },
+    {
+     "equipe": "Naples",
+     "type": "physique",
+     "fait": "De Bruyne, Lobotka, Buongiorno, Meret, Badiashile, Alisson Santos et Vergara sont absents. Di Lorenzo a repris l'entraînement mais pourrait être ménagé. Milinković-Savić gardera les buts.",
+     "source": "https://www.sportsmole.co.uk/football/sassuolo/preview/sassuolo-vs-napoli-prediction-team-news-lineups_610038.html",
+     "date": "2026-11-27"
+    },
+    {
+     "equipe": "Naples",
+     "type": "logistique",
+     "fait": "Naples a fait 2-2 à Manchester City en Ligue des champions le mardi 24/11, soit 4 jours de repos. Le club est toujours en zone d'élimination à 3 journées de la fin.",
+     "source": "https://www.sportsmole.co.uk/football/sassuolo/preview/sassuolo-vs-napoli-prediction-team-news-lineups_610038.html",
+     "date": "2026-11-27"
+    },
+    {
+     "equipe": "Naples",
+     "type": "coach",
+     "fait": "Allegri, arrivé cet été pour succéder à Conte, n'a gagné que 6 matchs sur 17 : c'est le pire départ de Naples en championnat depuis 2007.",
+     "source": "https://www.sportsmole.co.uk/football/sassuolo/preview/sassuolo-vs-napoli-prediction-team-news-lineups_610038.html",
+     "date": "2026-11-27"
+    }
+   ],
+   "ajustement": 4,
+   "resultat": null,
+   "correct": null,
+   "ajustement_raison": "Naples privé de trois titulaires habituels (De Bruyne, Lobotka, Buongiorno), confirmés par API-Football et Sports Mole : 4 points retirés à la victoire de Naples."
+  },
+  {
+   "id": "2026-11-29-f1-auxerre-marseille",
+   "date": "2026-11-29",
+   "heure": "15:00",
+   "comp": "F1",
+   "competition": "Ligue 1",
+   "tour": "12e journée",
+   "dom": "Auxerre",
+   "ext": "Marseille",
+   "dom_affiche": "Auxerre",
+   "ext_affiche": "Marseille",
+   "neutre": false,
+   "p1": 0.288,
+   "pN": 0.249,
+   "p2": 0.463,
+   "pronostic": "2",
+   "favori": "Marseille",
+   "double_chance": null,
+   "p_modele": {
+    "p1": 0.288,
+    "pN": 0.249,
+    "p2": 0.463
+   },
+   "proba_favori": 0.463,
+   "confiance": "Léger avantage",
+   "score_probable": "0-1",
+   "buts_dom": 1.07,
+   "buts_ext": 1.54,
+   "plus_2_5": 0.483,
+   "facteurs": {
+    "dom": {
+     "rang": 15,
+     "pts": 10,
+     "j": 10,
+     "v": 3,
+     "n": 1,
+     "d": 6,
+     "bp": 13,
+     "bc": 24,
+     "elo": 1599,
+     "elo_septembre": 1605,
+     "derniers": [],
+     "buts_par_match": 3.7
+    },
+    "ext": {
+     "rang": 5,
+     "pts": 18,
+     "j": 10,
+     "v": 6,
+     "n": 0,
+     "d": 4,
+     "bp": 22,
+     "bc": 14,
+     "elo": 1763,
+     "elo_septembre": 1743,
+     "derniers": [
+      {
+       "date": "2026-11-26",
+       "comp": "UEL",
+       "adv": "Levski Sofia",
+       "lieu": "dom",
+       "score": "1-0",
+       "res": "V"
+      }
+     ],
+     "buts_par_match": 3.6,
+     "jours_repos": 3
+    }
+   },
+   "raisons": [
+    "Écart d'Elo : Auxerre 1599, Marseille 1763 (164 pts en faveur de Marseille).",
+    "Avantage du terrain pour Auxerre (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
+    "Classement : Auxerre 15e (10 pts en 10 matchs), Marseille 5e (18 pts en 10 matchs).",
+    "Marseille a joué il y a 3 jours : peu de récupération."
+   ],
+   "lecture": "Victoire de l'OM (46 %), score probable 0-1. Marseille, 5e, est nettement plus fort et a gagné 5 de ses 6 derniers matchs de Ligue 1. Mais il n'a eu que 2 jours de repos après la Ligue Europa et a perdu au Mans la semaine dernière.",
+   "repere_sportradar": null,
+   "contexte": [
+    {
+     "equipe": "Marseille",
+     "type": "logistique",
+     "fait": "L'OM a battu le Levski Sofia 1-0 en Ligue Europa le jeudi 26/11 (but de Gouiri), ce qui ne lui laisse que 2 jours de repos.",
+     "source": "https://www.sportsmole.co.uk/football/aj-auxerre/preview/auxerre-vs-marseille-prediction-team-news-lineups_609973.html",
+     "date": "2026-11-27"
+    },
+    {
+     "equipe": "Marseille",
+     "type": "mental",
+     "fait": "L'OM est 5e. Il a enchaîné 5 victoires en Ligue 1 avant de perdre 3-2 au Mans lors de la dernière journée.",
+     "source": "https://www.sportsmole.co.uk/football/aj-auxerre/preview/auxerre-vs-marseille-prediction-team-news-lineups_609973.html",
+     "date": "2026-11-27"
+    },
+    {
+     "equipe": "Marseille",
+     "type": "physique",
+     "fait": "Cornelius est toujours blessé à la hanche. Emerson (genou) et Højbjerg (malade) sont incertains.",
+     "source": "https://www.sportsmole.co.uk/football/aj-auxerre/preview/auxerre-vs-marseille-prediction-team-news-lineups_609973.html",
+     "date": "2026-11-27"
+    },
+    {
+     "equipe": "Marseille",
+     "type": "coach",
+     "fait": "Bruno Genesio a été nommé entraîneur de l'OM le 01/07/2026, après le départ d'Habib Beye. Il n'y a pas eu de changement depuis.",
+     "source": "https://www.maxifoot.fr/football/article-65226.htm",
+     "date": "2026-07-01"
+    },
+    {
+     "equipe": "Auxerre",
+     "type": "physique",
+     "fait": "Okoh et Diousse sont blessés aux ligaments croisés. Sékou Fofana a une élongation à l'aine et Loader est incertain (cheville).",
+     "source": "https://www.sportsmole.co.uk/football/aj-auxerre/preview/auxerre-vs-marseille-prediction-team-news-lineups_609973.html",
+     "date": "2026-11-27"
+    },
+    {
+     "equipe": "Auxerre",
+     "type": "enjeu",
+     "fait": "Auxerre est 15e (série récente : D, V, N, D, D, N) et sort d'un 1-1 contre Monaco. Will Still, nommé en juin 2026, est toujours en poste.",
+     "source": "https://www.sportsmole.co.uk/football/aj-auxerre/preview/auxerre-vs-marseille-prediction-team-news-lineups_609973.html",
+     "date": "2026-11-27"
+    }
+   ],
+   "ajustement": 0,
+   "resultat": null,
+   "correct": null
+  },
+  {
+   "id": "2026-11-29-e0-brighton-newcastle",
+   "date": "2026-11-29",
+   "heure": "15:05",
+   "comp": "E0",
+   "competition": "Premier League",
+   "tour": "12e journée",
+   "dom": "Brighton",
+   "ext": "Newcastle",
+   "dom_affiche": "Brighton",
+   "ext_affiche": "Newcastle",
+   "neutre": false,
+   "p1": 0.623,
+   "pN": 0.218,
+   "p2": 0.159,
+   "pronostic": "1",
+   "favori": "Brighton",
+   "double_chance": null,
+   "p_modele": {
+    "p1": 0.623,
+    "pN": 0.218,
+    "p2": 0.159
+   },
+   "proba_favori": 0.623,
+   "confiance": "Net favori",
+   "score_probable": "1-0",
+   "buts_dom": 1.95,
+   "buts_ext": 0.9,
+   "plus_2_5": 0.544,
+   "facteurs": {
+    "dom": {
+     "rang": 2,
+     "pts": 22,
+     "j": 10,
+     "v": 7,
+     "n": 1,
+     "d": 2,
+     "bp": 26,
+     "bc": 7,
+     "elo": 1925,
+     "elo_septembre": 1824,
+     "derniers": [
+      {
+       "date": "2026-11-26",
+       "comp": "UECL",
+       "adv": "Craiova",
+       "lieu": "dom",
+       "score": "4-0",
+       "res": "V"
       }
      ],
      "buts_par_match": 3.3,
      "jours_repos": 3
     },
     "ext": {
-     "rang": 6,
-     "pts": 17,
+     "rang": 12,
+     "pts": 13,
      "j": 11,
-     "v": 4,
-     "n": 5,
-     "d": 2,
-     "bp": 20,
-     "bc": 11,
-     "elo": 1839,
-     "elo_septembre": 1828,
-     "derniers": [
-      {
-       "date": "2026-11-23",
-       "comp": "E0",
-       "adv": "Everton",
-       "lieu": "dom",
-       "score": "4-0",
-       "res": "V"
-      }
-     ],
-     "buts_par_match": 2.82,
-     "jours_repos": 5
-    }
-   },
-   "raisons": [
-    "Écart d'Elo : Manchester United 1805, Brentford 1839 (34 pts en faveur de Brentford).",
-    "Avantage du terrain pour Manchester United (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
-    "Manchester United en baisse depuis septembre (-84 pts d'Elo).",
-    "Classement : Manchester United 19e (8 pts en 10 matchs), Brentford 6e (17 pts en 11 matchs).",
-    "Manchester United a joué il y a 3 jours : peu de récupération.",
-    "Match serré : le nul est une vraie option (28 %)."
-   ],
-   "lecture": "Match ouvert, léger avantage à Manchester United (40 %), double chance 1N à 68 %. Brentford a un meilleur Elo, mais joue sans Igor Thiago (suspendu) ni trois défenseurs ; United, 19e, vient de changer d'entraîneur (Pochettino, depuis le 13/11) et attend Bruno Fernandes. Rappel du 23/11 : Brentford, déjà diminué, avait gagné 4-0.",
-   "repere_sportradar": null,
-   "contexte": [
-    {
-     "equipe": "Manchester United",
-     "type": "coach",
-     "fait": "Mauricio Pochettino a été nommé le 13/11/2026 après le limogeage de Michael Carrick (12/11) ; son premier match était à Anfield le 22/11.",
-     "source": "https://www.aljazeera.com/sports/2026/11/13/manchester-united-new-manager-mauricio-pochettino-usa-soccer",
-     "date": "2026-11-13"
-    },
-    {
-     "equipe": "Manchester United",
-     "type": "coach",
-     "fait": "Sous Pochettino : défaite 4-0 à Liverpool puis nul 2-2 contre le Sporting en Ligue des champions cette semaine.",
-     "source": "https://www.rotowire.com/betting/soccer/game/manchester-united-vs-brentford-odds-2026-11-28-2645312",
-     "date": "2026-11-28"
-    },
-    {
-     "equipe": "Manchester United",
-     "type": "physique",
-     "fait": "Bruno Fernandes (malade) sera évalué le matin du match ; Baleba (10-12 semaines) et Rashford sont absents.",
-     "source": "https://www.rotowire.com/betting/soccer/game/manchester-united-vs-brentford-odds-2026-11-28-2645312",
-     "date": "2026-11-28"
-    },
-    {
-     "equipe": "Brentford",
-     "type": "physique",
-     "fait": "Igor Thiago purge une suspension de 3 matchs qui inclut le déplacement à Old Trafford.",
-     "source": "https://dailycannon.com/2026/11/brentford-igor-thiago-arsenal-ban/",
-     "date": "2026-11-11"
-    },
-    {
-     "equipe": "Brentford",
-     "type": "physique",
-     "fait": "Keith Andrews est privé de Rico Henry, Aaron Hickey et Nathan Collins (blessés), mais Brentford sort d'un 4-0 contre Everton.",
-     "source": "https://www.rotowire.com/betting/soccer/game/manchester-united-vs-brentford-odds-2026-11-28-2645312",
-     "date": "2026-11-28"
-    }
-   ],
-   "ajustement": 0,
-   "resultat": null,
-   "correct": null
-  },
-  {
-   "id": "2026-11-28-sp1-malaga-athletic-bilbao",
-   "date": "2026-11-28",
-   "heure": "16:15",
-   "comp": "SP1",
-   "competition": "Liga",
-   "tour": "14e journée",
-   "dom": "Malaga",
-   "ext": "Ath Bilbao",
-   "dom_affiche": "Málaga",
-   "ext_affiche": "Athletic Bilbao",
-   "neutre": false,
-   "p1": 0.277,
-   "pN": 0.263,
-   "p2": 0.46,
-   "pronostic": "2",
-   "favori": "Athletic Bilbao",
-   "double_chance": null,
-   "p_modele": {
-    "p1": 0.277,
-    "pN": 0.263,
-    "p2": 0.46
-   },
-   "proba_favori": 0.46,
-   "confiance": "Léger avantage",
-   "score_probable": "0-1",
-   "buts_dom": 1.03,
-   "buts_ext": 1.53,
-   "plus_2_5": 0.473,
-   "facteurs": {
-    "dom": {
-     "rang": 20,
-     "pts": 5,
-     "j": 12,
-     "v": 0,
-     "n": 5,
-     "d": 7,
-     "bp": 9,
-     "bc": 23,
-     "elo": 1528,
-     "elo_septembre": 1558,
-     "derniers": [],
-     "buts_par_match": 2.67
-    },
-    "ext": {
-     "rang": 9,
-     "pts": 16,
-     "j": 12,
-     "v": 4,
+     "v": 3,
      "n": 4,
      "d": 4,
      "bp": 15,
-     "bc": 12,
-     "elo": 1715,
-     "elo_septembre": 1682,
+     "bc": 18,
+     "elo": 1774,
+     "elo_septembre": 1822,
      "derniers": [],
-     "buts_par_match": 2.25
+     "buts_par_match": 3.0
     }
    },
    "raisons": [
-    "Écart d'Elo : Málaga 1528, Athletic Bilbao 1715 (187 pts en faveur de Athletic Bilbao).",
-    "Avantage du terrain pour Málaga (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
-    "Málaga en baisse depuis septembre (-30 pts d'Elo).",
-    "Athletic Bilbao en forme depuis septembre (+34 pts d'Elo).",
-    "Classement : Málaga 20e (5 pts en 12 matchs), Athletic Bilbao 9e (16 pts en 12 matchs)."
+    "Écart d'Elo : Brighton 1925, Newcastle 1774 (150 pts en faveur de Brighton).",
+    "Avantage du terrain pour Brighton (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
+    "Brighton en forme depuis septembre (+101 pts d'Elo).",
+    "Newcastle en baisse depuis septembre (-47 pts d'Elo).",
+    "Classement : Brighton 2e (22 pts en 10 matchs), Newcastle 12e (13 pts en 11 matchs).",
+    "Brighton a joué il y a 3 jours : peu de récupération."
    ],
-   "lecture": "Victoire de l'Athletic (46 %), score probable 0-1. L'Athletic a 187 points d'Elo de plus face au dernier de Liga, qui n'a toujours pas gagné. Mais Bilbao est privé de Vivian, Guruzeta et Sannadi : un nul (26 %) ou un premier succès de Málaga restent possibles.",
+   "lecture": "Victoire de Brighton (62 %), score probable 1-0. Le 2e, meilleure attaque et invaincu à domicile, reçoit un Newcastle 13e privé de son gardien Jaouen. Brighton n'a eu que 2 jours de repos et sera sans Costinha ni Mitoma : une rotation peut l'affaiblir.",
    "repere_sportradar": null,
    "contexte": [
     {
-     "equipe": "Málaga",
-     "type": "coach",
-     "fait": "Juanfran Funes est toujours l'entraîneur, mais son maintien était discuté début novembre ; Málaga n'a toujours pas gagné en Liga.",
-     "source": "https://www.fichajes.net/noticias/nombres-banquillo-malaga-cf-20261107.html",
-     "date": "2026-11-07"
-    },
-    {
-     "equipe": "Málaga",
-     "type": "physique",
-     "fait": "Rafita Garrido (ischios), Aarón Ochoa (ménisque) et Lobete (ligament croisé) sont forfaits.",
-     "source": "https://www.comuniate.com/partido/26/6/14/malaga-athletic-club",
-     "date": "2026-11-28"
-    },
-    {
-     "equipe": "Málaga",
+     "equipe": "Brighton",
      "type": "enjeu",
-     "fait": "Málaga, 20e avec 5 points, n'a gagné aucun de ses 6 matchs à domicile (3 nuls, 3 défaites).",
-     "source": "https://www.comuniate.com/partido/26/6/14/malaga-athletic-club",
-     "date": "2026-11-28"
-    },
-    {
-     "equipe": "Athletic Bilbao",
-     "type": "physique",
-     "fait": "L'Athletic est privé de Dani Vivian, Guruzeta (ligament croisé), Sannadi, Asier Hierro et Unai Egiluz.",
-     "source": "https://www.comuniate.com/partido/26/6/14/malaga-athletic-club",
-     "date": "2026-11-28"
-    }
-   ],
-   "ajustement": 0,
-   "resultat": null,
-   "correct": null
-  },
-  {
-   "id": "2026-11-28-t1-gaziantep-amedspor",
-   "date": "2026-11-28",
-   "heure": "17:00",
-   "comp": "T1",
-   "competition": "Süper Lig",
-   "tour": "13e journée",
-   "dom": "Gaziantep",
-   "ext": "Amedspor",
-   "dom_affiche": "Gaziantep",
-   "ext_affiche": "Amedspor",
-   "neutre": false,
-   "p1": 0.237,
-   "pN": 0.232,
-   "p2": 0.531,
-   "pronostic": "2",
-   "favori": "Amedspor",
-   "double_chance": null,
-   "p_modele": {
-    "p1": 0.237,
-    "pN": 0.232,
-    "p2": 0.531
-   },
-   "proba_favori": 0.531,
-   "confiance": "Favori",
-   "score_probable": "0-1",
-   "buts_dom": 1.01,
-   "buts_ext": 1.82,
-   "plus_2_5": 0.536,
-   "facteurs": {
-    "dom": {
-     "rang": 16,
-     "pts": 8,
-     "j": 12,
-     "v": 2,
-     "n": 2,
-     "d": 8,
-     "bp": 9,
-     "bc": 20,
-     "elo": 1318,
-     "elo_septembre": 1402,
-     "derniers": [],
-     "buts_par_match": 2.42
-    },
-    "ext": {
-     "rang": 3,
-     "pts": 23,
-     "j": 12,
-     "v": 7,
-     "n": 2,
-     "d": 3,
-     "bp": 28,
-     "bc": 17,
-     "elo": 1545,
-     "elo_septembre": 1501,
-     "derniers": [],
-     "buts_par_match": 3.75
-    }
-   },
-   "raisons": [
-    "Écart d'Elo : Gaziantep 1318, Amedspor 1545 (227 pts en faveur de Amedspor).",
-    "Avantage du terrain pour Gaziantep (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
-    "Gaziantep en baisse depuis septembre (-84 pts d'Elo).",
-    "Amedspor en forme depuis septembre (+44 pts d'Elo).",
-    "Classement : Gaziantep 16e (8 pts en 12 matchs), Amedspor 3e (23 pts en 12 matchs)."
-   ],
-   "lecture": "Victoire d'Amedspor (53 %), score probable 0-1. Amedspor, 3e, a 227 points d'Elo de plus que Gaziantep, qui sortait de six défaites de suite. Volkan Demirel dirige ici son premier match de championnat avec Gaziantep : l'effet « nouvel entraîneur » est la principale inconnue.",
-   "repere_sportradar": null,
-   "contexte": [
-    {
-     "equipe": "Gaziantep",
-     "type": "coach",
-     "fait": "Gaziantep a commencé avec Mirel Radoi, parti après la 3e journée, puis Orhan Ak ; l'équipe restait sur 6 défaites de suite.",
-     "source": "https://www.beinsports.com.tr/haber/gaziantep-fkdan-tarihindeki-en-kotu-baslangic?amp=1",
-     "date": "2026-11-09"
-    },
-    {
-     "equipe": "Gaziantep",
-     "type": "coach",
-     "fait": "Volkan Demirel a signé le 16/11/2026 comme nouvel entraîneur de Gaziantep : c'est son premier match de championnat sur le banc.",
-     "source": "https://beinsports.com.tr/haber/gaziantep-fkde-volkan-demirel-donemi-resmen-basladi",
-     "date": "2026-11-16"
-    }
-   ],
-   "ajustement": 0,
-   "resultat": null,
-   "correct": null
-  },
-  {
-   "id": "2026-11-28-f1-angers-lens",
-   "date": "2026-11-28",
-   "heure": "17:15",
-   "comp": "F1",
-   "competition": "Ligue 1",
-   "tour": "12e journée",
-   "dom": "Angers",
-   "ext": "Lens",
-   "dom_affiche": "Angers",
-   "ext_affiche": "Lens",
-   "neutre": false,
-   "p1": 0.267,
-   "pN": 0.25,
-   "p2": 0.483,
-   "pronostic": "2",
-   "favori": "Lens",
-   "double_chance": null,
-   "p_modele": {
-    "p1": 0.267,
-    "pN": 0.25,
-    "p2": 0.483
-   },
-   "proba_favori": 0.483,
-   "confiance": "Favori",
-   "score_probable": "0-1",
-   "buts_dom": 1.03,
-   "buts_ext": 1.59,
-   "plus_2_5": 0.487,
-   "facteurs": {
-    "dom": {
-     "rang": 16,
-     "pts": 8,
-     "j": 10,
-     "v": 2,
-     "n": 2,
-     "d": 6,
-     "bp": 9,
-     "bc": 19,
-     "elo": 1529,
-     "elo_septembre": 1572,
-     "derniers": [],
-     "buts_par_match": 2.8
-    },
-    "ext": {
-     "rang": 11,
-     "pts": 13,
-     "j": 10,
-     "v": 4,
-     "n": 1,
-     "d": 5,
-     "bp": 17,
-     "bc": 15,
-     "elo": 1710,
-     "elo_septembre": 1762,
-     "derniers": [
-      {
-       "date": "2026-11-24",
-       "comp": "UCL",
-       "adv": "RB Leipzig",
-       "lieu": "ext",
-       "score": "1-3",
-       "res": "D"
-      }
-     ],
-     "buts_par_match": 3.2,
-     "jours_repos": 4
-    }
-   },
-   "raisons": [
-    "Écart d'Elo : Angers 1529, Lens 1710 (181 pts en faveur de Lens).",
-    "Avantage du terrain pour Angers (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
-    "Angers en baisse depuis septembre (-42 pts d'Elo).",
-    "Lens en baisse depuis septembre (-52 pts d'Elo).",
-    "Classement : Angers 16e (8 pts en 10 matchs), Lens 11e (13 pts en 10 matchs)."
-   ],
-   "lecture": "Victoire de Lens (48 %), score probable 0-1. Lens a 181 points d'Elo de plus, mais il a joué à Leipzig mardi (défaite 3-1), il est privé d'Edouard et Aguilar, et Digard n'est arrivé que mi-novembre. Angers à domicile peut accrocher un nul (25 %).",
-   "repere_sportradar": null,
-   "contexte": [
-    {
-     "equipe": "Lens",
-     "type": "coach",
-     "fait": "Didier Digard a remplacé Yannick Cahuzac le 14/11, lui-même successeur de Dino Toppmöller : 3e entraîneur de la saison.",
-     "source": "https://www.dhnet.be/dernieres-depeches/2026/11/14/ligue-1-didier-digard-remplace-yannick-cahuzac-sur-le-banc-lensois-NRBKZJCO3NAADNY6HTYGNYB5BM/",
-     "date": "2026-11-14"
-    },
-    {
-     "equipe": "Lens",
-     "type": "coach",
-     "fait": "Pour son premier match, Digard a obtenu un nul 1-1 contre Toulouse le 21/11.",
-     "source": "https://www.flashscore.fr/actualites/football-ligue-1-essayer-de-rouvrir-leurs-plaies-toulouse-veut-tester-le-rc-lens-de-digard/pp8cwspQ/",
-     "date": "2026-11-21"
-    },
-    {
-     "equipe": "Lens",
-     "type": "logistique",
-     "fait": "Lens a perdu 3-1 à Leipzig en Ligue des champions mardi.",
-     "source": "https://www.sportschau.de/live-und-ergebnisse/fussball/uefa-champions-league/ma12518001/rb-leipzig_rc-lens/spiel-spiele-und-ergebnisse",
-     "date": "2026-11-24"
-    },
-    {
-     "equipe": "Angers",
-     "type": "coach",
-     "fait": "Stéphane Gilli entraîne Angers depuis le 9 juin 2026.",
-     "source": "https://www.maxifoot.fr/info-457449_260609/football.php",
-     "date": "2026-06-09"
-    }
-   ],
-   "ajustement": 0,
-   "resultat": null,
-   "correct": null
-  },
-  {
-   "id": "2026-11-28-i1-torino-lazio",
-   "date": "2026-11-28",
-   "heure": "18:00",
-   "comp": "I1",
-   "competition": "Serie A",
-   "tour": "13e journée",
-   "dom": "Torino",
-   "ext": "Lazio",
-   "dom_affiche": "Torino",
-   "ext_affiche": "Lazio",
-   "neutre": false,
-   "p1": 0.265,
-   "pN": 0.273,
-   "p2": 0.462,
-   "pronostic": "2",
-   "favori": "Lazio",
-   "double_chance": null,
-   "p_modele": {
-    "p1": 0.25,
-    "pN": 0.258,
-    "p2": 0.492
-   },
-   "proba_favori": 0.462,
-   "confiance": "Léger avantage",
-   "score_probable": "0-1",
-   "buts_dom": 1.01,
-   "buts_ext": 1.66,
-   "plus_2_5": 0.499,
-   "facteurs": {
-    "dom": {
-     "rang": 12,
-     "pts": 14,
-     "j": 11,
-     "v": 4,
-     "n": 2,
-     "d": 5,
-     "bp": 15,
-     "bc": 17,
-     "elo": 1680,
-     "elo_septembre": 1641,
-     "derniers": [],
-     "buts_par_match": 2.91
-    },
-    "ext": {
-     "rang": 1,
-     "pts": 29,
-     "j": 11,
-     "v": 9,
-     "n": 2,
-     "d": 0,
-     "bp": 25,
-     "bc": 9,
-     "elo": 1863,
-     "elo_septembre": 1757,
-     "derniers": [],
-     "buts_par_match": 3.09
-    }
-   },
-   "raisons": [
-    "Écart d'Elo : Torino 1680, Lazio 1863 (183 pts en faveur de Lazio).",
-    "Avantage du terrain pour Torino (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
-    "Torino en forme depuis septembre (+39 pts d'Elo).",
-    "Lazio en forme depuis septembre (+107 pts d'Elo).",
-    "Classement : Torino 12e (14 pts en 11 matchs), Lazio 1e (29 pts en 11 matchs)."
-   ],
-   "lecture": "Victoire de la Lazio (46 % après ajustement), score probable 0-1. Le leader invaincu de Gattuso a 183 points d'Elo de plus qu'un Torino qui n'a gagné qu'une fois en cinq matchs. On a retiré 3 points à la Lazio, privée de Taylor, Tavares, Sutalo et Marusic : le nul (27 %) est l'alternative crédible.",
-   "repere_sportradar": null,
-   "contexte": [
-    {
-     "equipe": "Torino",
-     "type": "coach",
-     "fait": "Ignazio Abate entraîne le Torino depuis le 12/06/2026, où il a succédé à D'Aversa (avant la saison).",
-     "source": "https://www.corrieredellosport.it/news/calcio/serie-a/torino/2026/06/12-149150590/torino_ufficiale_l_addio_di_d_aversa_il_comunicato",
-     "date": "2026-06-12"
-    },
-    {
-     "equipe": "Torino",
-     "type": "mental",
-     "fait": "Le Torino a une seule victoire sur ses 5 derniers matchs et reste sur une défaite 1-0 contre Naples ; Ismajli, Israel et Belghali sont indisponibles.",
-     "source": "https://www.goal.com/it/notizie/torino-lazio-anteprime-ultime-notizie-indisponibili/blt8404cda48ca5a2da",
+     "fait": "Brighton est 2e, à 6 points d'Arsenal, avec la meilleure attaque (26 buts). L'équipe est invaincue à domicile mais a perdu 2-0 à Hull lors de la dernière journée.",
+     "source": "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/preview/brighton-vs-newcastle-prediction-team-news-lineups_610048.html",
      "date": "2026-11-27"
     },
     {
-     "equipe": "Lazio",
-     "type": "coach",
-     "fait": "Gennaro Gattuso entraîne la Lazio depuis le 23/06/2026 (après Sarri).",
-     "source": "https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/06/23-149409161/gattuso_il_nuovo_allenatore_della_lazio_arriva_l_ufficialit_il_comunicato",
-     "date": "2026-06-23"
+     "equipe": "Brighton",
+     "type": "logistique",
+     "fait": "Brighton a battu Universitatea Craiova 4-0 en Ligue Conférence le jeudi 26/11, ce qui lui laisse 2 jours de repos. Sports Mole prévoit plusieurs changements, dont Kostoulas à la place de Rutter.",
+     "source": "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/preview/brighton-vs-newcastle-prediction-team-news-lineups_610048.html",
+     "date": "2026-11-27"
     },
     {
-     "equipe": "Lazio",
-     "type": "enjeu",
-     "fait": "La Lazio est leader invaincue (10 victoires, 2 nuls) et sort d'un 3-0 contre Lecce.",
-     "source": "https://www.lazionews.eu/notizie/probabili-formazioni-torino-lazio/",
-     "date": "2026-11-28"
-    },
-    {
-     "equipe": "Lazio",
+     "equipe": "Brighton",
      "type": "physique",
-     "fait": "Taylor, Tavares, Sutalo et Marusic sont forfaits ; Dele-Bashiru remplace Taylor et Zaccagni revient.",
-     "source": "https://www.toro.it/toro/partite/torino-lazio-probabile-formazione-gattuso-26-27/1449325/",
-     "date": "2026-11-28"
+     "fait": "L'arrière droit Costinha est suspendu et Wieffer devrait le remplacer. Mitoma, Ferguson, Tzimas, Hadjam, Yalcouye et Yohanna sont blessés.",
+     "source": "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/preview/brighton-vs-newcastle-prediction-team-news-lineups_610048.html",
+     "date": "2026-11-27"
+    },
+    {
+     "equipe": "Newcastle",
+     "type": "coach",
+     "fait": "Eddie Howe a quitté le club fin juillet 2026 et Matthias Jaissle a été nommé entraîneur le 05/08/2026.",
+     "source": "https://www.itv.com/news/tyne-tees/2026-08-05/newcastle-united-confirm-appointment-of-matthias-jaissle-as-new-head-coach",
+     "date": "2026-08-05"
+    },
+    {
+     "equipe": "Newcastle",
+     "type": "enjeu",
+     "fait": "Newcastle est 13e, à 4 points de la zone rouge, et n'a gagné aucun de ses 3 derniers matchs de championnat (dernier : 2-2 contre Arsenal). Le club n'a pas de match européen.",
+     "source": "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/preview/brighton-vs-newcastle-prediction-team-news-lineups_610048.html",
+     "date": "2026-11-27"
+    },
+    {
+     "equipe": "Newcastle",
+     "type": "physique",
+     "fait": "Le gardien Ewen Jaouen est absent jusqu'à mi-décembre (ischio-jambiers) et Hornicek est pressenti dans les buts. Joelinton (cuisse) devrait revenir début décembre.",
+     "source": "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/preview/brighton-vs-newcastle-prediction-team-news-lineups_610048.html",
+     "date": "2026-11-27"
     }
    ],
-   "ajustement": 3,
+   "ajustement": 0,
    "resultat": null,
-   "correct": null,
-   "ajustement_raison": "Lazio privée de quatre titulaires (Taylor, Tavares, Sutalo, Marusic), annoncés par la presse spécialisée du club : -3 points sur la victoire de la Lazio."
+   "correct": null
   },
   {
-   "id": "2026-11-28-e0-ipswich-aston-villa",
-   "date": "2026-11-28",
-   "heure": "18:30",
+   "id": "2026-11-29-e0-crystal-palace-hull-city",
+   "date": "2026-11-29",
+   "heure": "15:05",
    "comp": "E0",
    "competition": "Premier League",
    "tour": "12e journée",
-   "dom": "Ipswich",
-   "ext": "Aston Villa",
-   "dom_affiche": "Ipswich",
-   "ext_affiche": "Aston Villa",
+   "dom": "Crystal Palace",
+   "ext": "Hull",
+   "dom_affiche": "Crystal Palace",
+   "ext_affiche": "Hull City",
    "neutre": false,
-   "p1": 0.244,
-   "pN": 0.232,
-   "p2": 0.523,
-   "pronostic": "2",
-   "favori": "Aston Villa",
+   "p1": 0.584,
+   "pN": 0.236,
+   "p2": 0.18,
+   "pronostic": "1",
+   "favori": "Crystal Palace",
    "double_chance": null,
    "p_modele": {
-    "p1": 0.244,
-    "pN": 0.232,
-    "p2": 0.523
+    "p1": 0.584,
+    "pN": 0.236,
+    "p2": 0.18
    },
-   "proba_favori": 0.523,
+   "proba_favori": 0.584,
    "confiance": "Favori",
-   "score_probable": "0-1",
-   "buts_dom": 1.01,
-   "buts_ext": 1.76,
-   "plus_2_5": 0.524,
+   "score_probable": "1-0",
+   "buts_dom": 1.85,
+   "buts_ext": 0.95,
+   "plus_2_5": 0.532,
    "facteurs": {
     "dom": {
-     "rang": 15,
-     "pts": 11,
+     "rang": 20,
+     "pts": 7,
      "j": 11,
-     "v": 3,
-     "n": 2,
-     "d": 6,
-     "bp": 15,
-     "bc": 22,
-     "elo": 1647,
-     "elo_septembre": 1634,
-     "derniers": [],
-     "buts_par_match": 3.36
-    },
-    "ext": {
-     "rang": 11,
-     "pts": 14,
-     "j": 11,
-     "v": 3,
-     "n": 5,
-     "d": 3,
-     "bp": 14,
-     "bc": 17,
-     "elo": 1854,
-     "elo_septembre": 1860,
-     "derniers": [
-      {
-       "date": "2026-11-24",
-       "comp": "UCL",
-       "adv": "Galatasaray",
-       "lieu": "ext",
-       "score": "0-1",
-       "res": "D"
-      }
-     ],
-     "buts_par_match": 2.82,
-     "jours_repos": 4
-    }
-   },
-   "raisons": [
-    "Écart d'Elo : Ipswich 1647, Aston Villa 1854 (206 pts en faveur de Aston Villa).",
-    "Avantage du terrain pour Ipswich (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
-    "Classement : Ipswich 15e (11 pts en 11 matchs), Aston Villa 11e (14 pts en 11 matchs)."
-   ],
-   "lecture": "Victoire d'Aston Villa (52 %), score probable 0-1. Villa a 206 points d'Elo de plus, mais sort d'une défaite à Galatasaray mardi et d'un 0-0 contre Sunderland. Ipswich récupère Leif Davis et Lukic : un résultat du promu (48 % de chances de ne pas perdre) n'aurait rien d'étonnant.",
-   "repere_sportradar": null,
-   "contexte": [
-    {
-     "equipe": "Ipswich",
-     "type": "coach",
-     "fait": "Gary O'Neil est l'entraîneur d'Ipswich depuis juin 2026, où il a succédé à Kieran McKenna (avant la saison).",
-     "source": "https://www.beinsports.com/en-us/soccer/premier-league/articles/ipswich-finalise-oneil-appointment-after-mckenna-exit-2026-06-23",
-     "date": "2026-06-23"
-    },
-    {
-     "equipe": "Ipswich",
-     "type": "physique",
-     "fait": "Leif Davis revient de blessure et sera titulaire selon O'Neil, Sasa Lukic est de nouveau apte. Ipswich reste sur une défaite 2-0 à Tottenham.",
-     "source": "https://www.rotowire.com/betting/soccer/game/ipswich-town-vs-aston-villa-odds-2026-11-28-2645310",
-     "date": "2026-11-28"
-    },
-    {
-     "equipe": "Aston Villa",
-     "type": "logistique",
-     "fait": "Villa a perdu 1-0 à Galatasaray en Ligue des champions le 24/11, après un 0-0 contre Sunderland.",
-     "source": "https://www.rotowire.com/betting/soccer/game/ipswich-town-vs-aston-villa-odds-2026-11-28-2645310",
-     "date": "2026-11-28"
-    },
-    {
-     "equipe": "Aston Villa",
-     "type": "physique",
-     "fait": "Amadou Onana (genou, retour visé au printemps) et Ruggeri sont absents, Matty Cash est disponible.",
-     "source": "https://www.rotowire.com/betting/soccer/game/ipswich-town-vs-aston-villa-odds-2026-11-28-2645310",
-     "date": "2026-11-28"
-    }
-   ],
-   "ajustement": 0,
-   "resultat": null,
-   "correct": null
-  },
-  {
-   "id": "2026-11-28-sp1-elche-atletico-de-madrid",
-   "date": "2026-11-28",
-   "heure": "18:30",
-   "comp": "SP1",
-   "competition": "Liga",
-   "tour": "14e journée",
-   "dom": "Elche",
-   "ext": "Ath Madrid",
-   "dom_affiche": "Elche",
-   "ext_affiche": "Atlético de Madrid",
-   "neutre": false,
-   "p1": 0.237,
-   "pN": 0.241,
-   "p2": 0.522,
-   "pronostic": "2",
-   "favori": "Atlético de Madrid",
-   "double_chance": null,
-   "p_modele": {
-    "p1": 0.237,
-    "pN": 0.241,
-    "p2": 0.522
-   },
-   "proba_favori": 0.522,
-   "confiance": "Favori",
-   "score_probable": "0-1",
-   "buts_dom": 0.94,
-   "buts_ext": 1.69,
-   "plus_2_5": 0.488,
-   "facteurs": {
-    "dom": {
-     "rang": 19,
-     "pts": 11,
-     "j": 13,
      "v": 2,
-     "n": 5,
-     "d": 6,
-     "bp": 15,
-     "bc": 21,
-     "elo": 1622,
-     "elo_septembre": 1609,
-     "derniers": [
-      {
-       "date": "2026-11-23",
-       "comp": "SP1",
-       "adv": "Levante",
-       "lieu": "ext",
-       "score": "1-1",
-       "res": "N"
-      }
-     ],
-     "buts_par_match": 2.77,
-     "jours_repos": 5
-    },
-    "ext": {
-     "rang": 3,
-     "pts": 28,
-     "j": 12,
-     "v": 9,
      "n": 1,
-     "d": 2,
-     "bp": 23,
-     "bc": 10,
-     "elo": 1859,
-     "elo_septembre": 1816,
-     "derniers": [
-      {
-       "date": "2026-11-25",
-       "comp": "UCL",
-       "adv": "Viking",
-       "lieu": "dom",
-       "score": "2-0",
-       "res": "V"
-      }
-     ],
-     "buts_par_match": 2.75,
-     "jours_repos": 3
-    }
-   },
-   "raisons": [
-    "Écart d'Elo : Elche 1622, Atlético de Madrid 1859 (237 pts en faveur de Atlético de Madrid).",
-    "Avantage du terrain pour Elche (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
-    "Atlético de Madrid en forme depuis septembre (+43 pts d'Elo).",
-    "Classement : Elche 19e (11 pts en 13 matchs), Atlético de Madrid 3e (28 pts en 12 matchs).",
-    "Atlético de Madrid a joué il y a 3 jours : peu de récupération."
-   ],
-   "lecture": "Victoire de l'Atlético (52 %), score probable 0-1. L'Atlético a 237 points d'Elo de plus et a gagné 6 de ses 7 déplacements ; Elche n'a pas gagné chez lui. Sans Sørloth, Lookman ni Romero, l'Atlético peut manquer de tranchant.",
-   "repere_sportradar": null,
-   "contexte": [
-    {
-     "equipe": "Elche",
-     "type": "physique",
-     "fait": "Rubén Sánchez est forfait (adducteur) et Lemar est incertain.",
-     "source": "https://www.comuniate.com/partido/26/3/14/elche-atletico",
-     "date": "2026-11-28"
-    },
-    {
-     "equipe": "Elche",
-     "type": "enjeu",
-     "fait": "Elche, 19e, n'a gagné aucun de ses 6 matchs à domicile (1 nul, 5 défaites, 4 buts marqués, 14 encaissés).",
-     "source": "https://www.comuniate.com/partido/26/3/14/elche-atletico",
-     "date": "2026-11-28"
-    },
-    {
-     "equipe": "Atlético de Madrid",
-     "type": "physique",
-     "fait": "Cuti Romero, Lookman (genou) et Sørloth (rechute musculaire du 25/11) sont forfaits.",
-     "source": "https://www.comuniate.com/partido/26/3/14/elche-atletico",
-     "date": "2026-11-28"
-    },
-    {
-     "equipe": "Atlético de Madrid",
-     "type": "enjeu",
-     "fait": "L'Atlético a gagné 6 de ses 7 matchs à l'extérieur.",
-     "source": "https://www.comuniate.com/partido/26/3/14/elche-atletico",
-     "date": "2026-11-28"
-    }
-   ],
-   "ajustement": 0,
-   "resultat": null,
-   "correct": null
-  },
-  {
-   "id": "2026-11-28-d1-vfb-stuttgart-eintracht-francfort",
-   "date": "2026-11-28",
-   "heure": "18:30",
-   "comp": "D1",
-   "competition": "Bundesliga",
-   "tour": "11e journée",
-   "dom": "Stuttgart",
-   "ext": "Ein Frankfurt",
-   "dom_affiche": "VfB Stuttgart",
-   "ext_affiche": "Eintracht Francfort",
-   "neutre": false,
-   "p1": 0.5,
-   "pN": 0.268,
-   "p2": 0.232,
-   "pronostic": "1",
-   "favori": "VfB Stuttgart",
-   "double_chance": null,
-   "p_modele": {
-    "p1": 0.5,
-    "pN": 0.268,
-    "p2": 0.232
-   },
-   "proba_favori": 0.5,
-   "confiance": "Favori",
-   "score_probable": "2-1",
-   "buts_dom": 1.79,
-   "buts_ext": 1.18,
-   "plus_2_5": 0.569,
-   "facteurs": {
-    "dom": {
-     "rang": 9,
-     "pts": 13,
-     "j": 10,
-     "v": 4,
-     "n": 1,
-     "d": 5,
-     "bp": 15,
-     "bc": 15,
-     "elo": 1732,
-     "elo_septembre": 1758,
-     "derniers": [
-      {
-       "date": "2026-11-25",
-       "comp": "UCL",
-       "adv": "Inter",
-       "lieu": "ext",
-       "score": "0-2",
-       "res": "D"
-      }
-     ],
-     "buts_par_match": 3.0,
-     "jours_repos": 3
-    },
-    "ext": {
-     "rang": 7,
-     "pts": 15,
-     "j": 10,
-     "v": 4,
-     "n": 3,
-     "d": 3,
-     "bp": 16,
-     "bc": 20,
-     "elo": 1681,
-     "elo_septembre": 1685,
-     "derniers": [],
-     "buts_par_match": 3.6
-    }
-   },
-   "raisons": [
-    "Écart d'Elo : VfB Stuttgart 1732, Eintracht Francfort 1681 (51 pts en faveur de VfB Stuttgart).",
-    "Avantage du terrain pour VfB Stuttgart (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
-    "VfB Stuttgart en baisse depuis septembre (-26 pts d'Elo).",
-    "Classement : VfB Stuttgart 9e (13 pts en 10 matchs), Eintracht Francfort 7e (15 pts en 10 matchs).",
-    "VfB Stuttgart a joué il y a 3 jours : peu de récupération."
-   ],
-   "lecture": "Victoire de Stuttgart (50 %), score probable 2-1. Stuttgart a un meilleur Elo et joue à domicile, mais il a joué à l'Inter mercredi alors que Francfort, sans Coupe d'Europe, est reposé et invaincu sur ses quatre derniers matchs. Match plus serré que l'écart d'Elo ne le dit.",
-   "repere_sportradar": null,
-   "contexte": [
-    {
-     "equipe": "VfB Stuttgart",
-     "type": "logistique",
-     "fait": "Stuttgart a perdu 2-0 à l'Inter en Ligue des champions le mercredi 25 novembre.",
-     "source": "https://www.espn.com/soccer/match/_/gameId/401915376/vfb-stuttgart-internazionale",
-     "date": "2026-11-25"
-    },
-    {
-     "equipe": "VfB Stuttgart",
-     "type": "mental",
-     "fait": "Stuttgart (entraîneur Sebastian Hoeneß) est invaincu lors de ses trois derniers matchs de Bundesliga, dont un 0-0 contre Schalke, et n'a pas de souci d'effectif signalé.",
-     "source": "https://footballwhispers.com/blog/stuttgart-vs-eintracht-frankfurt-prediction-28-11-2026/",
-     "date": "2026-11-26"
-    },
-    {
-     "equipe": "Eintracht Francfort",
-     "type": "coach",
-     "fait": "Adi Hütter entraîne Francfort depuis le 1er juillet 2026 ; il a succédé à Albert Riera, parti d'un commun accord le 17 mai 2026. Le changement a eu lieu avant la saison.",
-     "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Bundesliga",
-     "date": "2026-07-01"
-    },
-    {
-     "equipe": "Eintracht Francfort",
-     "type": "mental",
-     "fait": "Francfort reste sur quatre matchs sans défaite (3 victoires, 1 nul) et Can Uzun pourrait revenir après une maladie.",
-     "source": "https://footballwhispers.com/blog/stuttgart-vs-eintracht-frankfurt-prediction-28-11-2026/",
-     "date": "2026-11-26"
-    },
-    {
-     "equipe": "Eintracht Francfort",
-     "type": "logistique",
-     "fait": "Francfort ne dispute aucune coupe d'Europe en 2026-27 : il est reposé face à un Stuttgart qui a joué mercredi.",
-     "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Eintracht_Frankfurt_season",
-     "date": "2026-11-28"
-    }
-   ],
-   "ajustement": 0,
-   "resultat": null,
-   "correct": null
-  },
-  {
-   "id": "2026-11-28-i1-inter-milan-genoa",
-   "date": "2026-11-28",
-   "heure": "20:45",
-   "comp": "I1",
-   "competition": "Serie A",
-   "tour": "13e journée",
-   "dom": "Inter",
-   "ext": "Genoa",
-   "dom_affiche": "Inter Milan",
-   "ext_affiche": "Genoa",
-   "neutre": false,
-   "p1": 0.767,
-   "pN": 0.157,
-   "p2": 0.076,
-   "pronostic": "1",
-   "favori": "Inter Milan",
-   "double_chance": null,
-   "p_modele": {
-    "p1": 0.767,
-    "pN": 0.157,
-    "p2": 0.076
-   },
-   "proba_favori": 0.767,
-   "confiance": "Net favori",
-   "score_probable": "2-0",
-   "buts_dom": 2.51,
-   "buts_ext": 0.66,
-   "plus_2_5": 0.613,
-   "facteurs": {
-    "dom": {
-     "rang": 2,
-     "pts": 28,
-     "j": 11,
-     "v": 9,
-     "n": 1,
-     "d": 1,
-     "bp": 28,
-     "bc": 13,
-     "elo": 1967,
-     "elo_septembre": 1943,
-     "derniers": [
-      {
-       "date": "2026-11-25",
-       "comp": "UCL",
-       "adv": "Stuttgart",
-       "lieu": "dom",
-       "score": "2-0",
-       "res": "V"
-      }
-     ],
-     "buts_par_match": 3.73,
-     "jours_repos": 3
-    },
-    "ext": {
-     "rang": 13,
-     "pts": 13,
-     "j": 11,
-     "v": 4,
-     "n": 1,
-     "d": 6,
-     "bp": 11,
-     "bc": 16,
-     "elo": 1658,
-     "elo_septembre": 1633,
-     "derniers": [],
-     "buts_par_match": 2.45
-    }
-   },
-   "raisons": [
-    "Écart d'Elo : Inter Milan 1967, Genoa 1658 (310 pts en faveur de Inter Milan).",
-    "Avantage du terrain pour Inter Milan (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
-    "Classement : Inter Milan 2e (28 pts en 11 matchs), Genoa 13e (13 pts en 11 matchs).",
-    "Inter Milan a joué il y a 3 jours : peu de récupération."
-   ],
-   "lecture": "Victoire de l'Inter (77 %), score probable 2-0. L'Inter a 310 points d'Elo de plus et a battu Stuttgart mercredi. Il est privé de Calhanoglu, Bastoni et Bonny, et le Genoa de De Rossi a gagné 4 de ses 5 derniers matchs : c'est la seule raison de douter.",
-   "repere_sportradar": null,
-   "contexte": [
-    {
-     "equipe": "Inter Milan",
-     "type": "physique",
-     "fait": "Calhanoglu, Zielinski et Bonny sont blessés, et Bastoni serait forfait (problème musculaire).",
-     "source": "https://www.passioneinter.com/inter-news/inter-genoa-bastoni-calhanoglu-diouf-jones/",
-     "date": "2026-11-27"
-    },
-    {
-     "equipe": "Inter Milan",
-     "type": "logistique",
-     "fait": "L'Inter de Cristian Chivu a battu Stuttgart 2-0 en Ligue des champions mercredi.",
-     "source": "https://www.goal.com/it/notizie/inter-genoa-anteprime-match-ultime-notizie-indisponibili/bltc166ab6910d48894",
-     "date": "2026-11-27"
-    },
-    {
-     "equipe": "Genoa",
-     "type": "mental",
-     "fait": "Le Genoa de Daniele De Rossi a gagné 4 de ses 5 derniers matchs, dont un 2-0 contre la Juventus et un 2-0 à Sassuolo.",
-     "source": "https://www.goal.com/it/notizie/inter-genoa-anteprime-match-ultime-notizie-indisponibili/bltc166ab6910d48894",
-     "date": "2026-11-27"
-    },
-    {
-     "equipe": "Genoa",
-     "type": "physique",
-     "fait": "Colombo et Nuredini sont absents (blessés), aucun suspendu.",
-     "source": "https://www.goal.com/it/notizie/inter-genoa-anteprime-match-ultime-notizie-indisponibili/bltc166ab6910d48894",
-     "date": "2026-11-27"
-    }
-   ],
-   "ajustement": 0,
-   "resultat": null,
-   "correct": null
-  },
-  {
-   "id": "2026-11-28-f1-le-havre-strasbourg",
-   "date": "2026-11-28",
-   "heure": "20:45",
-   "comp": "F1",
-   "competition": "Ligue 1",
-   "tour": "12e journée",
-   "dom": "Le Havre",
-   "ext": "Strasbourg",
-   "dom_affiche": "Le Havre",
-   "ext_affiche": "Strasbourg",
-   "neutre": false,
-   "p1": 0.285,
-   "pN": 0.249,
-   "p2": 0.465,
-   "pronostic": "2",
-   "favori": "Strasbourg",
-   "double_chance": null,
-   "p_modele": {
-    "p1": 0.285,
-    "pN": 0.249,
-    "p2": 0.465
-   },
-   "proba_favori": 0.465,
-   "confiance": "Léger avantage",
-   "score_probable": "0-1",
-   "buts_dom": 1.06,
-   "buts_ext": 1.55,
-   "plus_2_5": 0.484,
-   "facteurs": {
-    "dom": {
-     "rang": 18,
-     "pts": 2,
-     "j": 10,
-     "v": 0,
-     "n": 2,
      "d": 8,
-     "bp": 9,
-     "bc": 22,
-     "elo": 1497,
-     "elo_septembre": 1586,
-     "derniers": [],
-     "buts_par_match": 3.1
-    },
-    "ext": {
-     "rang": 13,
-     "pts": 10,
-     "j": 10,
-     "v": 3,
-     "n": 1,
-     "d": 6,
-     "bp": 18,
-     "bc": 22,
-     "elo": 1663,
-     "elo_septembre": 1718,
-     "derniers": [],
-     "buts_par_match": 4.0
-    }
-   },
-   "raisons": [
-    "Écart d'Elo : Le Havre 1497, Strasbourg 1663 (166 pts en faveur de Strasbourg).",
-    "Avantage du terrain pour Le Havre (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
-    "Le Havre en baisse depuis septembre (-89 pts d'Elo).",
-    "Strasbourg en baisse depuis septembre (-55 pts d'Elo).",
-    "Classement : Le Havre 18e (2 pts en 10 matchs), Strasbourg 13e (10 pts en 10 matchs)."
-   ],
-   "lecture": "Victoire de Strasbourg (47 %), score probable 0-1. Strasbourg a 166 points d'Elo de plus qu'un Havre dernier avec 2 points. Les deux clubs viennent de changer d'entraîneur (Ismaël au Havre le 12/11, Matos à Strasbourg le 18/11) et ont perdu leur premier match : le terrain reste incertain.",
-   "repere_sportradar": null,
-   "contexte": [
-    {
-     "equipe": "Le Havre",
-     "type": "coach",
-     "fait": "Le Havre a suspendu Didier Digard début novembre après un 5-1 contre le PSG ; le président a démissionné.",
-     "source": "https://www.clickorlando.com/sports/2026/11/03/le-havre-fans-call-for-american-owners-to-leave-after-coachs-suspension-and-presidents-exit/",
-     "date": "2026-11-03"
-    },
-    {
-     "equipe": "Le Havre",
-     "type": "coach",
-     "fait": "Valérien Ismaël a été nommé entraîneur le 12/11/2026 ; défaite 3-1 à Troyes pour son premier match.",
-     "source": "https://outremers360.com/bassin-atlantique-appli/football-le-guadeloupeen-valerien-ismael-nomme-entraineur-du-havre-en-ligue-1",
-     "date": "2026-11-13"
-    },
-    {
-     "equipe": "Le Havre",
-     "type": "physique",
-     "fait": "Enzo Koffi, exclu à Troyes, est suspendu.",
-     "source": "https://www.sportsmole.co.uk/football/ligue-1/troyes-vs-le-havre_game_263040.html",
-     "date": "2026-11-20"
-    },
-    {
-     "equipe": "Strasbourg",
-     "type": "coach",
-     "fait": "Strasbourg a remplacé Hugo Oliveira par Vítor Matos le 18/11/2026 (4e entraîneur du club en 2026).",
-     "source": "https://www.sudradio.fr/sport-rugby/sport/ligue-1-oliveira-sen-va-deja-et-matos-arrive-a-strasbourg",
-     "date": "2026-11-18"
-    },
-    {
-     "equipe": "Strasbourg",
-     "type": "coach",
-     "fait": "Pour le premier match de Matos, Strasbourg a perdu 0-1 à domicile contre Brest le 21/11.",
-     "source": "https://www.sportsmole.co.uk/football/ligue-1/strasbourg-vs-brest_game_263197.html",
-     "date": "2026-11-21"
-    }
-   ],
-   "ajustement": 0,
-   "resultat": null,
-   "correct": null
-  },
-  {
-   "id": "2026-11-28-f1-le-mans-lille",
-   "date": "2026-11-28",
-   "heure": "20:45",
-   "comp": "F1",
-   "competition": "Ligue 1",
-   "tour": "12e journée",
-   "dom": "Le Mans",
-   "ext": "Lille",
-   "dom_affiche": "Le Mans",
-   "ext_affiche": "Lille",
-   "neutre": false,
-   "p1": 0.153,
-   "pN": 0.192,
-   "p2": 0.655,
-   "pronostic": "2",
-   "favori": "Lille",
-   "double_chance": null,
-   "p_modele": {
-    "p1": 0.153,
-    "pN": 0.192,
-    "p2": 0.655
-   },
-   "proba_favori": 0.655,
-   "confiance": "Net favori",
-   "score_probable": "0-2",
-   "buts_dom": 0.79,
-   "buts_ext": 2.09,
-   "plus_2_5": 0.55,
-   "facteurs": {
-    "dom": {
-     "rang": 15,
-     "pts": 8,
-     "j": 10,
-     "v": 1,
-     "n": 5,
-     "d": 4,
      "bp": 12,
-     "bc": 19,
-     "elo": 1496,
-     "elo_septembre": 1471,
-     "derniers": [],
-     "buts_par_match": 3.1
-    },
-    "ext": {
-     "rang": 2,
-     "pts": 21,
-     "j": 10,
-     "v": 6,
-     "n": 3,
-     "d": 1,
-     "bp": 14,
-     "bc": 7,
-     "elo": 1824,
-     "elo_septembre": 1789,
+     "bc": 27,
+     "elo": 1715,
+     "elo_septembre": 1772,
      "derniers": [
       {
-       "date": "2026-11-25",
-       "comp": "UCL",
-       "adv": "Bayern Munich",
+       "date": "2026-11-26",
+       "comp": "UEL",
+       "adv": "Sociedad",
        "lieu": "dom",
        "score": "2-1",
        "res": "V"
       }
      ],
-     "buts_par_match": 2.1,
+     "buts_par_match": 3.55,
      "jours_repos": 3
+    },
+    "ext": {
+     "rang": 16,
+     "pts": 11,
+     "j": 10,
+     "v": 2,
+     "n": 5,
+     "d": 3,
+     "bp": 11,
+     "bc": 11,
+     "elo": 1593,
+     "elo_septembre": 1560,
+     "derniers": [],
+     "buts_par_match": 2.2
     }
    },
    "raisons": [
-    "Écart d'Elo : Le Mans 1496, Lille 1824 (328 pts en faveur de Lille).",
-    "Avantage du terrain pour Le Mans (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
-    "Le Mans en forme depuis septembre (+25 pts d'Elo).",
-    "Lille en forme depuis septembre (+35 pts d'Elo).",
-    "Classement : Le Mans 15e (8 pts en 10 matchs), Lille 2e (21 pts en 10 matchs).",
-    "Lille a joué il y a 3 jours : peu de récupération."
+    "Écart d'Elo : Crystal Palace 1715, Hull City 1593 (122 pts en faveur de Crystal Palace).",
+    "Avantage du terrain pour Crystal Palace (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
+    "Crystal Palace en baisse depuis septembre (-57 pts d'Elo).",
+    "Hull City en forme depuis septembre (+33 pts d'Elo).",
+    "Classement : Crystal Palace 20e (7 pts en 11 matchs), Hull City 16e (11 pts en 10 matchs).",
+    "Crystal Palace a joué il y a 3 jours : peu de récupération."
    ],
-   "lecture": "Victoire de Lille (66 %), score probable 0-2. Lille a 328 points d'Elo de plus que le promu manceau et vient de battre le Bayern. Le risque : la fatigue et la décompression trois jours après ce gros match européen.",
+   "lecture": "Victoire de Crystal Palace (58 %), score probable 1-0. Palace est dernier mais plus fort selon l'Elo, et Hull a de nombreux blessés. Attention : Palace est privé de Mateta et Pino (suspendus) et de Sarr, après un match européen jeudi.",
    "repere_sportradar": null,
    "contexte": [
     {
-     "equipe": "Lille",
-     "type": "logistique",
-     "fait": "Lille a battu le Bayern 2-1 en Ligue des champions mercredi, trois jours avant ce déplacement.",
-     "source": "https://www.foxsports.com/soccer/champions-league-lille-vs-bayern-munich-nov-25-2026-game-boxscore-1003408",
-     "date": "2026-11-25"
-    },
-    {
-     "equipe": "Lille",
+     "equipe": "Crystal Palace",
      "type": "physique",
-     "fait": "Tiago Santos (ligaments croisés) et Hamza Igamane sont absents.",
-     "source": "https://www.sportsmole.co.uk/football/lille/preview/lille-vs-lyon-prediction-team-news-lineups_609412.html",
-     "date": "2026-11-19"
+     "fait": "Mateta (rouge) et Pino/Yeremy (cumul de jaunes) suspendus ; Sarr (aine), Tomiyasu (mollet) et Riad (genou) forfaits, Mingueza incertain.",
+     "source": "https://starting11.com/fixtures/crystal-palace-vs-hull-city",
+     "date": "2026-11-29"
     },
     {
-     "equipe": "Lille",
+     "equipe": "Crystal Palace",
      "type": "coach",
-     "fait": "Davide Ancelotti entraîne le LOSC depuis juin 2026.",
-     "source": "https://info.fr/lille-davide-ancelotti-nomme-entraineur-losc/",
-     "date": "2026-06-01"
+     "fait": "Sous Thomas Frank (nommé le 16/11) : défaite 3-2 à Coventry (21/11) puis victoire 2-1 contre la Real Sociedad en Ligue Europa (26/11).",
+     "source": "https://gidstats.com/football/premier-league/2026-11-29-1557479-crystal-palace-vs-hull-city/",
+     "date": "2026-11-29"
     },
     {
-     "equipe": "Le Mans",
+     "equipe": "Crystal Palace",
+     "type": "logistique",
+     "fait": "Match de Ligue Europa jeudi 26/11 : 3 jours de repos seulement, rotation jugée probable (60 % du XI conservé sur 6 matchs).",
+     "source": "https://starting11.com/fixtures/crystal-palace-vs-hull-city",
+     "date": "2026-11-29"
+    },
+    {
+     "equipe": "Crystal Palace",
+     "type": "enjeu",
+     "fait": "Palace est 20e et dernier avec 7 points en 11 journées : match de maintien à domicile.",
+     "source": "https://gidstats.com/football/premier-league/2026-11-29-1557479-crystal-palace-vs-hull-city/",
+     "date": "2026-11-29"
+    },
+    {
+     "equipe": "Hull City",
+     "type": "physique",
+     "fait": "Iroegbunam out pour environ trois mois ; Targett, Gelhardt, Morita et Matazo aussi absents, Hughes et Ansah incertains selon l'entraîneur Jakirović.",
+     "source": "https://onsidearena.com/match/crystal-palace-vs-hull-city-gw12-113",
+     "date": "2026-11-29"
+    },
+    {
+     "equipe": "Hull City",
      "type": "coach",
-     "fait": "Patrick Videira, en poste depuis 2024 (deux montées de suite), a prolongé jusqu'en 2029.",
-     "source": "https://sports.orange.fr/football/mercato/article/le-mans-videira-a-prolonge-jusqu-en-2029-exclu-CNT000002pVz5G.html",
-     "date": "2026-06-12"
+     "fait": "Sergej Jakirović reste en place : il a même signé un nouveau contrat début septembre 2026.",
+     "source": "https://www.beinsports.com/en-au/football/premier-league/articles/hull-city-boss-jakirovic-signs-new-contract-2026-09-04?z3=Um",
+     "date": "2026-09-04"
     }
    ],
    "ajustement": 0,
@@ -2052,34 +1120,1556 @@
    "correct": null
   },
   {
-   "id": "2026-11-28-f1-nice-troyes",
-   "date": "2026-11-28",
+   "id": "2026-11-29-e0-fulham-bournemouth",
+   "date": "2026-11-29",
+   "heure": "15:05",
+   "comp": "E0",
+   "competition": "Premier League",
+   "tour": "12e journée",
+   "dom": "Fulham",
+   "ext": "Bournemouth",
+   "dom_affiche": "Fulham",
+   "ext_affiche": "Bournemouth",
+   "neutre": false,
+   "p1": 0.328,
+   "pN": 0.272,
+   "p2": 0.401,
+   "pronostic": "2",
+   "favori": "Bournemouth",
+   "double_chance": {
+    "issue": "N2",
+    "proba": 0.673
+   },
+   "p_modele": {
+    "p1": 0.328,
+    "pN": 0.272,
+    "p2": 0.401
+   },
+   "proba_favori": 0.401,
+   "confiance": "Léger avantage",
+   "score_probable": "0-1",
+   "buts_dom": 1.22,
+   "buts_ext": 1.46,
+   "plus_2_5": 0.501,
+   "facteurs": {
+    "dom": {
+     "rang": 17,
+     "pts": 11,
+     "j": 11,
+     "v": 2,
+     "n": 5,
+     "d": 4,
+     "bp": 11,
+     "bc": 13,
+     "elo": 1786,
+     "elo_septembre": 1776,
+     "derniers": [],
+     "buts_par_match": 2.18
+    },
+    "ext": {
+     "rang": 6,
+     "pts": 18,
+     "j": 11,
+     "v": 5,
+     "n": 3,
+     "d": 3,
+     "bp": 18,
+     "bc": 14,
+     "elo": 1892,
+     "elo_septembre": 1856,
+     "derniers": [
+      {
+       "date": "2026-11-26",
+       "comp": "UEL",
+       "adv": "Celta",
+       "lieu": "ext",
+       "score": "2-1",
+       "res": "V"
+      }
+     ],
+     "buts_par_match": 2.91,
+     "jours_repos": 3
+    }
+   },
+   "raisons": [
+    "Écart d'Elo : Fulham 1786, Bournemouth 1892 (106 pts en faveur de Bournemouth).",
+    "Avantage du terrain pour Fulham (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
+    "Bournemouth en forme depuis septembre (+36 pts d'Elo).",
+    "Classement : Fulham 17e (11 pts en 11 matchs), Bournemouth 6e (18 pts en 11 matchs).",
+    "Bournemouth a joué il y a 3 jours : peu de récupération."
+   ],
+   "lecture": "Match ouvert, léger avantage à Bournemouth (40 %), double chance N2 à 67 %, score probable 0-1. Bournemouth reste sur 5 victoires de suite, mais il a joué jeudi en Ligue Europa et devrait faire tourner ; Fulham reste sur 3 nuls.",
+   "repere_sportradar": null,
+   "contexte": [
+    {
+     "equipe": "Fulham",
+     "type": "coach",
+     "fait": "Álvaro Arbeloa a été nommé en juillet 2026 pour succéder à Marco Silva. Menacé après 6 matchs sans victoire, il a ensuite gagné contre Hull et Coventry.",
+     "source": "https://www.soccernews.com/resurgent-fulham-learning-from-mistakes-says-arbeloa/407334/",
+     "date": "2026-10-31"
+    },
+    {
+     "equipe": "Fulham",
+     "type": "enjeu",
+     "fait": "Fulham est 17e avec 11 points et reste sur 3 nuls de suite en championnat, dont un 1-1 à Manchester City le 21/11.",
+     "source": "https://gidstats.com/football/premier-league/2026-11-29-1557481-fulham-vs-bournemouth/",
+     "date": "2026-11-29"
+    },
+    {
+     "equipe": "Fulham",
+     "type": "physique",
+     "fait": "Lecomte (Achille), Andersen et Smith Rowe sont absents, mais Leno, le gardien titulaire, est disponible.",
+     "source": "https://starting11.com/fixtures/fulham-vs-bournemouth",
+     "date": "2026-11-29"
+    },
+    {
+     "equipe": "Bournemouth",
+     "type": "mental",
+     "fait": "Bournemouth enchaîne 5 victoires toutes compétitions, la dernière à Celta Vigo en Ligue Europa le 26/11.",
+     "source": "https://gidstats.com/football/premier-league/2026-11-29-1557481-fulham-vs-bournemouth/",
+     "date": "2026-11-29"
+    },
+    {
+     "equipe": "Bournemouth",
+     "type": "logistique",
+     "fait": "3 jours de repos après la Ligue Europa et un XI très tourné (42 % conservé sur 6 matchs) : rotation attendue. Kroupi est annoncé de retour.",
+     "source": "https://starting11.com/fixtures/fulham-vs-bournemouth",
+     "date": "2026-11-29"
+    },
+    {
+     "equipe": "Bournemouth",
+     "type": "coach",
+     "fait": "Marco Rose est entraîneur depuis l'été 2026, à la suite d'Andoni Iraola. Pas de changement en cours de saison.",
+     "source": "https://www.skysports.com/football/news/11743/13534169/marco-rose-bournemouth-appoint-former-rb-leipzig-boss-as-andoni-iraola-successor",
+     "date": "2026-04-20"
+    }
+   ],
+   "ajustement": 0,
+   "resultat": null,
+   "correct": null
+  },
+  {
+   "id": "2026-11-29-e0-sunderland-tottenham",
+   "date": "2026-11-29",
+   "heure": "15:05",
+   "comp": "E0",
+   "competition": "Premier League",
+   "tour": "12e journée",
+   "dom": "Sunderland",
+   "ext": "Tottenham",
+   "dom_affiche": "Sunderland",
+   "ext_affiche": "Tottenham",
+   "neutre": false,
+   "p1": 0.304,
+   "pN": 0.27,
+   "p2": 0.426,
+   "pronostic": "2",
+   "favori": "Tottenham",
+   "double_chance": {
+    "issue": "N2",
+    "proba": 0.696
+   },
+   "p_modele": {
+    "p1": 0.304,
+    "pN": 0.27,
+    "p2": 0.426
+   },
+   "proba_favori": 0.426,
+   "confiance": "Léger avantage",
+   "score_probable": "0-1",
+   "buts_dom": 1.17,
+   "buts_ext": 1.52,
+   "plus_2_5": 0.504,
+   "facteurs": {
+    "dom": {
+     "rang": 18,
+     "pts": 9,
+     "j": 11,
+     "v": 2,
+     "n": 3,
+     "d": 6,
+     "bp": 8,
+     "bc": 17,
+     "elo": 1675,
+     "elo_septembre": 1726,
+     "derniers": [
+      {
+       "date": "2026-11-26",
+       "comp": "UEL",
+       "adv": "Jagiellonia",
+       "lieu": "dom",
+       "score": "1-1",
+       "res": "N"
+      }
+     ],
+     "buts_par_match": 2.27,
+     "jours_repos": 3
+    },
+    "ext": {
+     "rang": 11,
+     "pts": 15,
+     "j": 11,
+     "v": 4,
+     "n": 3,
+     "d": 4,
+     "bp": 12,
+     "bc": 11,
+     "elo": 1802,
+     "elo_septembre": 1732,
+     "derniers": [],
+     "buts_par_match": 2.09
+    }
+   },
+   "raisons": [
+    "Écart d'Elo : Sunderland 1675, Tottenham 1802 (127 pts en faveur de Tottenham).",
+    "Avantage du terrain pour Sunderland (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
+    "Sunderland en baisse depuis septembre (-51 pts d'Elo).",
+    "Tottenham en forme depuis septembre (+70 pts d'Elo).",
+    "Classement : Sunderland 18e (9 pts en 11 matchs), Tottenham 11e (15 pts en 11 matchs).",
+    "Sunderland a joué il y a 3 jours : peu de récupération."
+   ],
+   "lecture": "Léger avantage à Tottenham (43 %), double chance N2 à 70 %, score probable 0-1. Tottenham a gagné 4 de ses 5 derniers matchs et n'a pas joué en semaine, alors que Sunderland a joué jeudi et est privé de Xhaka et Ballard. Sunderland n'a toutefois pas perdu lors de ses 2 derniers matchs.",
+   "repere_sportradar": null,
+   "contexte": [
+    {
+     "equipe": "Sunderland",
+     "type": "logistique",
+     "fait": "Match nul 1-1 contre Jagiellonia en Ligue Europa le jeudi 26/11 : 3 jours de récupération.",
+     "source": "https://gidstats.com/football/premier-league/2026-11-29-1557486-sunderland-vs-tottenham/",
+     "date": "2026-11-29"
+    },
+    {
+     "equipe": "Sunderland",
+     "type": "enjeu",
+     "fait": "Sunderland est 18e (relégable) avec 9 points en 11 matchs, mais n'a pas perdu en championnat depuis 2 matchs (victoire 1-0 contre Chelsea, nul 0-0 à Aston Villa).",
+     "source": "https://gidstats.com/football/premier-league/2026-11-29-1557486-sunderland-vs-tottenham/",
+     "date": "2026-11-29"
+    },
+    {
+     "equipe": "Tottenham",
+     "type": "mental",
+     "fait": "Tottenham, 10e avec 15 points, a gagné 4 de ses 5 derniers matchs de championnat (dernier : 2-0 contre Ipswich le 21/11) et n'a pas joué en Europe cette semaine.",
+     "source": "https://gidstats.com/football/premier-league/2026-11-29-1557486-sunderland-vs-tottenham/",
+     "date": "2026-11-29"
+    },
+    {
+     "equipe": "Tottenham",
+     "type": "coach",
+     "fait": "Roberto De Zerbi est en poste depuis le 31/03/2026, avec un contrat longue durée. Aucun changement trouvé depuis juillet.",
+     "source": "https://www.tottenhamhotspur.com/news/1019774/key-stats-sunderland-spurs-premier-league",
+     "date": "2026-04-10"
+    }
+   ],
+   "ajustement": 0,
+   "resultat": null,
+   "correct": null
+  },
+  {
+   "id": "2026-11-29-d1-fribourg-en-brisgau-rb-leipzig",
+   "date": "2026-11-29",
+   "heure": "15:30",
+   "comp": "D1",
+   "competition": "Bundesliga",
+   "tour": "11e journée",
+   "dom": "Freiburg",
+   "ext": "RB Leipzig",
+   "dom_affiche": "Fribourg-en-Brisgau",
+   "ext_affiche": "RB Leipzig",
+   "neutre": false,
+   "p1": 0.386,
+   "pN": 0.273,
+   "p2": 0.341,
+   "pronostic": "1",
+   "favori": "Fribourg-en-Brisgau",
+   "double_chance": {
+    "issue": "1N",
+    "proba": 0.659
+   },
+   "p_modele": {
+    "p1": 0.386,
+    "pN": 0.273,
+    "p2": 0.341
+   },
+   "proba_favori": 0.386,
+   "confiance": "Très ouvert",
+   "score_probable": "2-1",
+   "buts_dom": 1.46,
+   "buts_ext": 1.45,
+   "plus_2_5": 0.556,
+   "facteurs": {
+    "dom": {
+     "rang": 3,
+     "pts": 22,
+     "j": 10,
+     "v": 7,
+     "n": 1,
+     "d": 2,
+     "bp": 21,
+     "bc": 10,
+     "elo": 1760,
+     "elo_septembre": 1687,
+     "derniers": [
+      {
+       "date": "2026-11-26",
+       "comp": "UECL",
+       "adv": "Twente",
+       "lieu": "dom",
+       "score": "2-1",
+       "res": "V"
+      }
+     ],
+     "buts_par_match": 3.1,
+     "jours_repos": 3
+    },
+    "ext": {
+     "rang": 4,
+     "pts": 21,
+     "j": 10,
+     "v": 7,
+     "n": 0,
+     "d": 3,
+     "bp": 32,
+     "bc": 14,
+     "elo": 1820,
+     "elo_septembre": 1766,
+     "derniers": [
+      {
+       "date": "2026-11-24",
+       "comp": "UCL",
+       "adv": "Lens",
+       "lieu": "dom",
+       "score": "3-1",
+       "res": "V"
+      }
+     ],
+     "buts_par_match": 4.6,
+     "jours_repos": 5
+    }
+   },
+   "raisons": [
+    "Écart d'Elo : Fribourg-en-Brisgau 1760, RB Leipzig 1820 (60 pts en faveur de RB Leipzig).",
+    "Avantage du terrain pour Fribourg-en-Brisgau (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
+    "Fribourg-en-Brisgau en forme depuis septembre (+73 pts d'Elo).",
+    "RB Leipzig en forme depuis septembre (+53 pts d'Elo).",
+    "Classement : Fribourg-en-Brisgau 3e (22 pts en 10 matchs), RB Leipzig 4e (21 pts en 10 matchs).",
+    "Fribourg-en-Brisgau a joué il y a 3 jours : peu de récupération."
+   ],
+   "lecture": "Match très ouvert, léger avantage à Fribourg (39 %), double chance 1N à 66 %, score probable 2-1. Choc entre le 3e et le 4e : Fribourg a gagné ses 3 derniers matchs et n'a pas joué en semaine ; Leipzig, en forme (5-1 à l'Union, 3-1 contre Lens), est un peu plus fort selon l'Elo.",
+   "repere_sportradar": null,
+   "contexte": [
+    {
+     "equipe": "Fribourg-en-Brisgau",
+     "type": "enjeu",
+     "fait": "Choc du haut de tableau : Fribourg est 3e avec 22 points, juste devant Leipzig (4e, 21 points), à 2 points du leader Dortmund.",
+     "source": "https://gidstats.com/football/bundesliga/2026-11-29-1575233-sc-freiburg-vs-rb-leipzig/",
+     "date": "2026-11-29"
+    },
+    {
+     "equipe": "Fribourg-en-Brisgau",
+     "type": "mental",
+     "fait": "Fribourg reste sur 3 victoires de suite en Bundesliga, dont 1-0 à Elversberg le 21/11, et n'a pas joué en milieu de semaine.",
+     "source": "https://gidstats.com/football/bundesliga/2026-11-29-1575233-sc-freiburg-vs-rb-leipzig/",
+     "date": "2026-11-29"
+    },
+    {
+     "equipe": "RB Leipzig",
+     "type": "logistique",
+     "fait": "Leipzig a battu Lens 3-1 en Ligue des champions le mardi 24/11 (5 jours de repos), après un 5-1 à l'Union Berlin.",
+     "source": "https://gidstats.com/football/bundesliga/2026-11-29-1575233-sc-freiburg-vs-rb-leipzig/",
+     "date": "2026-11-29"
+    },
+    {
+     "equipe": "RB Leipzig",
+     "type": "coach",
+     "fait": "Martín Demichelis a été nommé le 22/06/2026 à la place d'Ole Werner, avant la saison. Pas de changement depuis juillet.",
+     "source": "https://www.sport1.de/news/fussball/bundesliga/2026/06/offiziell-leipzig-holt-trainer-demichelis",
+     "date": "2026-06-22"
+    }
+   ],
+   "ajustement": 0,
+   "resultat": null,
+   "correct": null
+  },
+  {
+   "id": "2026-11-29-sp1-deportivo-la-corogne-fc-barcelone",
+   "date": "2026-11-29",
+   "heure": "16:15",
+   "comp": "SP1",
+   "competition": "Liga",
+   "tour": "14e journée",
+   "dom": "La Coruna",
+   "ext": "Barcelona",
+   "dom_affiche": "Deportivo La Corogne",
+   "ext_affiche": "FC Barcelone",
+   "neutre": false,
+   "p1": 0.113,
+   "pN": 0.15,
+   "p2": 0.738,
+   "pronostic": "2",
+   "favori": "FC Barcelone",
+   "double_chance": null,
+   "p_modele": {
+    "p1": 0.113,
+    "pN": 0.15,
+    "p2": 0.738
+   },
+   "proba_favori": 0.738,
+   "confiance": "Net favori",
+   "score_probable": "0-2",
+   "buts_dom": 0.66,
+   "buts_ext": 2.43,
+   "plus_2_5": 0.596,
+   "facteurs": {
+    "dom": {
+     "rang": 11,
+     "pts": 15,
+     "j": 13,
+     "v": 3,
+     "n": 6,
+     "d": 4,
+     "bp": 16,
+     "bc": 17,
+     "elo": 1602,
+     "elo_septembre": 1586,
+     "derniers": [],
+     "buts_par_match": 2.54
+    },
+    "ext": {
+     "rang": 1,
+     "pts": 33,
+     "j": 12,
+     "v": 11,
+     "n": 0,
+     "d": 1,
+     "bp": 48,
+     "bc": 13,
+     "elo": 2035,
+     "elo_septembre": 1970,
+     "derniers": [
+      {
+       "date": "2026-11-25",
+       "comp": "UCL",
+       "adv": "Sabah",
+       "lieu": "ext",
+       "score": "4-1",
+       "res": "V"
+      }
+     ],
+     "buts_par_match": 5.08,
+     "jours_repos": 4
+    }
+   },
+   "raisons": [
+    "Écart d'Elo : Deportivo La Corogne 1602, FC Barcelone 2035 (433 pts en faveur de FC Barcelone).",
+    "Avantage du terrain pour Deportivo La Corogne (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
+    "FC Barcelone en forme depuis septembre (+65 pts d'Elo).",
+    "Classement : Deportivo La Corogne 11e (15 pts en 13 matchs), FC Barcelone 1e (33 pts en 12 matchs)."
+   ],
+   "lecture": "Victoire du Barça (74 %), score probable 0-2. Le leader (12 victoires en 13 matchs) est bien supérieur, même sans Fermín López (suspendu) ni Balde. Le Riazor plein, pour le premier Depor-Barça depuis 2018, est le seul vrai grain de sable possible.",
+   "repere_sportradar": null,
+   "contexte": [
+    {
+     "equipe": "FC Barcelone",
+     "type": "enjeu",
+     "fait": "Le Barça, leader avec 36 points (12 victoires en 13 matchs), reste sur 5 victoires d'affilée toutes compétitions.",
+     "source": "https://gidstats.com/football/la-liga/2026-11-29-1570465-deportivo-la-coruna-vs-barcelona/",
+     "date": "2026-11-29"
+    },
+    {
+     "equipe": "FC Barcelone",
+     "type": "logistique",
+     "fait": "Victoire 4-1 à Sabah en Ligue des champions le mercredi 25/11 : 4 jours de repos.",
+     "source": "https://gidstats.com/football/la-liga/2026-11-29-1570465-deportivo-la-coruna-vs-barcelona/",
+     "date": "2026-11-29"
+    },
+    {
+     "equipe": "FC Barcelone",
+     "type": "physique",
+     "fait": "Fermín López est suspendu (rouge) et Balde blessé (cheville). Bernal et Olmo sont signalés incertains (rapports non officiels).",
+     "source": "https://starting11.com/fixtures/deportivo-la-coruna-vs-barcelona",
+     "date": "2026-11-29"
+    },
+    {
+     "equipe": "Deportivo La Corogne",
+     "type": "mental",
+     "fait": "Riazor plein : premier Deportivo-Barça à domicile depuis le 29/04/2018 (défaite 2-4), places vendues en quelques heures.",
+     "source": "https://www.elgoldigital.com/futbol/rc-deportivo-coruna/deportivo-reventa-abonos-entradas-falsas-barcelona/",
+     "date": "2026-11-12"
+    },
+    {
+     "equipe": "Deportivo La Corogne",
+     "type": "logistique",
+     "fait": "Match de Coupe du Roi 3 jours plus tard, donc rotation possible. Ede (ischio) est forfait, Aubameyang et Eddahchouri incertains.",
+     "source": "https://starting11.com/fixtures/deportivo-la-coruna-vs-barcelona",
+     "date": "2026-11-29"
+    }
+   ],
+   "ajustement": 0,
+   "resultat": null,
+   "correct": null
+  },
+  {
+   "id": "2026-11-29-t1-fenerbahce-erzurumspor-fk",
+   "date": "2026-11-29",
+   "heure": "17:00",
+   "comp": "T1",
+   "competition": "Süper Lig",
+   "tour": "13e journée",
+   "dom": "Fenerbahce",
+   "ext": "Erzurum BB",
+   "dom_affiche": "Fenerbahçe",
+   "ext_affiche": "Erzurumspor FK",
+   "neutre": false,
+   "p1": 0.784,
+   "pN": 0.145,
+   "p2": 0.071,
+   "pronostic": "1",
+   "favori": "Fenerbahçe",
+   "double_chance": null,
+   "p_modele": {
+    "p1": 0.784,
+    "pN": 0.145,
+    "p2": 0.071
+   },
+   "proba_favori": 0.784,
+   "confiance": "Net favori",
+   "score_probable": "2-0",
+   "buts_dom": 2.68,
+   "buts_ext": 0.67,
+   "plus_2_5": 0.65,
+   "facteurs": {
+    "dom": {
+     "rang": 8,
+     "pts": 19,
+     "j": 11,
+     "v": 6,
+     "n": 1,
+     "d": 4,
+     "bp": 29,
+     "bc": 10,
+     "elo": 1661,
+     "elo_septembre": 1658,
+     "derniers": [
+      {
+       "date": "2026-11-25",
+       "comp": "UCL",
+       "adv": "Chakhtar Donetsk",
+       "lieu": "ext",
+       "score": "1-0",
+       "res": "V"
+      }
+     ],
+     "buts_par_match": 3.55,
+     "jours_repos": 4
+    },
+    "ext": {
+     "rang": 13,
+     "pts": 14,
+     "j": 11,
+     "v": 4,
+     "n": 2,
+     "d": 5,
+     "bp": 10,
+     "bc": 17,
+     "elo": 1356,
+     "elo_septembre": 1330,
+     "derniers": [],
+     "buts_par_match": 2.45
+    }
+   },
+   "raisons": [
+    "Écart d'Elo : Fenerbahçe 1661, Erzurumspor FK 1356 (304 pts en faveur de Fenerbahçe).",
+    "Avantage du terrain pour Fenerbahçe (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
+    "Erzurumspor FK en forme depuis septembre (+27 pts d'Elo).",
+    "Classement : Fenerbahçe 8e (19 pts en 11 matchs), Erzurumspor FK 13e (14 pts en 11 matchs)."
+   ],
+   "lecture": "Victoire de Fenerbahçe (78 %), score probable 2-0. Fenerbahçe, invaincu sous Belözoğlu, reçoit un promu qui devrait faire tourner avant la Coupe. Aké, Asensio et Oosterwolde sont absents, ce qui peut rendre le match moins facile que prévu.",
+   "repere_sportradar": null,
+   "contexte": [
+    {
+     "equipe": "Fenerbahçe",
+     "type": "logistique",
+     "fait": "Victoire 1-0 chez le Shakhtar en Ligue des champions le mercredi 25/11 (but de Muriqi) : 4 jours de repos.",
+     "source": "https://www.sporx.com/shakhtar-donetsk-fenerbahce-maci-canli-6106336",
+     "date": "2026-11-25"
+    },
+    {
+     "equipe": "Fenerbahçe",
+     "type": "coach",
+     "fait": "Sous Emre Belözoğlu : 5-0 à Çorum (08/11), nul 2-2 à Kocaelispor (21/11), puis 1-0 au Shakhtar.",
+     "source": "https://www.sporx.com/kocaelispor-fenerbahce-maci-canli-5904810",
+     "date": "2026-11-21"
+    },
+    {
+     "equipe": "Fenerbahçe",
+     "type": "physique",
+     "fait": "Aké, Asensio et Oosterwolde sont forfaits, comme Yandaş et Diouf (hors groupe).",
+     "source": "https://starting11.com/fixtures/fenerbahce-vs-erzurumspor-fk",
+     "date": "2026-11-29"
+    },
+    {
+     "equipe": "Erzurumspor FK",
+     "type": "logistique",
+     "fait": "Erzurumspor joue en Coupe de Turquie 3 jours après : rotation probable. Aucun blessé signalé.",
+     "source": "https://starting11.com/fixtures/fenerbahce-vs-erzurumspor-fk",
+     "date": "2026-11-29"
+    }
+   ],
+   "ajustement": 0,
+   "resultat": null,
+   "correct": null
+  },
+  {
+   "id": "2026-11-29-f1-toulouse-rennes",
+   "date": "2026-11-29",
+   "heure": "17:15",
+   "comp": "F1",
+   "competition": "Ligue 1",
+   "tour": "12e journée",
+   "dom": "Toulouse",
+   "ext": "Rennes",
+   "dom_affiche": "Toulouse",
+   "ext_affiche": "Rennes",
+   "neutre": false,
+   "p1": 0.434,
+   "pN": 0.285,
+   "p2": 0.281,
+   "pronostic": "1",
+   "favori": "Toulouse",
+   "double_chance": {
+    "issue": "1N",
+    "proba": 0.719
+   },
+   "p_modele": {
+    "p1": 0.434,
+    "pN": 0.285,
+    "p2": 0.281
+   },
+   "proba_favori": 0.434,
+   "confiance": "Léger avantage",
+   "score_probable": "1-0",
+   "buts_dom": 1.43,
+   "buts_ext": 1.14,
+   "plus_2_5": 0.475,
+   "facteurs": {
+    "dom": {
+     "rang": 13,
+     "pts": 13,
+     "j": 10,
+     "v": 3,
+     "n": 4,
+     "d": 3,
+     "bp": 15,
+     "bc": 14,
+     "elo": 1682,
+     "elo_septembre": 1654,
+     "derniers": [],
+     "buts_par_match": 2.9
+    },
+    "ext": {
+     "rang": 9,
+     "pts": 16,
+     "j": 10,
+     "v": 5,
+     "n": 1,
+     "d": 4,
+     "bp": 21,
+     "bc": 21,
+     "elo": 1687,
+     "elo_septembre": 1732,
+     "derniers": [
+      {
+       "date": "2026-11-26",
+       "comp": "UEL",
+       "adv": "Nijmegen",
+       "lieu": "ext",
+       "score": "1-3",
+       "res": "D"
+      }
+     ],
+     "buts_par_match": 4.2,
+     "jours_repos": 3
+    }
+   },
+   "raisons": [
+    "Écart d'Elo : Toulouse 1682, Rennes 1687 (5 pts en faveur de Rennes).",
+    "Avantage du terrain pour Toulouse (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
+    "Toulouse en forme depuis septembre (+28 pts d'Elo).",
+    "Rennes en baisse depuis septembre (-45 pts d'Elo).",
+    "Classement : Toulouse 13e (13 pts en 10 matchs), Rennes 9e (16 pts en 10 matchs).",
+    "Rennes a joué il y a 3 jours : peu de récupération."
+   ],
+   "lecture": "Match ouvert, léger avantage à Toulouse (43 %), double chance 1N à 72 %, score probable 1-0. Les deux équipes ont le même Elo ; Toulouse a eu une semaine pleine, alors que Rennes a joué jeudi et reste sur 4 matchs sans victoire.",
+   "repere_sportradar": null,
+   "contexte": [
+    {
+     "equipe": "Rennes",
+     "type": "logistique",
+     "fait": "Rennes a perdu à Nimègue (NEC) en Ligue Europa le jeudi 26/11 : seulement 3 jours de repos.",
+     "source": "https://gidstats.com/football/ligue-1/2026-11-29-1552836-toulouse-vs-rennes/",
+     "date": "2026-11-29"
+    },
+    {
+     "equipe": "Rennes",
+     "type": "mental",
+     "fait": "Rennes n'a gagné aucun de ses 4 derniers matchs (2 défaites, 2 nuls) depuis sa victoire à Nice le 30/10.",
+     "source": "https://gidstats.com/football/ligue-1/2026-11-29-1552836-toulouse-vs-rennes/",
+     "date": "2026-11-29"
+    },
+    {
+     "equipe": "Rennes",
+     "type": "coach",
+     "fait": "Franck Haise est entraîneur depuis février 2026 (successeur d'Habib Beye). Aucun changement trouvé depuis juillet.",
+     "source": "https://www.abola.pt/noticias/oficial-rennes-contrata-ex-treinador-do-nice-2026021813314545600",
+     "date": "2026-02-18"
+    },
+    {
+     "equipe": "Toulouse",
+     "type": "coach",
+     "fait": "Jens Berthel Askou remplace Carles Martínez Novell depuis l'été 2026 (annonce du 21/05/2026).",
+     "source": "https://www.maxifoot.fr/tfc/askou-remplace-martinez-novell-officiel-foot-456373.htm",
+     "date": "2026-05-21"
+    },
+    {
+     "equipe": "Toulouse",
+     "type": "enjeu",
+     "fait": "Milieu de tableau : Toulouse est 12e (14 points), Rennes 10e (17 points), avec un match en moins chacun. Toulouse n'a pas joué en semaine.",
+     "source": "https://gidstats.com/football/ligue-1/2026-11-29-1552836-toulouse-vs-rennes/",
+     "date": "2026-11-29"
+    }
+   ],
+   "ajustement": 0,
+   "resultat": null,
+   "correct": null
+  },
+  {
+   "id": "2026-11-29-e0-arsenal-manchester-city",
+   "date": "2026-11-29",
+   "heure": "17:30",
+   "comp": "E0",
+   "competition": "Premier League",
+   "tour": "12e journée",
+   "dom": "Arsenal",
+   "ext": "Man City",
+   "dom_affiche": "Arsenal",
+   "ext_affiche": "Manchester City",
+   "neutre": false,
+   "p1": 0.528,
+   "pN": 0.258,
+   "p2": 0.214,
+   "pronostic": "1",
+   "favori": "Arsenal",
+   "double_chance": null,
+   "p_modele": {
+    "p1": 0.528,
+    "pN": 0.258,
+    "p2": 0.214
+   },
+   "proba_favori": 0.528,
+   "confiance": "Favori",
+   "score_probable": "1-0",
+   "buts_dom": 1.71,
+   "buts_ext": 1.03,
+   "plus_2_5": 0.517,
+   "facteurs": {
+    "dom": {
+     "rang": 1,
+     "pts": 28,
+     "j": 11,
+     "v": 9,
+     "n": 1,
+     "d": 1,
+     "bp": 17,
+     "bc": 7,
+     "elo": 2027,
+     "elo_septembre": 2025,
+     "derniers": [
+      {
+       "date": "2026-11-24",
+       "comp": "UCL",
+       "adv": "Dortmund",
+       "lieu": "dom",
+       "score": "1-1",
+       "res": "N"
+      }
+     ],
+     "buts_par_match": 2.18,
+     "jours_repos": 5
+    },
+    "ext": {
+     "rang": 3,
+     "pts": 22,
+     "j": 11,
+     "v": 7,
+     "n": 1,
+     "d": 3,
+     "bp": 22,
+     "bc": 14,
+     "elo": 1948,
+     "elo_septembre": 1989,
+     "derniers": [
+      {
+       "date": "2026-11-24",
+       "comp": "UCL",
+       "adv": "Napoli",
+       "lieu": "dom",
+       "score": "2-2",
+       "res": "N"
+      }
+     ],
+     "buts_par_match": 3.27,
+     "jours_repos": 5
+    }
+   },
+   "raisons": [
+    "Écart d'Elo : Arsenal 2027, Manchester City 1948 (79 pts en faveur de Arsenal).",
+    "Avantage du terrain pour Arsenal (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
+    "Manchester City en baisse depuis septembre (-40 pts d'Elo).",
+    "Classement : Arsenal 1e (28 pts en 11 matchs), Manchester City 3e (22 pts en 11 matchs)."
+   ],
+   "lecture": "Victoire d'Arsenal (53 %), score probable 1-0. Le leader a 6 points d'avance sur City, un meilleur Elo et joue à domicile. Mais Zubimendi est absent, Raya incertain, et City reste capable de gagner n'importe où.",
+   "repere_sportradar": null,
+   "contexte": [
+    {
+     "equipe": "Arsenal",
+     "type": "physique",
+     "fait": "Zubimendi (ischio) est out pour plusieurs semaines. Raya (épaule) a manqué l'entraînement de vendredi, Saka est revenu à l'entraînement collectif et Dowman a purgé sa suspension.",
+     "source": "https://www.rotowire.com/betting/soccer/game/arsenal-vs-manchester-city-odds-2026-11-28-2645305",
+     "date": "2026-11-28"
+    },
+    {
+     "equipe": "Arsenal",
+     "type": "enjeu",
+     "fait": "Choc pour le titre : Arsenal est leader avec 28 points, City 3e avec 22.",
+     "source": "https://gidstats.com/football/premier-league/2026-11-29-1557486-sunderland-vs-tottenham/",
+     "date": "2026-11-29"
+    },
+    {
+     "equipe": "Arsenal",
+     "type": "logistique",
+     "fait": "Arsenal a fait 1-1 contre Dortmund en Ligue des champions le 24/11 (5 jours de repos), après un 2-2 contre Newcastle.",
+     "source": "https://www.rotowire.com/betting/soccer/game/arsenal-vs-manchester-city-odds-2026-11-28-2645305",
+     "date": "2026-11-28"
+    },
+    {
+     "equipe": "Manchester City",
+     "type": "physique",
+     "fait": "Semenyo (genou) est forfait : Maresca le dit « tout proche » d'un retour, espéré la semaine prochaine.",
+     "source": "https://www.rotowire.com/betting/soccer/game/arsenal-vs-manchester-city-odds-2026-11-28-2645305",
+     "date": "2026-11-28"
+    },
+    {
+     "equipe": "Manchester City",
+     "type": "coach",
+     "fait": "Enzo Maresca a été nommé le 29/06/2026 pour succéder à Guardiola. Première saison, pas de changement en cours.",
+     "source": "https://www.aljazeera.com/sports/2026/6/29/enzo-maresca-appointed-man-city-manager-to-succeed-pep-guardiola",
+     "date": "2026-06-29"
+    },
+    {
+     "equipe": "Manchester City",
+     "type": "mental",
+     "fait": "City reste sur deux nuls : 1-1 contre Fulham (21/11) et 2-2 contre Naples en Ligue des champions (24/11).",
+     "source": "https://www.rotowire.com/betting/soccer/game/arsenal-vs-manchester-city-odds-2026-11-28-2645305",
+     "date": "2026-11-28"
+    }
+   ],
+   "ajustement": 0,
+   "resultat": null,
+   "correct": null
+  },
+  {
+   "id": "2026-11-29-d1-hoffenheim-augsbourg",
+   "date": "2026-11-29",
+   "heure": "17:30",
+   "comp": "D1",
+   "competition": "Bundesliga",
+   "tour": "11e journée",
+   "dom": "Hoffenheim",
+   "ext": "Augsburg",
+   "dom_affiche": "Hoffenheim",
+   "ext_affiche": "Augsbourg",
+   "neutre": false,
+   "p1": 0.521,
+   "pN": 0.256,
+   "p2": 0.223,
+   "pronostic": "1",
+   "favori": "Hoffenheim",
+   "double_chance": null,
+   "p_modele": {
+    "p1": 0.521,
+    "pN": 0.256,
+    "p2": 0.223
+   },
+   "proba_favori": 0.521,
+   "confiance": "Favori",
+   "score_probable": "2-1",
+   "buts_dom": 1.82,
+   "buts_ext": 1.16,
+   "plus_2_5": 0.572,
+   "facteurs": {
+    "dom": {
+     "rang": 14,
+     "pts": 12,
+     "j": 10,
+     "v": 4,
+     "n": 0,
+     "d": 6,
+     "bp": 16,
+     "bc": 18,
+     "elo": 1676,
+     "elo_septembre": 1688,
+     "derniers": [
+      {
+       "date": "2026-11-26",
+       "comp": "UEL",
+       "adv": "Sturm Graz",
+       "lieu": "dom",
+       "score": "3-1",
+       "res": "V"
+      }
+     ],
+     "buts_par_match": 3.4,
+     "jours_repos": 3
+    },
+    "ext": {
+     "rang": 15,
+     "pts": 9,
+     "j": 9,
+     "v": 2,
+     "n": 3,
+     "d": 4,
+     "bp": 20,
+     "bc": 20,
+     "elo": 1615,
+     "elo_septembre": 1651,
+     "derniers": [],
+     "buts_par_match": 4.44
+    }
+   },
+   "raisons": [
+    "Écart d'Elo : Hoffenheim 1676, Augsbourg 1615 (61 pts en faveur de Hoffenheim).",
+    "Avantage du terrain pour Hoffenheim (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
+    "Augsbourg en baisse depuis septembre (-36 pts d'Elo).",
+    "Classement : Hoffenheim 14e (12 pts en 10 matchs), Augsbourg 15e (9 pts en 9 matchs).",
+    "Hoffenheim a joué il y a 3 jours : peu de récupération."
+   ],
+   "lecture": "Victoire d'Hoffenheim (52 %), score probable 2-1. Hoffenheim est un peu plus fort et joue à domicile, mais il n'a eu que 2,5 jours de repos après la Ligue Europa et sa forme est irrégulière ; Augsbourg vient de battre Mayence 3-1.",
+   "repere_sportradar": null,
+   "contexte": [
+    {
+     "equipe": "Hoffenheim",
+     "type": "logistique",
+     "fait": "Hoffenheim a reçu Sturm Graz en Ligue Europa (J5) le jeudi 26/11 à 21h00, soit environ 2,5 jours de repos avant ce match.",
+     "source": "https://www.uefa.com/uefaeuropaleague/news/02ab-221b7fac106f-ef047ae48cd4-1000--europa-league-matchday-5-briefing-bournemouth-and-olympiac/",
+     "date": "2026-11-26"
+    },
+    {
+     "equipe": "Hoffenheim",
+     "type": "coach",
+     "fait": "Christian Ilzer est toujours l'entraîneur (en poste depuis nov. 2024, 5e la saison passée). Un titre de mi-octobre 2026 parle de pression croissante sur lui avec le club en zone de relégation. Aucun limogeage trouvé.",
+     "source": "https://www.bundesliga.com/en/bundesliga/news/hoffenheim-2026-27-season-preview-europe-de-cat-asllani-38805",
+     "date": "2026-08-29"
+    },
+    {
+     "equipe": "Hoffenheim",
+     "type": "mental",
+     "fait": "Mauvaise série début novembre : élimination en Coupe par Holstein Kiel, défaite 0-2 à Brême et défaites en Ligue Europa contre l'OFI Crète et Besiktas (malgré un 3-0 sur Lyon), puis 1-1 à Crystal Palace le 05/11. Hlozek et Conté étaient absents ce jour-là.",
+     "source": "https://www.volksstimme.de/panorama/spates-remis-hoffenheim-verpasst-sieg-bei-crystal-palace-4351285",
+     "date": "2026-11-05"
+    },
+    {
+     "equipe": "Hoffenheim",
+     "type": "enjeu",
+     "fait": "Hoffenheim reste sur une défaite 1-0 à Francfort le 21/11. Forme sur les 6 derniers matchs toutes compétitions : V-D-V-N-D-N.",
+     "source": "https://www.sportsmole.co.uk/football/bundesliga/hoffenheim-vs-augsburg_game_263743.html",
+     "date": "2026-11-27"
+    },
+    {
+     "equipe": "Augsbourg",
+     "type": "enjeu",
+     "fait": "Augsbourg vient de battre Mayence 3-1 le 22/11. Forme : V-D-D-V-N-D. Gregoritsch est son meilleur buteur. Match entre voisins de classement (14e contre 15e) dans la lutte pour le maintien.",
+     "source": "https://www.sportsmole.co.uk/football/bundesliga/hoffenheim-vs-augsburg_game_263743.html",
+     "date": "2026-11-27"
+    },
+    {
+     "equipe": "Augsbourg",
+     "type": "coach",
+     "fait": "Manuel Baum a prolongé de 2 ans à l'été 2026. Aucun changement d'entraîneur trouvé depuis, sans confirmation récente de moins de 7 jours. Augsbourg n'a pas de match européen cette semaine.",
+     "source": "https://www.bundesliga.com/en/bundesliga/news/augsburg-2026-27-season-preview-michael-gregoritsch-manuel-baum-38845",
+     "date": "2026-08-28"
+    }
+   ],
+   "ajustement": 0,
+   "resultat": null,
+   "correct": null
+  },
+  {
+   "id": "2026-11-29-i1-as-rome-monza",
+   "date": "2026-11-29",
+   "heure": "18:00",
+   "comp": "I1",
+   "competition": "Serie A",
+   "tour": "13e journée",
+   "dom": "Roma",
+   "ext": "Monza",
+   "dom_affiche": "AS Rome",
+   "ext_affiche": "Monza",
+   "neutre": false,
+   "p1": 0.787,
+   "pN": 0.144,
+   "p2": 0.07,
+   "pronostic": "1",
+   "favori": "AS Rome",
+   "double_chance": null,
+   "p_modele": {
+    "p1": 0.787,
+    "pN": 0.144,
+    "p2": 0.07
+   },
+   "proba_favori": 0.787,
+   "confiance": "Net favori",
+   "score_probable": "2-0",
+   "buts_dom": 2.58,
+   "buts_ext": 0.64,
+   "plus_2_5": 0.624,
+   "facteurs": {
+    "dom": {
+     "rang": 3,
+     "pts": 27,
+     "j": 11,
+     "v": 8,
+     "n": 3,
+     "d": 0,
+     "bp": 31,
+     "bc": 10,
+     "elo": 1899,
+     "elo_septembre": 1834,
+     "derniers": [
+      {
+       "date": "2026-11-25",
+       "comp": "UCL",
+       "adv": "Paris SG",
+       "lieu": "ext",
+       "score": "2-2",
+       "res": "N"
+      }
+     ],
+     "buts_par_match": 3.73,
+     "jours_repos": 4
+    },
+    "ext": {
+     "rang": 14,
+     "pts": 10,
+     "j": 12,
+     "v": 3,
+     "n": 1,
+     "d": 8,
+     "bp": 20,
+     "bc": 25,
+     "elo": 1574,
+     "elo_septembre": 1555,
+     "derniers": [
+      {
+       "date": "2026-11-23",
+       "comp": "I1",
+       "adv": "Fiorentina",
+       "lieu": "dom",
+       "score": "3-0",
+       "res": "V"
+      }
+     ],
+     "buts_par_match": 3.75,
+     "jours_repos": 6
+    }
+   },
+   "raisons": [
+    "Écart d'Elo : AS Rome 1899, Monza 1574 (325 pts en faveur de AS Rome).",
+    "Avantage du terrain pour AS Rome (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
+    "AS Rome en forme depuis septembre (+65 pts d'Elo).",
+    "Classement : AS Rome 3e (27 pts en 11 matchs), Monza 14e (10 pts en 12 matchs)."
+   ],
+   "lecture": "Victoire de la Roma (79 %), score probable 2-0. Le 2e reçoit le 14e, promu, avec plus de 300 points d'Elo d'écart. Seule la fatigue après le match à Paris mercredi pourrait gêner la Roma.",
+   "repere_sportradar": null,
+   "contexte": [
+    {
+     "equipe": "AS Rome",
+     "type": "logistique",
+     "fait": "La Roma a joué au PSG en Ligue des champions (J5) le mercredi 25/11 à 21h00, soit environ 3,5 jours de repos.",
+     "source": "https://www.uefa.com/uefachampionsleague/news/02ab-2219497a67d6-4ad6623df0a1-1000--champions-league-matchday-5-key-stats-and-what-to-look-o/",
+     "date": "2026-11-25"
+    },
+    {
+     "equipe": "AS Rome",
+     "type": "physique",
+     "fait": "Absents annoncés côté Roma : Pellegrini (cuisse), Rensch, Baldanzi (mollet) et Vasquez. Balerdi est incertain (cheville). Ces informations ne valent pas feuille de match officielle.",
+     "source": "https://starting11.com/fixtures/roma-vs-monza",
+     "date": "2026-11-29"
+    },
+    {
+     "equipe": "AS Rome",
+     "type": "enjeu",
+     "fait": "La Roma est 2e avec 30 points et Monza 14e avec 10 points : la Roma joue la course au titre, Monza le maintien.",
+     "source": "https://www.fantacalcio.it/serie-a/calendario/13/2026-27/roma-monza/18080",
+     "date": "2026-11-29"
+    },
+    {
+     "equipe": "Monza",
+     "type": "coach",
+     "fait": "Monza, promu, est entraîné par Ivan Juric depuis l'été 2026 et Gasperini est resté à la Roma. Aucun changement sur ces deux bancs dans le bilan des limogeages de Serie A au 02/11 (5 limogeages, aucun dans ces clubs).",
+     "source": "https://www.tuttomercatoweb.com/serie-a/10-turni-serie-cambiato-allenatori-invece-2289803",
+     "date": "2026-11-02"
+    },
+    {
+     "equipe": "Monza",
+     "type": "physique",
+     "fait": "Absents annoncés côté Monza : Maye, Ciurria et Birindelli. Monza n'a pas de match européen cette semaine.",
+     "source": "https://starting11.com/fixtures/roma-vs-monza",
+     "date": "2026-11-29"
+    }
+   ],
+   "ajustement": 0,
+   "resultat": null,
+   "correct": null
+  },
+  {
+   "id": "2026-11-29-sp1-celta-vigo-villarreal",
+   "date": "2026-11-29",
+   "heure": "18:30",
+   "comp": "SP1",
+   "competition": "Liga",
+   "tour": "14e journée",
+   "dom": "Celta",
+   "ext": "Villarreal",
+   "dom_affiche": "Celta Vigo",
+   "ext_affiche": "Villarreal",
+   "neutre": false,
+   "p1": 0.373,
+   "pN": 0.297,
+   "p2": 0.331,
+   "pronostic": "1",
+   "favori": "Celta Vigo",
+   "double_chance": {
+    "issue": "1N",
+    "proba": 0.67
+   },
+   "p_modele": {
+    "p1": 0.373,
+    "pN": 0.297,
+    "p2": 0.331
+   },
+   "proba_favori": 0.373,
+   "confiance": "Très ouvert",
+   "score_probable": "1-0",
+   "buts_dom": 1.27,
+   "buts_ext": 1.25,
+   "plus_2_5": 0.459,
+   "facteurs": {
+    "dom": {
+     "rang": 14,
+     "pts": 13,
+     "j": 13,
+     "v": 2,
+     "n": 7,
+     "d": 4,
+     "bp": 11,
+     "bc": 12,
+     "elo": 1689,
+     "elo_septembre": 1682,
+     "derniers": [
+      {
+       "date": "2026-11-26",
+       "comp": "UEL",
+       "adv": "Bournemouth",
+       "lieu": "dom",
+       "score": "1-2",
+       "res": "D"
+      }
+     ],
+     "buts_par_match": 1.77,
+     "jours_repos": 3
+    },
+    "ext": {
+     "rang": 10,
+     "pts": 15,
+     "j": 12,
+     "v": 4,
+     "n": 3,
+     "d": 5,
+     "bp": 17,
+     "bc": 15,
+     "elo": 1764,
+     "elo_septembre": 1781,
+     "derniers": [
+      {
+       "date": "2026-11-25",
+       "comp": "UCL",
+       "adv": "Slavia Prague",
+       "lieu": "ext",
+       "score": "1-0",
+       "res": "V"
+      }
+     ],
+     "buts_par_match": 2.67,
+     "jours_repos": 4
+    }
+   },
+   "raisons": [
+    "Écart d'Elo : Celta Vigo 1689, Villarreal 1764 (76 pts en faveur de Villarreal).",
+    "Avantage du terrain pour Celta Vigo (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
+    "Classement : Celta Vigo 14e (13 pts en 13 matchs), Villarreal 10e (15 pts en 12 matchs).",
+    "Celta Vigo a joué il y a 3 jours : peu de récupération.",
+    "Match serré : le nul est une vraie option (30 %)."
+   ],
+   "lecture": "Match très ouvert, léger avantage au Celta (37 %), double chance 1N à 67 %, score probable 1-0. Villarreal est un peu plus fort selon l'Elo mais a une défense décimée (Navarro suspendu, Foyth incertain) ; le Celta récupère Borja Iglesias mais perd Yoel Lago (suspendu).",
+   "repere_sportradar": null,
+   "contexte": [
+    {
+     "equipe": "Celta Vigo",
+     "type": "logistique",
+     "fait": "Le Celta a reçu Bournemouth en Ligue Europa (J5) le jeudi 26/11 à 18h45, soit environ 3 jours de repos. L'UEFA écrivait qu'il avait un besoin urgent de points.",
+     "source": "https://www.uefa.com/uefaeuropaleague/news/02ab-221b7fac106f-ef047ae48cd4-1000--europa-league-matchday-5-briefing-bournemouth-and-olympiac/",
+     "date": "2026-11-26"
+    },
+    {
+     "equipe": "Villarreal",
+     "type": "logistique",
+     "fait": "Villarreal a joué au Slavia Prague en Ligue des champions le mercredi 25/11 à 18h45. Selon l'UEFA, le club restait sur 7 défaites consécutives à l'extérieur dans la compétition.",
+     "source": "https://www.uefa.com/uefachampionsleague/news/02ab-2219497a67d6-4ad6623df0a1-1000--champions-league-matchday-5-key-stats-and-what-to-look-o/",
+     "date": "2026-11-25"
+    },
+    {
+     "equipe": "Celta Vigo",
+     "type": "physique",
+     "fait": "Côté Celta : Faye (angine), Hugo González et Miguel Román sont forfaits et Yoel Lago est suspendu (cumul de cartons). Borja Iglesias est de retour dans le groupe après sa guérison.",
+     "source": "https://www.comuniate.com/partido/1/14/celta-villarreal",
+     "date": "2026-11-29"
+    },
+    {
+     "equipe": "Villarreal",
+     "type": "physique",
+     "fait": "Côté Villarreal : Pau Navarro est suspendu, Diatta (environ 5 mois) et Saliba (environ 3 mois) sont absents pour longtemps, et Foyth et Akhomach sont très incertains. Íñigo Pérez a annoncé du mieux pour Gerard Moreno.",
+     "source": "https://www.comuniate.com/partido/1/14/celta-villarreal",
+     "date": "2026-11-29"
+    },
+    {
+     "equipe": "Villarreal",
+     "type": "coach",
+     "fait": "Íñigo Pérez est l'entraîneur de Villarreal depuis l'été 2026 (arrivé du Rayo). Aucun changement trouvé depuis. Pour le Celta, je n'ai pas trouvé de source récente fiable sur l'entraîneur.",
+     "source": "https://villarrealcf.es/en/inigo-perez-new-villarreal-cf-head-coach/",
+     "date": "2026-05-27"
+    }
+   ],
+   "ajustement": 0,
+   "resultat": null,
+   "correct": null
+  },
+  {
+   "id": "2026-11-29-d1-borussia-dortmund-bayer-leverkusen",
+   "date": "2026-11-29",
+   "heure": "19:30",
+   "comp": "D1",
+   "competition": "Bundesliga",
+   "tour": "11e journée",
+   "dom": "Dortmund",
+   "ext": "Leverkusen",
+   "dom_affiche": "Borussia Dortmund",
+   "ext_affiche": "Bayer Leverkusen",
+   "neutre": false,
+   "p1": 0.514,
+   "pN": 0.264,
+   "p2": 0.222,
+   "pronostic": "1",
+   "favori": "Borussia Dortmund",
+   "double_chance": null,
+   "p_modele": {
+    "p1": 0.514,
+    "pN": 0.264,
+    "p2": 0.222
+   },
+   "proba_favori": 0.514,
+   "confiance": "Favori",
+   "score_probable": "2-1",
+   "buts_dom": 1.83,
+   "buts_ext": 1.15,
+   "plus_2_5": 0.572,
+   "facteurs": {
+    "dom": {
+     "rang": 1,
+     "pts": 24,
+     "j": 10,
+     "v": 7,
+     "n": 3,
+     "d": 0,
+     "bp": 17,
+     "bc": 7,
+     "elo": 1883,
+     "elo_septembre": 1847,
+     "derniers": [
+      {
+       "date": "2026-11-24",
+       "comp": "UCL",
+       "adv": "Arsenal",
+       "lieu": "ext",
+       "score": "1-1",
+       "res": "N"
+      }
+     ],
+     "buts_par_match": 2.4,
+     "jours_repos": 5
+    },
+    "ext": {
+     "rang": 5,
+     "pts": 19,
+     "j": 10,
+     "v": 6,
+     "n": 1,
+     "d": 3,
+     "bp": 24,
+     "bc": 17,
+     "elo": 1820,
+     "elo_septembre": 1784,
+     "derniers": [
+      {
+       "date": "2026-11-26",
+       "comp": "UEL",
+       "adv": "Dinamo Zagreb",
+       "lieu": "ext",
+       "score": "2-0",
+       "res": "V"
+      }
+     ],
+     "buts_par_match": 4.1,
+     "jours_repos": 3
+    }
+   },
+   "raisons": [
+    "Écart d'Elo : Borussia Dortmund 1883, Bayer Leverkusen 1820 (63 pts en faveur de Borussia Dortmund).",
+    "Avantage du terrain pour Borussia Dortmund (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
+    "Borussia Dortmund en forme depuis septembre (+36 pts d'Elo).",
+    "Bayer Leverkusen en forme depuis septembre (+36 pts d'Elo).",
+    "Classement : Borussia Dortmund 1e (24 pts en 10 matchs), Bayer Leverkusen 5e (19 pts en 10 matchs).",
+    "Bayer Leverkusen a joué il y a 3 jours : peu de récupération."
+   ],
+   "lecture": "Victoire de Dortmund (51 %), score probable 2-1. Le leader joue à domicile et a eu un jour de repos de plus que Leverkusen, rentré de Zagreb jeudi. Sans Can, et peut-être sans Guirassy, Dortmund peut être accroché.",
+   "repere_sportradar": null,
+   "contexte": [
+    {
+     "equipe": "Borussia Dortmund",
+     "type": "logistique",
+     "fait": "Dortmund a joué à Arsenal en Ligue des champions (J5) le mardi 24/11 à 21h00, soit environ 4,5 jours de repos.",
+     "source": "https://www.uefa.com/uefachampionsleague/news/02ab-2219497a67d6-4ad6623df0a1-1000--champions-league-matchday-5-key-stats-and-what-to-look-o/",
+     "date": "2026-11-25"
+    },
+    {
+     "equipe": "Bayer Leverkusen",
+     "type": "logistique",
+     "fait": "Leverkusen a joué au Dinamo Zagreb en Ligue Europa le jeudi 26/11 à 18h45, soit environ 3 jours de repos et un déplacement retour.",
+     "source": "https://www.uefa.com/uefaeuropaleague/news/02ab-221b7fac106f-ef047ae48cd4-1000--europa-league-matchday-5-briefing-bournemouth-and-olympiac/",
+     "date": "2026-11-26"
+    },
+    {
+     "equipe": "Borussia Dortmund",
+     "type": "physique",
+     "fait": "Kovac a confirmé le 06/11 une élongation à la cuisse droite de Guirassy (8 buts en 14 matchs). Starting11 le donne toujours forfait avec Can, Lerma, Inacio, Konstantelias et Chukwuemeka, et place Silva en pointe.",
+     "source": "https://www.bvb.de/de/en/news/news-overview/news.html/2026/11/6/Will-he-play-Kovac-sets-the-record-straight-on-Guirassy.html",
+     "date": "2026-11-06"
+    },
+    {
+     "equipe": "Bayer Leverkusen",
+     "type": "physique",
+     "fait": "Côté Leverkusen, Eichhorn, Terrier et Vázquez sont annoncés absents, ainsi qu'Oermann et Boniface (hors groupe).",
+     "source": "https://starting11.com/fixtures/borussia-dortmund-bayer-leverkusen",
+     "date": "2026-11-29"
+    },
+    {
+     "equipe": "Bayer Leverkusen",
+     "type": "logistique",
+     "fait": "Les deux équipes jouent un match de Coupe d'Allemagne trois jours plus tard. Le site s'attend à de la rotation, mais aucun des deux entraîneurs ne l'a annoncée. Leverkusen est entraîné par Carles Martínez en 2026-27.",
+     "source": "https://starting11.com/fixtures/borussia-dortmund-bayer-leverkusen",
+     "date": "2026-11-29"
+    },
+    {
+     "equipe": "Borussia Dortmund",
+     "type": "enjeu",
+     "fait": "Choc de haut de tableau : Dortmund, leader, reçoit Leverkusen, 5e. Leverkusen a gagné la dernière confrontation 1-0 à Dortmund le 11/04/2026.",
+     "source": "https://www.bvb.de/de/en/news/news-overview/news.html/2026/4/11/Borussia-lose-0-1-against-Leverkusen.html",
+     "date": "2026-04-11"
+    }
+   ],
+   "ajustement": 0,
+   "resultat": null,
+   "correct": null
+  },
+  {
+   "id": "2026-11-29-i1-come-juventus",
+   "date": "2026-11-29",
+   "heure": "20:45",
+   "comp": "I1",
+   "competition": "Serie A",
+   "tour": "13e journée",
+   "dom": "Como",
+   "ext": "Juventus",
+   "dom_affiche": "Côme",
+   "ext_affiche": "Juventus",
+   "neutre": false,
+   "p1": 0.475,
+   "pN": 0.31,
+   "p2": 0.215,
+   "pronostic": "1",
+   "favori": "Côme",
+   "double_chance": null,
+   "p_modele": {
+    "p1": 0.457,
+    "pN": 0.298,
+    "p2": 0.245
+   },
+   "proba_favori": 0.475,
+   "confiance": "Léger avantage",
+   "score_probable": "1-0",
+   "buts_dom": 1.54,
+   "buts_ext": 1.08,
+   "plus_2_5": 0.487,
+   "facteurs": {
+    "dom": {
+     "rang": 6,
+     "pts": 23,
+     "j": 11,
+     "v": 7,
+     "n": 2,
+     "d": 2,
+     "bp": 18,
+     "bc": 10,
+     "elo": 1824,
+     "elo_septembre": 1781,
+     "derniers": [
+      {
+       "date": "2026-11-24",
+       "comp": "UCL",
+       "adv": "AEK",
+       "lieu": "dom",
+       "score": "1-0",
+       "res": "V"
+      }
+     ],
+     "buts_par_match": 2.55,
+     "jours_repos": 5
+    },
+    "ext": {
+     "rang": 8,
+     "pts": 18,
+     "j": 11,
+     "v": 5,
+     "n": 3,
+     "d": 3,
+     "bp": 15,
+     "bc": 12,
+     "elo": 1782,
+     "elo_septembre": 1820,
+     "derniers": [
+      {
+       "date": "2026-11-26",
+       "comp": "UEL",
+       "adv": "Omonia Nicosie",
+       "lieu": "dom",
+       "score": "4-1",
+       "res": "V"
+      }
+     ],
+     "buts_par_match": 2.45,
+     "jours_repos": 3
+    }
+   },
+   "raisons": [
+    "Écart d'Elo : Côme 1824, Juventus 1782 (43 pts en faveur de Côme).",
+    "Avantage du terrain pour Côme (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
+    "Côme en forme depuis septembre (+44 pts d'Elo).",
+    "Juventus en baisse depuis septembre (-38 pts d'Elo).",
+    "Classement : Côme 6e (23 pts en 11 matchs), Juventus 8e (18 pts en 11 matchs).",
+    "Juventus a joué il y a 3 jours : peu de récupération."
+   ],
+   "lecture": "Victoire de Côme (48 %), score probable 1-0. Côme, 5e, est mieux classé et la Juventus a joué jeudi ; surtout, elle est privée de Yildiz, Locatelli et Thuram (ajustement de 3 points). Côme doit lui aussi faire sans Kean.",
+   "repere_sportradar": null,
+   "contexte": [
+    {
+     "equipe": "Côme",
+     "type": "logistique",
+     "fait": "Côme a reçu l'AEK Athènes en Ligue des champions le mardi 24/11. Le club y avait marqué 19 buts en 4 matchs, dont un but de Douvikas à chacun de ses 4 matchs. Un match de Coupe d'Italie suit trois jours plus tard.",
+     "source": "https://www.uefa.com/uefachampionsleague/news/02ab-2219497a67d6-4ad6623df0a1-1000--champions-league-matchday-5-key-stats-and-what-to-look-o/",
+     "date": "2026-11-25"
+    },
+    {
+     "equipe": "Juventus",
+     "type": "logistique",
+     "fait": "La Juventus a reçu l'Omonia en Ligue Europa le jeudi 26/11 à 21h00, soit environ 2,5 jours de repos seulement.",
+     "source": "https://www.uefa.com/uefaeuropaleague/news/02ab-221b7fac106f-ef047ae48cd4-1000--europa-league-matchday-5-briefing-bournemouth-and-olympiac/",
+     "date": "2026-11-26"
+    },
+    {
+     "equipe": "Côme",
+     "type": "physique",
+     "fait": "Fàbregas avait annoncé environ 5 semaines d'absence pour Moise Kean, blessé avec la sélection. Addai, Rodríguez, Caqueret et Diao sont aussi annoncés absents, et Chalobah est incertain.",
+     "source": "https://www.tuttomercatoweb.com/serie-a/como-fabregas-torna-liberali-venezia-kean-5-settimane-2289220",
+     "date": "2026-10-31"
+    },
+    {
+     "equipe": "Juventus",
+     "type": "physique",
+     "fait": "Hécatombe à la Juventus : Yildiz, Locatelli, Thuram, Kalulu, Grabara, Milik et González sont annoncés absents. XI probable : Vicario dans les buts et Woltemade en pointe.",
+     "source": "https://starting11.com/fixtures/como-vs-juventus",
+     "date": "2026-11-29"
+    },
+    {
+     "equipe": "Juventus",
+     "type": "coach",
+     "fait": "Spalletti (Juventus) et Fàbregas (Côme) sont tous deux en poste depuis le début de saison. Spalletti a été sous pression à l'automne, et aucun changement n'apparaît dans le bilan des limogeages au 02/11.",
+     "source": "https://www.tuttomercatoweb.com/serie-a/10-turni-serie-cambiato-allenatori-invece-2289803",
+     "date": "2026-11-02"
+    },
+    {
+     "equipe": "Côme",
+     "type": "enjeu",
+     "fait": "Côme est 5e avec 26 points et la Juventus 7e avec 21 points : un duel direct pour les places européennes. Côme a gagné 2-0 à Turin le 21/02/2026.",
+     "source": "https://www.fantacalcio.it/serie-a/calendario/13/2026-27/como-juventus/18076",
+     "date": "2026-11-29"
+    }
+   ],
+   "ajustement": 3,
+   "resultat": null,
+   "correct": null,
+   "ajustement_raison": "Juventus privée de trois titulaires habituels (Yildiz, Locatelli, Thuram), confirmés par API-Football et Starting11 ; Côme est lui-même privé de Kean : 3 points retirés à la victoire de la Juventus."
+  },
+  {
+   "id": "2026-11-29-f1-lyon-monaco",
+   "date": "2026-11-29",
    "heure": "20:45",
    "comp": "F1",
    "competition": "Ligue 1",
    "tour": "12e journée",
-   "dom": "Nice",
-   "ext": "Troyes",
-   "dom_affiche": "Nice",
-   "ext_affiche": "Troyes",
+   "dom": "Lyon",
+   "ext": "Monaco",
+   "dom_affiche": "Lyon",
+   "ext_affiche": "Monaco",
    "neutre": false,
-   "p1": 0.674,
-   "pN": 0.203,
-   "p2": 0.123,
+   "p1": 0.436,
+   "pN": 0.297,
+   "p2": 0.267,
    "pronostic": "1",
-   "favori": "Nice",
-   "double_chance": null,
-   "p_modele": {
-    "p1": 0.674,
-    "pN": 0.203,
-    "p2": 0.123
+   "favori": "Lyon",
+   "double_chance": {
+    "issue": "1N",
+    "proba": 0.733
    },
-   "proba_favori": 0.674,
-   "confiance": "Net favori",
-   "score_probable": "2-0",
-   "buts_dom": 2.1,
-   "buts_ext": 0.77,
-   "plus_2_5": 0.548,
+   "p_modele": {
+    "p1": 0.436,
+    "pN": 0.297,
+    "p2": 0.267
+   },
+   "proba_favori": 0.436,
+   "confiance": "Léger avantage",
+   "score_probable": "1-0",
+   "buts_dom": 1.47,
+   "buts_ext": 1.11,
+   "plus_2_5": 0.477,
    "facteurs": {
     "dom": {
      "rang": 7,
@@ -2089,170 +2679,92 @@
      "n": 2,
      "d": 3,
      "bp": 15,
-     "bc": 12,
-     "elo": 1693,
-     "elo_septembre": 1620,
-     "derniers": [],
-     "buts_par_match": 2.7
-    },
-    "ext": {
-     "rang": 17,
-     "pts": 8,
-     "j": 10,
-     "v": 2,
-     "n": 2,
-     "d": 6,
-     "bp": 7,
-     "bc": 17,
-     "elo": 1489,
-     "elo_septembre": 1533,
-     "derniers": [],
-     "buts_par_match": 2.4
-    }
-   },
-   "raisons": [
-    "Écart d'Elo : Nice 1693, Troyes 1489 (204 pts en faveur de Nice).",
-    "Avantage du terrain pour Nice (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
-    "Nice en forme depuis septembre (+73 pts d'Elo).",
-    "Troyes en baisse depuis septembre (-45 pts d'Elo).",
-    "Classement : Nice 7e (17 pts en 10 matchs), Troyes 17e (8 pts en 10 matchs)."
-   ],
-   "lecture": "Victoire de Nice (67 %), score probable 2-0. Nice a 204 points d'Elo de plus et Troyes n'a plus gagné à Nice depuis 2017. Nice est privé de Bombito, Abergel et Mendy, et Troyes vient de battre Le Havre 3-1.",
-   "repere_sportradar": null,
-   "contexte": [
-    {
-     "equipe": "Nice",
-     "type": "physique",
-     "fait": "Abergel et Antoine Mendy (genou) sont absents longtemps, Bombito est forfait, Abdelmonem et Wahi sont incertains.",
-     "source": "https://www.sportsmole.co.uk/football/nice/preview/nice-vs-troyes-prediction-team-news-lineups_609865.html",
-     "date": "2026-11-26"
-    },
-    {
-     "equipe": "Nice",
-     "type": "mental",
-     "fait": "Nice reste sur une défaite 2-3 contre le PSG, après trois victoires de suite.",
-     "source": "https://www.sportsmole.co.uk/football/nice/preview/nice-vs-troyes-prediction-team-news-lineups_609865.html",
-     "date": "2026-11-26"
-    },
-    {
-     "equipe": "Nice",
-     "type": "coach",
-     "fait": "Olivier Pantaloni entraîne Nice depuis juin 2026.",
-     "source": "https://www.beinsports.com/en-au/football/ligue-1/articles-video/nice-names-pantaloni-as-puel-s-replacement-2026-06-18",
-     "date": "2026-06-18"
-    },
-    {
-     "equipe": "Troyes",
-     "type": "physique",
-     "fait": "Gozzi et Yacouba Koné sont forfaits, Ifnaoui incertain.",
-     "source": "https://www.sportsmole.co.uk/football/nice/preview/nice-vs-troyes-prediction-team-news-lineups_609865.html",
-     "date": "2026-11-26"
-    },
-    {
-     "equipe": "Troyes",
-     "type": "enjeu",
-     "fait": "Le promu troyen a battu Le Havre 3-1, mettant fin à six matchs sans victoire.",
-     "source": "https://www.sportsmole.co.uk/football/nice/preview/nice-vs-troyes-prediction-team-news-lineups_609865.html",
-     "date": "2026-11-26"
-    }
-   ],
-   "ajustement": 0,
-   "resultat": null,
-   "correct": null
-  },
-  {
-   "id": "2026-11-28-f1-paris-saint-germain-lorient",
-   "date": "2026-11-28",
-   "heure": "20:45",
-   "comp": "F1",
-   "competition": "Ligue 1",
-   "tour": "12e journée",
-   "dom": "Paris SG",
-   "ext": "Lorient",
-   "dom_affiche": "Paris Saint-Germain",
-   "ext_affiche": "Lorient",
-   "neutre": false,
-   "p1": 0.739,
-   "pN": 0.171,
-   "p2": 0.09,
-   "pronostic": "1",
-   "favori": "Paris Saint-Germain",
-   "double_chance": null,
-   "p_modele": {
-    "p1": 0.739,
-    "pN": 0.171,
-    "p2": 0.09
-   },
-   "proba_favori": 0.739,
-   "confiance": "Net favori",
-   "score_probable": "2-0",
-   "buts_dom": 2.37,
-   "buts_ext": 0.68,
-   "plus_2_5": 0.588,
-   "facteurs": {
-    "dom": {
-     "rang": 1,
-     "pts": 23,
-     "j": 10,
-     "v": 7,
-     "n": 2,
-     "d": 1,
-     "bp": 22,
-     "bc": 10,
-     "elo": 1945,
-     "elo_septembre": 1920,
+     "bc": 9,
+     "elo": 1738,
+     "elo_septembre": 1751,
      "derniers": [
       {
-       "date": "2026-11-25",
-       "comp": "UCL",
-       "adv": "Roma",
+       "date": "2026-11-26",
+       "comp": "UEL",
+       "adv": "Lillestrom",
        "lieu": "dom",
-       "score": "2-2",
+       "score": "0-0",
        "res": "N"
       }
      ],
-     "buts_par_match": 3.2,
+     "buts_par_match": 2.4,
      "jours_repos": 3
     },
     "ext": {
      "rang": 10,
-     "pts": 15,
+     "pts": 16,
      "j": 10,
      "v": 4,
-     "n": 3,
-     "d": 3,
-     "bp": 9,
-     "bc": 8,
-     "elo": 1676,
-     "elo_septembre": 1631,
-     "derniers": [],
-     "buts_par_match": 1.7
+     "n": 4,
+     "d": 2,
+     "bp": 13,
+     "bc": 11,
+     "elo": 1727,
+     "elo_septembre": 1753,
+     "derniers": [
+      {
+       "date": "2026-11-26",
+       "comp": "UECL",
+       "adv": "Hearts",
+       "lieu": "ext",
+       "score": "3-2",
+       "res": "V"
+      }
+     ],
+     "buts_par_match": 2.4,
+     "jours_repos": 3
     }
    },
    "raisons": [
-    "Écart d'Elo : Paris Saint-Germain 1945, Lorient 1676 (269 pts en faveur de Paris Saint-Germain).",
-    "Avantage du terrain pour Paris Saint-Germain (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
-    "Paris Saint-Germain en forme depuis septembre (+25 pts d'Elo).",
-    "Lorient en forme depuis septembre (+45 pts d'Elo).",
-    "Classement : Paris Saint-Germain 1e (23 pts en 10 matchs), Lorient 10e (15 pts en 10 matchs).",
-    "Paris Saint-Germain a joué il y a 3 jours : peu de récupération."
+    "Écart d'Elo : Lyon 1738, Monaco 1727 (11 pts en faveur de Lyon).",
+    "Avantage du terrain pour Lyon (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
+    "Monaco en baisse depuis septembre (-26 pts d'Elo).",
+    "Classement : Lyon 7e (17 pts en 10 matchs), Monaco 10e (16 pts en 10 matchs).",
+    "Lyon a joué il y a 3 jours : peu de récupération.",
+    "Monaco a joué il y a 3 jours : peu de récupération."
    ],
-   "lecture": "Victoire du PSG (74 %), score probable 2-0. Le leader a 269 points d'Elo de plus que Lorient. Sans Doué ni Kvaratskhelia (annoncés absents par API-Football), il peut manquer de percussion, et Lorient (10e) n'est pas une équipe de bas de tableau.",
+   "lecture": "Match ouvert, léger avantage à Lyon (44 %), double chance 1N à 73 %, score probable 1-0. Les deux équipes ont presque le même Elo et ont joué jeudi en Coupe d'Europe ; Monaco, en difficulté sous Filipe Luís, est privé de Brunner, Golovin et Fati, mais Lyon a lui aussi beaucoup d'absents.",
    "repere_sportradar": null,
    "contexte": [
     {
-     "equipe": "Paris Saint-Germain",
-     "type": "mental",
-     "fait": "Le PSG s'est imposé 3-2 à Nice le 21/11.",
-     "source": "https://www.sportsmole.co.uk/football/ligue-1/nice-vs-troyes_game_263648.html",
-     "date": "2026-11-21"
+     "equipe": "Lyon",
+     "type": "coach",
+     "fait": "Carlos Vicens a été nommé entraîneur le 09/11 après le départ de Fonseca au Sporting (Jorge Maciel avait assuré l'intérim, 1-1 à la Real Sociedad le 05/11). C'est un changement récent, mais pas un limogeage.",
+     "source": "https://www.foot01.com/ol/ol-vicens-va-tout-devoiler-ce-mardi",
+     "date": "2026-11-10"
     },
     {
-     "equipe": "Lorient",
+     "equipe": "Lyon",
+     "type": "logistique",
+     "fait": "Lyon a reçu Lillestrøm en Ligue Europa le jeudi 26/11 à 21h00, soit environ 3 jours de repos.",
+     "source": "https://www.uefa.com/uefaeuropaleague/news/02ab-221b7fac106f-ef047ae48cd4-1000--europa-league-matchday-5-briefing-bournemouth-and-olympiac/",
+     "date": "2026-11-26"
+    },
+    {
+     "equipe": "Monaco",
+     "type": "logistique",
+     "fait": "Monaco a joué chez les Hearts en Ligue Conférence le jeudi 26/11, soit environ 3 jours de repos après un déplacement en Écosse.",
+     "source": "https://www.uefa.com/uefaconferenceleague/clubs/50023--monaco/matches/",
+     "date": "2026-11-29"
+    },
+    {
+     "equipe": "Monaco",
      "type": "coach",
-     "fait": "Alexandre Dujeux entraîne Lorient depuis le 9 juin 2026.",
-     "source": "https://sports.orange.fr/football/mercato/article/alexandre-dujeux-prend-les-renes-du-fc-lorient-officiel-exclu-CNT000002pRHOl.html",
-     "date": "2026-06-09"
+     "fait": "Filipe Luís (Monaco) traversait mi-novembre sa première crise : 5 matchs de Ligue 1 sans victoire depuis le 18/09. Paris Brunner, absent ici, est le meilleur buteur du club en championnat (4 buts).",
+     "source": "https://footballwhispers.com/fr/blog/monaco-filipe-luis-serie-sans-victoire/",
+     "date": "2026-11-17"
+    },
+    {
+     "equipe": "Monaco",
+     "type": "physique",
+     "fait": "Monaco se déplace avec de nombreux absents, dont Coulibaly (suspendu), Golovin, Fati et Brunner selon API-Football. Foot01 titrait le 28/11 « Privé de six joueurs, Monaco avoue craindre l'OL » (texte non consulté).",
+     "source": "https://www.foot01.com/ol/ol-vicens-va-tout-devoiler-ce-mardi",
+     "date": "2026-11-28"
     }
    ],
    "ajustement": 0,
@@ -2260,111 +2772,118 @@
    "correct": null
   },
   {
-   "id": "2026-11-28-sp1-real-madrid-alaves",
-   "date": "2026-11-28",
+   "id": "2026-11-29-sp1-real-sociedad-fc-seville",
+   "date": "2026-11-29",
    "heure": "21:00",
    "comp": "SP1",
    "competition": "Liga",
    "tour": "14e journée",
-   "dom": "Real Madrid",
-   "ext": "Alaves",
-   "dom_affiche": "Real Madrid",
-   "ext_affiche": "Alavés",
+   "dom": "Sociedad",
+   "ext": "Sevilla",
+   "dom_affiche": "Real Sociedad",
+   "ext_affiche": "FC Séville",
    "neutre": false,
-   "p1": 0.805,
-   "pN": 0.136,
-   "p2": 0.059,
+   "p1": 0.539,
+   "pN": 0.264,
+   "p2": 0.198,
    "pronostic": "1",
-   "favori": "Real Madrid",
+   "favori": "Real Sociedad",
    "double_chance": null,
    "p_modele": {
-    "p1": 0.805,
-    "pN": 0.136,
-    "p2": 0.059
+    "p1": 0.539,
+    "pN": 0.264,
+    "p2": 0.198
    },
-   "proba_favori": 0.805,
-   "confiance": "Net favori",
-   "score_probable": "2-0",
-   "buts_dom": 2.64,
-   "buts_ext": 0.59,
-   "plus_2_5": 0.627,
+   "proba_favori": 0.539,
+   "confiance": "Favori",
+   "score_probable": "1-0",
+   "buts_dom": 1.65,
+   "buts_ext": 0.95,
+   "plus_2_5": 0.482,
    "facteurs": {
     "dom": {
-     "rang": 2,
-     "pts": 33,
-     "j": 13,
-     "v": 11,
-     "n": 0,
-     "d": 2,
-     "bp": 33,
-     "bc": 11,
-     "elo": 1959,
-     "elo_septembre": 1932,
+     "rang": 5,
+     "pts": 22,
+     "j": 12,
+     "v": 7,
+     "n": 1,
+     "d": 4,
+     "bp": 21,
+     "bc": 20,
+     "elo": 1728,
+     "elo_septembre": 1664,
      "derniers": [
       {
-       "date": "2026-11-24",
-       "comp": "UCL",
-       "adv": "PSV Eindhoven",
-       "lieu": "dom",
-       "score": "5-1",
-       "res": "V"
+       "date": "2026-11-26",
+       "comp": "UEL",
+       "adv": "Crystal Palace",
+       "lieu": "ext",
+       "score": "1-2",
+       "res": "D"
       }
      ],
-     "buts_par_match": 3.38,
-     "jours_repos": 4
+     "buts_par_match": 3.42,
+     "jours_repos": 3
     },
     "ext": {
      "rang": 8,
-     "pts": 16,
+     "pts": 19,
      "j": 13,
-     "v": 4,
+     "v": 5,
      "n": 4,
-     "d": 5,
+     "d": 4,
      "bp": 18,
-     "bc": 18,
-     "elo": 1635,
-     "elo_septembre": 1671,
+     "bc": 20,
+     "elo": 1662,
+     "elo_septembre": 1649,
      "derniers": [],
-     "buts_par_match": 2.77
+     "buts_par_match": 2.92
     }
    },
    "raisons": [
-    "Écart d'Elo : Real Madrid 1959, Alavés 1635 (324 pts en faveur de Real Madrid).",
-    "Avantage du terrain pour Real Madrid (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
-    "Real Madrid en forme depuis septembre (+27 pts d'Elo).",
-    "Alavés en baisse depuis septembre (-36 pts d'Elo).",
-    "Classement : Real Madrid 2e (33 pts en 13 matchs), Alavés 8e (16 pts en 13 matchs)."
+    "Écart d'Elo : Real Sociedad 1728, FC Séville 1662 (67 pts en faveur de Real Sociedad).",
+    "Avantage du terrain pour Real Sociedad (environ +65 pts d'Elo, soit 7 à 8 points de % en plus).",
+    "Real Sociedad en forme depuis septembre (+64 pts d'Elo).",
+    "Classement : Real Sociedad 5e (22 pts en 12 matchs), FC Séville 8e (19 pts en 13 matchs).",
+    "Real Sociedad a joué il y a 3 jours : peu de récupération."
    ],
-   "lecture": "Victoire du Real Madrid (80 %), score probable 2-0. Le Real a 324 points d'Elo de plus et joue au Bernabéu. Sans Alexander-Arnold (grippe) ni Rodrygo, il reste très largement favori ; une surprise d'Alavés est peu probable (6 %).",
+   "lecture": "Victoire de la Real Sociedad (54 %), score probable 1-0. La Real, 5e et solide à domicile, est plus forte selon l'Elo. Mais elle a joué jeudi à Londres et est privée de Barrenetxea, Herrera et Marchal, alors que Séville a eu une semaine pleine.",
    "repere_sportradar": null,
    "contexte": [
     {
-     "equipe": "Real Madrid",
-     "type": "physique",
-     "fait": "Mourinho a annoncé le retour de Mendy et l'absence d'Alexander-Arnold (grippe) et de Rodrygo ; Endrick et Asencio sont aussi forfaits.",
-     "source": "https://www.comuniate.com/partido/26/8/14/real-madrid-alaves",
-     "date": "2026-11-27"
-    },
-    {
-     "equipe": "Real Madrid",
-     "type": "coach",
-     "fait": "José Mourinho entraîne le Real Madrid depuis le 11 juin 2026, avant le début de la saison.",
-     "source": "https://www.infobae.com/espana/deportes/2026/06/11/el-real-madrid-hace-oficial-el-fichaje-de-jose-mourinho-como-nuevo-entrenador/",
-     "date": "2026-06-11"
-    },
-    {
-     "equipe": "Real Madrid",
+     "equipe": "Real Sociedad",
      "type": "logistique",
-     "fait": "Le Real a joué le PSV en Ligue des champions mardi.",
-     "source": "https://www.comuniate.com/partido/26/8/14/real-madrid-alaves",
-     "date": "2026-11-28"
+     "fait": "La Real Sociedad a joué à Crystal Palace en Ligue Europa le jeudi 26/11 à 21h00, soit moins de 3 jours de repos et un déplacement à Londres. Séville n'a pas de match européen.",
+     "source": "https://www.uefa.com/uefaeuropaleague/news/02ab-221b7fac106f-ef047ae48cd4-1000--europa-league-matchday-5-briefing-bournemouth-and-olympiac/",
+     "date": "2026-11-26"
     },
     {
-     "equipe": "Alavés",
+     "equipe": "Real Sociedad",
      "type": "physique",
-     "fait": "Alavés est privé de Hugo Novoa, Benavidez, Facundo Garcés et Mikel Rodríguez.",
-     "source": "https://www.comuniate.com/partido/26/8/14/real-madrid-alaves",
-     "date": "2026-11-28"
+     "fait": "Côté Real Sociedad : Barrenetxea (retour prévu en mars), Yangel Herrera et Odriozola sont forfaits, Marchal est suspendu (cumul de cartons) et Aramburu est incertain (hanche).",
+     "source": "https://www.comuniate.com/partido/9/14/real-sociedad-sevilla",
+     "date": "2026-11-29"
+    },
+    {
+     "equipe": "FC Séville",
+     "type": "physique",
+     "fait": "Côté Séville : Carmona (fracture tibia-péroné, retour en mai), Alfonso González (ligaments croisés, saison terminée), Marcão (quadriceps) et Miguel Sierra (épaule, retour en janvier) sont absents.",
+     "source": "https://www.comuniate.com/partido/9/14/real-sociedad-sevilla",
+     "date": "2026-11-29"
+    },
+    {
+     "equipe": "Real Sociedad",
+     "type": "enjeu",
+     "fait": "La Real est 5e avec 22 points (4 victoires, 1 nul, 1 défaite à domicile) et Séville 8e avec 19 points : un duel pour l'Europe. Séville a gagné la dernière confrontation 1-0 le 04/05/2026.",
+     "source": "https://www.comuniate.com/partido/9/14/real-sociedad-sevilla",
+     "date": "2026-11-29"
+    },
+    {
+     "equipe": "Real Sociedad",
+     "type": "physique",
+     "fait": "Starting11 ajoute Sucic (maladie) et Astiazarán parmi les absents de la Real Sociedad, et Sarr est incertain.",
+     "source": "https://starting11.com/fixtures/real-sociedad-vs-sevilla",
+     "date": "2026-11-29"
     }
    ],
    "ajustement": 0,
