@@ -45,3 +45,5 @@ date,id,tour,tournoi,joueur_a,joueur_b,proba_a,proba_modele,ajustement,vainqueur
 2026-11-26,2026-11-26-atp-davis-norrie-struff,atp,Coupe Davis,Cameron Norrie,Jan Lennard Struff,0.483,0.483,0,Cameron Norrie,6-3 3-6 6-2
 2026-11-27,2026-11-27-atp-davis-musetti-machac,atp,Coupe Davis,Lorenzo Musetti,Tomas Machac,0.741,0.741,0,,non joué
 2026-11-27,2026-11-27-atp-davis-cobolli-lehecka,atp,Coupe Davis,Flavio Cobolli,Jiri Lehecka,0.322,0.322,0,Jiri Lehecka,6-2 1-6 6-3
+2026-11-28,2026-11-28-atp-davis-fery-alcaraz,atp,Coupe Davis,Arthur Fery,Carlos Alcaraz,0.059,0.059,0,Carlos Alcaraz,6-2 6-1
+2026-11-28,2026-11-28-atp-davis-norrie-jodar,atp,Coupe Davis,Cameron Norrie,Rafael Jodar,0.334,0.334,0,Rafael Jodar,6-2 7-5
