@@ -1,7 +1,3 @@
 [
- {"id": "2026-11-30-t1-goztepe-trabzonspor", "date": "2026-11-30", "heure": "17:00", "comp": "T1", "tour": "13e journée", "dom": "Göztepe", "ext": "Trabzonspor", "api_dom": "Göztepe", "api_ext": "Trabzonspor", "fixture": 1584481},
- {"id": "2026-11-30-i1-lecce-atalanta", "date": "2026-11-30", "heure": "18:30", "comp": "I1", "tour": "13e journée", "dom": "Lecce", "ext": "Atalanta", "api_dom": "Lecce", "api_ext": "Atalanta", "fixture": 1550212},
- {"id": "2026-11-30-t1-besiktas-galatasaray", "date": "2026-11-30", "heure": "19:00", "comp": "T1", "tour": "13e journée", "dom": "Beşiktaş", "ext": "Galatasaray", "api_dom": "Beşiktaş", "api_ext": "Galatasaray", "fixture": 1584476},
- {"id": "2026-11-30-i1-cagliari-ac-milan", "date": "2026-11-30", "heure": "20:45", "comp": "I1", "tour": "13e journée", "dom": "Cagliari", "ext": "AC Milan", "api_dom": "Cagliari", "api_ext": "AC Milan", "fixture": 1550208},
- {"id": "2026-11-30-sp1-espanyol-getafe", "date": "2026-11-30", "heure": "21:00", "comp": "SP1", "tour": "14e journée", "dom": "Espanyol", "ext": "Getafe", "api_dom": "Espanyol", "api_ext": "Getafe", "fixture": 1570467}
+ {"id": "2026-12-01-e0-coventry-ipswich", "date": "2026-12-01", "heure": "21:00", "comp": "E0", "tour": "13e journée", "dom": "Coventry", "ext": "Ipswich", "api_dom": "Coventry", "api_ext": "Ipswich", "fixture": 1557491}
 ]
