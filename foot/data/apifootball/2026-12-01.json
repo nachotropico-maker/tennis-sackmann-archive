@@ -1,0 +1,2201 @@
+{
+ "genere": "2026-12-01T07:25:03+00:00",
+ "hier_scores_autres": [
+  {
+   "id": 1575547,
+   "date": "2026-11-30T21:15:00+01:00",
+   "statut": "FT",
+   "comp": "P1",
+   "tour": "Regular Season - 12",
+   "dom": "Benfica",
+   "ext": "Famalicao",
+   "bd": 4,
+   "be": 0
+  },
+  {
+   "id": 1575548,
+   "date": "2026-11-30T21:15:00+01:00",
+   "statut": "FT",
+   "comp": "P1",
+   "tour": "Regular Season - 12",
+   "dom": "Casa Pia",
+   "ext": "SC Braga",
+   "bd": 1,
+   "be": 1
+  }
+ ],
+ "hier": {
+  "date": "2026-11-30",
+  "matchs": [
+   {
+    "id": 1584481,
+    "date": "2026-11-30T17:00:00+01:00",
+    "statut": "FT",
+    "comp": "T1",
+    "tour": "Regular Season - 13",
+    "dom": "Göztepe",
+    "ext": "Trabzonspor",
+    "bd": 0,
+    "be": 1,
+    "tc_dom": 7.0,
+    "tt_dom": 17.0,
+    "tirs_surface_dom": 13.0,
+    "tirs_hors_surface_dom": 4.0,
+    "possession_dom": 51.0,
+    "xg_dom": 1.41,
+    "buts_evites_dom": null,
+    "rouges_dom": 0.0,
+    "tc_ext": 6.0,
+    "tt_ext": 12.0,
+    "tirs_surface_ext": 9.0,
+    "tirs_hors_surface_ext": 3.0,
+    "possession_ext": 49.0,
+    "xg_ext": 0.86,
+    "buts_evites_ext": null,
+    "rouges_ext": 0.0,
+    "schema_dom": "3-4-1-2",
+    "titulaires_dom": [
+     "A. Özçimen",
+     "T. Altıkardeş",
+     "N. Sonko-Sundberg",
+     "M. Bokele",
+     "A. Kurtulan",
+     "Rhaldney",
+     "N. Dismas",
+     "R. Akonnor",
+     "F. Anjorin",
+     "Janderson",
+     "Juan"
+    ],
+    "entraineur_dom": "S. Stoilov",
+    "schema_ext": "4-3-3",
+    "titulaires_ext": [
+     "A. Onana",
+     "Wagner Pina",
+     "C. Nwaiwu",
+     "S. Savić",
+     "S. Lopes Cabral",
+     "O. Tufan",
+     "Fabinho",
+     "E. Muçi",
+     "Mohamed Salah",
+     "P. Onuachu",
+     "N. Saviolo"
+    ],
+    "entraineur_ext": "T. Reis",
+    "joueurs": [
+     {
+      "equipe": "ext",
+      "nom": "N. Saviolo",
+      "poste": "F",
+      "minutes": 87,
+      "note": "6.31",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 5,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "ext",
+      "nom": "A. Onana",
+      "poste": "G",
+      "minutes": 90,
+      "note": "9.28",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 0,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "ext",
+      "nom": "Fabinho",
+      "poste": "M",
+      "minutes": 90,
+      "note": "6.56",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 8,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "S. Lopes Cabral",
+      "poste": "D",
+      "minutes": 90,
+      "note": "6.74",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 4,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "E. Muçi",
+      "poste": "M",
+      "minutes": 80,
+      "note": "8.2",
+      "buts": 1,
+      "passes_d": 0,
+      "duels_gagnes": 2,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "ext",
+      "nom": "C. Nwaiwu",
+      "poste": "D",
+      "minutes": 90,
+      "note": "7.18",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 6,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "P. Onuachu",
+      "poste": "F",
+      "minutes": 90,
+      "note": "6.62",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 15,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "ext",
+      "nom": "Wagner Pina",
+      "poste": "D",
+      "minutes": 90,
+      "note": "6.71",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 2,
+      "passes_cles": 2
+     },
+     {
+      "equipe": "ext",
+      "nom": "Mohamed Salah",
+      "poste": "F",
+      "minutes": 90,
+      "note": "7.55",
+      "buts": 0,
+      "passes_d": 1,
+      "duels_gagnes": 7,
+      "passes_cles": 3
+     },
+     {
+      "equipe": "ext",
+      "nom": "S. Savić",
+      "poste": "D",
+      "minutes": 90,
+      "note": "6.98",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 6,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "ext",
+      "nom": "O. Tufan",
+      "poste": "M",
+      "minutes": 73,
+      "note": "6.11",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 4,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "S. Akaydin",
+      "poste": "D",
+      "minutes": 3,
+      "note": "6.16",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 1,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "M. Eskihellaç",
+      "poste": "D",
+      "minutes": 10,
+      "note": "6.44",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 2,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "M. Kabasakal",
+      "poste": "M",
+      "minutes": 17,
+      "note": "6.53",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 1,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "N. Sonko-Sundberg",
+      "poste": "D",
+      "minutes": 90,
+      "note": "6.57",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 2,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "R. Akonnor",
+      "poste": "M",
+      "minutes": 90,
+      "note": "6.52",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 6,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "dom",
+      "nom": "T. Altıkardeş",
+      "poste": "D",
+      "minutes": 90,
+      "note": "6.88",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 1,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "F. Anjorin",
+      "poste": "M",
+      "minutes": 77,
+      "note": "6.44",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 8,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "dom",
+      "nom": "M. Bokele",
+      "poste": "D",
+      "minutes": 90,
+      "note": "6.71",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 6,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "Janderson",
+      "poste": "F",
+      "minutes": 64,
+      "note": "6.22",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 4,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "dom",
+      "nom": "Juan",
+      "poste": "F",
+      "minutes": 90,
+      "note": "6.9",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 6,
+      "passes_cles": 3
+     },
+     {
+      "equipe": "dom",
+      "nom": "A. Kurtulan",
+      "poste": "M",
+      "minutes": 90,
+      "note": "6.21",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 3,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "dom",
+      "nom": "N. Dismas",
+      "poste": "M",
+      "minutes": 19,
+      "note": "6.04",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 0,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "Rhaldney",
+      "poste": "M",
+      "minutes": 90,
+      "note": "7.2",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 8,
+      "passes_cles": 4
+     },
+     {
+      "equipe": "dom",
+      "nom": "A. Özçimen",
+      "poste": "G",
+      "minutes": 90,
+      "note": "6.72",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 0,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "André Henrique",
+      "poste": "F",
+      "minutes": 26,
+      "note": "5.94",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 1,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "dom",
+      "nom": "A. Antunes",
+      "poste": "M",
+      "minutes": 14,
+      "note": "6.33",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 2,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "S. Armstrong",
+      "poste": "F",
+      "minutes": 13,
+      "note": "6.33",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 1,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "Alex Matos",
+      "poste": "M",
+      "minutes": 57,
+      "note": "6.1",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 4,
+      "passes_cles": 0
+     }
+    ]
+   },
+   {
+    "id": 1550212,
+    "date": "2026-11-30T18:30:00+01:00",
+    "statut": "FT",
+    "comp": "I1",
+    "tour": "Regular Season - 13",
+    "dom": "Lecce",
+    "ext": "Atalanta",
+    "bd": 1,
+    "be": 2,
+    "tc_dom": 8.0,
+    "tt_dom": 20.0,
+    "tirs_surface_dom": 17.0,
+    "tirs_hors_surface_dom": 3.0,
+    "possession_dom": 41.0,
+    "xg_dom": 1.66,
+    "buts_evites_dom": null,
+    "rouges_dom": 0.0,
+    "tc_ext": 4.0,
+    "tt_ext": 8.0,
+    "tirs_surface_ext": 6.0,
+    "tirs_hors_surface_ext": 2.0,
+    "possession_ext": 59.0,
+    "xg_ext": 1.83,
+    "buts_evites_ext": null,
+    "rouges_ext": 0.0,
+    "schema_dom": "4-4-2",
+    "titulaires_dom": [
+     "W. Falcone",
+     "Danilo Veiga",
+     "Kialonda Gaspar",
+     "J. Siebert",
+     "A. Gallo",
+     "M. Berisha",
+     "L. Coulibaly",
+     "O. Ngom",
+     "A. Ahmed Fatah",
+     "Joël Monteiro",
+     "W. Geubbels"
+    ],
+    "entraineur_dom": "E. Di Francesco",
+    "schema_ext": "4-2-3-1",
+    "titulaires_ext": [
+     "M. Sportiello",
+     "R. Bellanova",
+     "T. Kristensen",
+     "G. Scalvini",
+     "D. Zappacosta",
+     "F. Kessié",
+     "Mario Pasalic",
+     "E. Elmas",
+     "C. De Ketelaere",
+     "N. Zalewski",
+     "N. Krstović"
+    ],
+    "entraineur_ext": "M. Sarri",
+    "joueurs": [
+     {
+      "equipe": "dom",
+      "nom": "M. Berisha",
+      "poste": "M",
+      "minutes": 62,
+      "note": "7.75",
+      "buts": 1,
+      "passes_d": 0,
+      "duels_gagnes": 3,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "dom",
+      "nom": "N. Štulić",
+      "poste": "F",
+      "minutes": 20,
+      "note": "6.22",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 0,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "K. N’Dri",
+      "poste": "F",
+      "minutes": 58,
+      "note": "6.4",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 3,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "Y. Maleh",
+      "poste": "M",
+      "minutes": 28,
+      "note": "6.32",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 5,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "dom",
+      "nom": "O. Gandelman",
+      "poste": "M",
+      "minutes": 28,
+      "note": "6.09",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 2,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "dom",
+      "nom": "W. Falcone",
+      "poste": "G",
+      "minutes": 90,
+      "note": "5.83",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 0,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "L. Coulibaly",
+      "poste": "M",
+      "minutes": 90,
+      "note": "5.94",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 6,
+      "passes_cles": 2
+     },
+     {
+      "equipe": "dom",
+      "nom": "A. Ahmed Fatah",
+      "poste": "M",
+      "minutes": 32,
+      "note": "6.18",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 2,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "A. Gallo",
+      "poste": "D",
+      "minutes": 90,
+      "note": "7.44",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 5,
+      "passes_cles": 6
+     },
+     {
+      "equipe": "dom",
+      "nom": "Kialonda Gaspar",
+      "poste": "D",
+      "minutes": 90,
+      "note": "6.71",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 9,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "W. Geubbels",
+      "poste": "F",
+      "minutes": 90,
+      "note": "6.45",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 4,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "dom",
+      "nom": "Joël Monteiro",
+      "poste": "F",
+      "minutes": 70,
+      "note": "5.72",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 5,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "O. Ngom",
+      "poste": "M",
+      "minutes": 62,
+      "note": "6",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 2,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "J. Siebert",
+      "poste": "D",
+      "minutes": 90,
+      "note": "6.83",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 7,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "Danilo Veiga",
+      "poste": "D",
+      "minutes": 90,
+      "note": "6.13",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 6,
+      "passes_cles": 2
+     },
+     {
+      "equipe": "ext",
+      "nom": "J. Rowe",
+      "poste": "F",
+      "minutes": 30,
+      "note": "6.59",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 3,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "S. Kolašinac",
+      "poste": "D",
+      "minutes": 30,
+      "note": "6.24",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 3,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "G. Gaetano",
+      "poste": "M",
+      "minutes": 8,
+      "note": "6.03",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 0,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "Éderson",
+      "poste": "M",
+      "minutes": 1,
+      "note": "6.24",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 0,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "D. Zappacosta",
+      "poste": "D",
+      "minutes": 90,
+      "note": "6.87",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 8,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "N. Zalewski",
+      "poste": "M",
+      "minutes": 82,
+      "note": "8.6",
+      "buts": 0,
+      "passes_d": 2,
+      "duels_gagnes": 8,
+      "passes_cles": 3
+     },
+     {
+      "equipe": "ext",
+      "nom": "G. Scalvini",
+      "poste": "D",
+      "minutes": 90,
+      "note": "7.1",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 11,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "Mario Pasalic",
+      "poste": "M",
+      "minutes": 90,
+      "note": "6.43",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 4,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "N. Krstović",
+      "poste": "F",
+      "minutes": 90,
+      "note": "8.11",
+      "buts": 1,
+      "passes_d": 0,
+      "duels_gagnes": 8,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "ext",
+      "nom": "T. Kristensen",
+      "poste": "D",
+      "minutes": 90,
+      "note": "6.81",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 5,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "F. Kessié",
+      "poste": "M",
+      "minutes": 89,
+      "note": "6.64",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 7,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "E. Elmas",
+      "poste": "M",
+      "minutes": 90,
+      "note": "7.12",
+      "buts": 1,
+      "passes_d": 0,
+      "duels_gagnes": 1,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "C. De Ketelaere",
+      "poste": "M",
+      "minutes": 60,
+      "note": "6.3",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 1,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "ext",
+      "nom": "R. Bellanova",
+      "poste": "D",
+      "minutes": 60,
+      "note": "6.65",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 2,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "M. Sportiello",
+      "poste": "G",
+      "minutes": 90,
+      "note": "8.23",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 1,
+      "passes_cles": 0
+     }
+    ]
+   },
+   {
+    "id": 1584476,
+    "date": "2026-11-30T19:00:00+01:00",
+    "statut": "FT",
+    "comp": "T1",
+    "tour": "Regular Season - 13",
+    "dom": "Beşiktaş",
+    "ext": "Galatasaray",
+    "bd": 1,
+    "be": 1,
+    "tc_dom": 5.0,
+    "tt_dom": 12.0,
+    "tirs_surface_dom": 10.0,
+    "tirs_hors_surface_dom": 2.0,
+    "possession_dom": 51.0,
+    "xg_dom": 1.22,
+    "buts_evites_dom": null,
+    "rouges_dom": 0.0,
+    "tc_ext": 3.0,
+    "tt_ext": 11.0,
+    "tirs_surface_ext": 6.0,
+    "tirs_hors_surface_ext": 5.0,
+    "possession_ext": 49.0,
+    "xg_ext": 0.97,
+    "buts_evites_ext": null,
+    "rouges_ext": 0.0,
+    "schema_dom": "4-1-4-1",
+    "titulaires_dom": [
+     "A. Nübel",
+     "A. Murillo",
+     "E. Agbadou",
+     "E. Topçu",
+     "R. Yılmaz",
+     "S. Özcan",
+     "E. Poku",
+     "W. Ndidi",
+     "O. Kökçü",
+     "L. Trossard",
+     "D. Vlahović"
+    ],
+    "entraineur_dom": "V. Italiano",
+    "schema_ext": "4-2-3-1",
+    "titulaires_ext": [
+     "U. Çakır",
+     "W. Singo",
+     "D. Sánchez",
+     "A. Bardakcı",
+     "I. Jakobs",
+     "L. Torreira",
+     "M. Lemina",
+     "Y. Akgün",
+     "A. Batrakov",
+     "E. Elmalı",
+     "B. Yılmaz"
+    ],
+    "entraineur_ext": "O. Buruk",
+    "joueurs": [
+     {
+      "equipe": "ext",
+      "nom": "Y. Akgün",
+      "poste": "M",
+      "minutes": 80,
+      "note": "6.32",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 1,
+      "passes_cles": 2
+     },
+     {
+      "equipe": "ext",
+      "nom": "A. Bardakcı",
+      "poste": "D",
+      "minutes": 58,
+      "note": "6.72",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 0,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "A. Batrakov",
+      "poste": "M",
+      "minutes": 80,
+      "note": "6.49",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 5,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "ext",
+      "nom": "E. Elmalı",
+      "poste": "M",
+      "minutes": 58,
+      "note": "6.28",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 0,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "ext",
+      "nom": "I. Jakobs",
+      "poste": "D",
+      "minutes": 90,
+      "note": "6.62",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 1,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "M. Lemina",
+      "poste": "M",
+      "minutes": 90,
+      "note": "6.67",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 4,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "D. Sánchez",
+      "poste": "D",
+      "minutes": 90,
+      "note": "6.14",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 4,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "W. Singo",
+      "poste": "D",
+      "minutes": 90,
+      "note": "6.03",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 7,
+      "passes_cles": 2
+     },
+     {
+      "equipe": "ext",
+      "nom": "L. Torreira",
+      "poste": "M",
+      "minutes": 68,
+      "note": "6.16",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 8,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "B. Yılmaz",
+      "poste": "F",
+      "minutes": 90,
+      "note": "7.96",
+      "buts": 1,
+      "passes_d": 0,
+      "duels_gagnes": 11,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "ext",
+      "nom": "U. Çakır",
+      "poste": "G",
+      "minutes": 90,
+      "note": "6.87",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 0,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "Gabriel Sara",
+      "poste": "M",
+      "minutes": 22,
+      "note": "6.42",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 1,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "D. Gül",
+      "poste": "F",
+      "minutes": 32,
+      "note": "6.39",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 1,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "L. Sané",
+      "poste": "F",
+      "minutes": 10,
+      "note": "6.51",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 1,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "L. Ugochukwu",
+      "poste": "M",
+      "minutes": 32,
+      "note": "5.91",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 3,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "Renato Nhaga",
+      "poste": "M",
+      "minutes": 10,
+      "note": "6.19",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 2,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "E. Agbadou",
+      "poste": "D",
+      "minutes": 90,
+      "note": "6.93",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 2,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "O. Kökçü",
+      "poste": "M",
+      "minutes": 90,
+      "note": "7.18",
+      "buts": 0,
+      "passes_d": 1,
+      "duels_gagnes": 2,
+      "passes_cles": 4
+     },
+     {
+      "equipe": "dom",
+      "nom": "A. Murillo",
+      "poste": "D",
+      "minutes": 90,
+      "note": "6.16",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 4,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "W. Ndidi",
+      "poste": "M",
+      "minutes": 45,
+      "note": "6.23",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 2,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "dom",
+      "nom": "S. Özcan",
+      "poste": "M",
+      "minutes": 90,
+      "note": "6.39",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 9,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "E. Poku",
+      "poste": "M",
+      "minutes": 67,
+      "note": "6.12",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 1,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "E. Topçu",
+      "poste": "D",
+      "minutes": 90,
+      "note": "6.93",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 6,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "L. Trossard",
+      "poste": "M",
+      "minutes": 89,
+      "note": "6.29",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 5,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "dom",
+      "nom": "D. Vlahović",
+      "poste": "F",
+      "minutes": 90,
+      "note": "8",
+      "buts": 1,
+      "passes_d": 0,
+      "duels_gagnes": 4,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "R. Yılmaz",
+      "poste": "D",
+      "minutes": 68,
+      "note": "6.09",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 0,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "A. Nübel",
+      "poste": "G",
+      "minutes": 90,
+      "note": "6.5",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 0,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "V. Černý",
+      "poste": "F",
+      "minutes": 23,
+      "note": "6.63",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 0,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "dom",
+      "nom": "I. Fakili",
+      "poste": "F",
+      "minutes": 1,
+      "note": "6.52",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 0,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "J. Olaitan",
+      "poste": "M",
+      "minutes": 45,
+      "note": "7.2",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 2,
+      "passes_cles": 3
+     },
+     {
+      "equipe": "dom",
+      "nom": "K. Ouattara",
+      "poste": "D",
+      "minutes": 22,
+      "note": "6.76",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 2,
+      "passes_cles": 1
+     }
+    ]
+   },
+   {
+    "id": 1550208,
+    "date": "2026-11-30T20:45:00+01:00",
+    "statut": "FT",
+    "comp": "I1",
+    "tour": "Regular Season - 13",
+    "dom": "Cagliari",
+    "ext": "AC Milan",
+    "bd": 0,
+    "be": 1,
+    "tc_dom": 3.0,
+    "tt_dom": 13.0,
+    "tirs_surface_dom": 8.0,
+    "tirs_hors_surface_dom": 5.0,
+    "possession_dom": 52.0,
+    "xg_dom": 0.62,
+    "buts_evites_dom": null,
+    "rouges_dom": 0.0,
+    "tc_ext": 4.0,
+    "tt_ext": 14.0,
+    "tirs_surface_ext": 8.0,
+    "tirs_hors_surface_ext": 6.0,
+    "possession_ext": 48.0,
+    "xg_ext": 1.17,
+    "buts_evites_ext": null,
+    "rouges_ext": 0.0,
+    "schema_dom": "3-5-2",
+    "titulaires_dom": [
+     "E. Caprile",
+     "Zé Pedro",
+     "R. Kofler",
+     "J. Rodríguez",
+     "A. Fadera",
+     "A. Romano",
+     "H. Winks",
+     "M. Adopo",
+     "A. Obert",
+     "D. Maldini",
+     "P. Mendy"
+    ],
+    "entraineur_dom": "F. Pisacane",
+    "schema_ext": "3-4-2-1",
+    "titulaires_ext": [
+     "M. Maignan",
+     "Mario Gila",
+     "K. De Winter",
+     "S. Bocoum",
+     "O. Hutchinson",
+     "A. Jashari",
+     "Y. Musah",
+     "Diego Moreira",
+     "A. Rabiot",
+     "C. Pulišić",
+     "Gonçalo Ramos"
+    ],
+    "entraineur_ext": "Ruben Amorim",
+    "joueurs": [
+     {
+      "equipe": "ext",
+      "nom": "M. Maignan",
+      "poste": "G",
+      "minutes": 90,
+      "note": "7.25",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 0,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "Gonçalo Ramos",
+      "poste": "F",
+      "minutes": 89,
+      "note": "6.29",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 8,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "ext",
+      "nom": "A. Rabiot",
+      "poste": "M",
+      "minutes": 90,
+      "note": "7.87",
+      "buts": 1,
+      "passes_d": 0,
+      "duels_gagnes": 3,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "ext",
+      "nom": "C. Pulišić",
+      "poste": "M",
+      "minutes": 89,
+      "note": "6.29",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 3,
+      "passes_cles": 2
+     },
+     {
+      "equipe": "ext",
+      "nom": "Y. Musah",
+      "poste": "M",
+      "minutes": 90,
+      "note": "6.69",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 5,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "Diego Moreira",
+      "poste": "M",
+      "minutes": 90,
+      "note": "7.2",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 13,
+      "passes_cles": 3
+     },
+     {
+      "equipe": "ext",
+      "nom": "A. Jashari",
+      "poste": "M",
+      "minutes": 90,
+      "note": "7.3",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 4,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "ext",
+      "nom": "O. Hutchinson",
+      "poste": "M",
+      "minutes": 72,
+      "note": "6.39",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 2,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "ext",
+      "nom": "Mario Gila",
+      "poste": "D",
+      "minutes": 89,
+      "note": "6.75",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 6,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "S. Bocoum",
+      "poste": "D",
+      "minutes": 59,
+      "note": "6.86",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 3,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "K. De Winter",
+      "poste": "D",
+      "minutes": 90,
+      "note": "6.87",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 3,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "A. Cissè",
+      "poste": "M",
+      "minutes": 18,
+      "note": "6.56",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 5,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "F. Tomori",
+      "poste": "D",
+      "minutes": 31,
+      "note": "6.8",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 0,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "F. Terracciano",
+      "poste": "D",
+      "minutes": 1,
+      "note": "6.49",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 0,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "P. Estupiñán",
+      "poste": "D",
+      "minutes": 1,
+      "note": "6.49",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 0,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "C. Comotto",
+      "poste": "M",
+      "minutes": 1,
+      "note": "6.25",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 0,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "E. Caprile",
+      "poste": "G",
+      "minutes": 90,
+      "note": "7.02",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 3,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "H. Winks",
+      "poste": "M",
+      "minutes": 90,
+      "note": "6.71",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 2,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "A. Romano",
+      "poste": "M",
+      "minutes": 74,
+      "note": "6.76",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 2,
+      "passes_cles": 2
+     },
+     {
+      "equipe": "dom",
+      "nom": "J. Rodríguez",
+      "poste": "D",
+      "minutes": 90,
+      "note": "6.98",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 5,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "dom",
+      "nom": "Zé Pedro",
+      "poste": "D",
+      "minutes": 74,
+      "note": "6.49",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 4,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "dom",
+      "nom": "A. Obert",
+      "poste": "M",
+      "minutes": 90,
+      "note": "7.12",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 5,
+      "passes_cles": 2
+     },
+     {
+      "equipe": "dom",
+      "nom": "P. Mendy",
+      "poste": "F",
+      "minutes": 90,
+      "note": "6.38",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 7,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "D. Maldini",
+      "poste": "F",
+      "minutes": 58,
+      "note": "6.63",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 4,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "R. Kofler",
+      "poste": "D",
+      "minutes": 37,
+      "note": "6.56",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 1,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "A. Fadera",
+      "poste": "M",
+      "minutes": 58,
+      "note": "6.19",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 3,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "dom",
+      "nom": "M. Adopo",
+      "poste": "M",
+      "minutes": 90,
+      "note": "6.94",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 4,
+      "passes_cles": 2
+     },
+     {
+      "equipe": "dom",
+      "nom": "J. Fazzini",
+      "poste": "M",
+      "minutes": 16,
+      "note": "6.29",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 2,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "Y. Trepy",
+      "poste": "F",
+      "minutes": 32,
+      "note": "6.27",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 0,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "M&apos;Bala Nzola",
+      "poste": "F",
+      "minutes": 16,
+      "note": "6.49",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 4,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "A. Deiola",
+      "poste": "M",
+      "minutes": 53,
+      "note": "7.2",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 3,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "N. Grandu",
+      "poste": "M",
+      "minutes": 32,
+      "note": "6.04",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 1,
+      "passes_cles": 0
+     }
+    ]
+   },
+   {
+    "id": 1570467,
+    "date": "2026-11-30T21:00:00+01:00",
+    "statut": "FT",
+    "comp": "SP1",
+    "tour": "Regular Season - 14",
+    "dom": "Espanyol",
+    "ext": "Getafe",
+    "bd": 0,
+    "be": 0,
+    "tc_dom": 3.0,
+    "tt_dom": 12.0,
+    "tirs_surface_dom": 10.0,
+    "tirs_hors_surface_dom": 2.0,
+    "possession_dom": 70.0,
+    "xg_dom": 1.43,
+    "buts_evites_dom": null,
+    "rouges_dom": 0.0,
+    "tc_ext": 3.0,
+    "tt_ext": 11.0,
+    "tirs_surface_ext": 5.0,
+    "tirs_hors_surface_ext": 6.0,
+    "possession_ext": 30.0,
+    "xg_ext": 0.45,
+    "buts_evites_ext": null,
+    "rouges_ext": 0.0,
+    "schema_dom": "5-3-2",
+    "titulaires_dom": [
+     "Ángel Fortuño",
+     "Alejandro Santiago Vargas",
+     "O. El Hilali",
+     "L. Cabrera",
+     "Q. Hartman",
+     "Bryan Zaragoza",
+     "Rafel Bauzà",
+     "Pol Lozano",
+     "Roger Hinojo",
+     "Roberto Fernández",
+     "Javi Puado"
+    ],
+    "entraineur_dom": "Eder Sarabia",
+    "schema_ext": "5-3-2",
+    "titulaires_ext": [
+     "David Soria",
+     "Andrés García",
+     "S. Boselli",
+     "N. Gudelj",
+     "Z. Romero",
+     "J. Mojica",
+     "Ramón Terrats",
+     "O. Mangala",
+     "Mario Martín",
+     "E. Ünal",
+     "M. Satriano"
+    ],
+    "entraineur_ext": "Pepe Bordalás",
+    "joueurs": [
+     {
+      "equipe": "dom",
+      "nom": "Jofre Carreras",
+      "poste": "F",
+      "minutes": 16,
+      "note": "6.5",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 0,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "Javier Hernandez",
+      "poste": "M",
+      "minutes": 28,
+      "note": "6.55",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 1,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "Marcos Fernández",
+      "poste": "F",
+      "minutes": 7,
+      "note": "6.59",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 1,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "Edu Expósito",
+      "poste": "M",
+      "minutes": 16,
+      "note": "7.2",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 3,
+      "passes_cles": 2
+     },
+     {
+      "equipe": "dom",
+      "nom": "T. Dolan",
+      "poste": "F",
+      "minutes": 28,
+      "note": "6.71",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 1,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "dom",
+      "nom": "Ángel Fortuño",
+      "poste": "G",
+      "minutes": 90,
+      "note": "7",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 1,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "Alejandro Santiago Vargas",
+      "poste": null,
+      "minutes": 62,
+      "note": "6.35",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 2,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "dom",
+      "nom": "O. El Hilali",
+      "poste": "D",
+      "minutes": 90,
+      "note": "6.83",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 4,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "L. Cabrera",
+      "poste": "D",
+      "minutes": 90,
+      "note": "6.66",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 4,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "Q. Hartman",
+      "poste": "D",
+      "minutes": 90,
+      "note": "6.97",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 2,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "dom",
+      "nom": "Bryan Zaragoza",
+      "poste": "D",
+      "minutes": 74,
+      "note": "6.08",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 3,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "dom",
+      "nom": "Rafel Bauzà",
+      "poste": "M",
+      "minutes": 74,
+      "note": "6.63",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 10,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "Pol Lozano",
+      "poste": "M",
+      "minutes": 90,
+      "note": "7.07",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 2,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "Roger Hinojo",
+      "poste": "M",
+      "minutes": 83,
+      "note": "6.17",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 7,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "dom",
+      "nom": "Roberto Fernández",
+      "poste": "F",
+      "minutes": 90,
+      "note": "6.39",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 7,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "Javi Puado",
+      "poste": "F",
+      "minutes": 62,
+      "note": "6.88",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 2,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "ext",
+      "nom": "David Soria",
+      "poste": "G",
+      "minutes": 90,
+      "note": "7.31",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 0,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "E. Ünal",
+      "poste": "F",
+      "minutes": 70,
+      "note": "6.41",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 8,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "Ramón Terrats",
+      "poste": "M",
+      "minutes": 90,
+      "note": "6.22",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 8,
+      "passes_cles": 2
+     },
+     {
+      "equipe": "ext",
+      "nom": "M. Satriano",
+      "poste": "F",
+      "minutes": 90,
+      "note": "6.25",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 2,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "ext",
+      "nom": "Z. Romero",
+      "poste": "D",
+      "minutes": 90,
+      "note": "5.92",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 1,
+      "passes_cles": 2
+     },
+     {
+      "equipe": "ext",
+      "nom": "J. Mojica",
+      "poste": "D",
+      "minutes": 90,
+      "note": "6.43",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 3,
+      "passes_cles": 2
+     },
+     {
+      "equipe": "ext",
+      "nom": "Mario Martín",
+      "poste": "M",
+      "minutes": 70,
+      "note": "6.47",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 6,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "O. Mangala",
+      "poste": "M",
+      "minutes": 90,
+      "note": "6.29",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 4,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "N. Gudelj",
+      "poste": "D",
+      "minutes": 90,
+      "note": "6.7",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 3,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "Andrés García",
+      "poste": "D",
+      "minutes": 90,
+      "note": "6.12",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 7,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "S. Boselli",
+      "poste": "D",
+      "minutes": 90,
+      "note": "6.68",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 7,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "Iván Azón",
+      "poste": "F",
+      "minutes": 20,
+      "note": "6.58",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 3,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "Francho Serrano",
+      "poste": "M",
+      "minutes": 20,
+      "note": "6.58",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 0,
+      "passes_cles": 1
+     }
+    ]
+   }
+  ]
+ },
+ "aujourdhui": {
+  "date": "2026-12-01",
+  "matchs": [
+   {
+    "id": 1557491,
+    "date": "2026-12-01T21:00:00+01:00",
+    "statut": "NS",
+    "comp": "E0",
+    "tour": "Regular Season - 13",
+    "dom": "Coventry",
+    "ext": "Ipswich",
+    "bd": null,
+    "be": null
+   }
+  ],
+  "absents": [
+   {
+    "fixture": 1557491,
+    "equipe": "Coventry",
+    "joueur": "A. Amenda",
+    "type": "Missing Fixture",
+    "raison": "Calf Injury"
+   },
+   {
+    "fixture": 1557491,
+    "equipe": "Coventry",
+    "joueur": "T. Awoniyi",
+    "type": "Missing Fixture",
+    "raison": "Ankle Injury"
+   },
+   {
+    "fixture": 1557491,
+    "equipe": "Coventry",
+    "joueur": "J. Eccles",
+    "type": "Missing Fixture",
+    "raison": "Ankle Injury"
+   },
+   {
+    "fixture": 1557491,
+    "equipe": "Coventry",
+    "joueur": "L. Woolfenden",
+    "type": "Missing Fixture",
+    "raison": "Knee Injury"
+   },
+   {
+    "fixture": 1557491,
+    "equipe": "Coventry",
+    "joueur": "H. Wright",
+    "type": "Missing Fixture",
+    "raison": "Muscle Injury"
+   },
+   {
+    "fixture": 1557491,
+    "equipe": "Coventry",
+    "joueur": "C. Yirenkyi",
+    "type": "Questionable",
+    "raison": "Injury"
+   }
+  ]
+ },
+ "rattrapage": {
+  "matchs_ajoutes": 0,
+  "reste_a_rattraper": 0,
+  "deja_en_base": 111
+ },
+ "appels": [
+  {
+   "path": "fixtures",
+   "params": {
+    "date": "2026-11-30",
+    "timezone": "Europe/Paris"
+   },
+   "reste_jour": "99",
+   "erreurs": []
+  },
+  {
+   "path": "fixtures/statistics",
+   "params": {
+    "fixture": 1584481
+   },
+   "reste_jour": "98",
+   "erreurs": []
+  },
+  {
+   "path": "fixtures/statistics",
+   "params": {
+    "fixture": 1550212
+   },
+   "reste_jour": "97",
+   "erreurs": []
+  },
+  {
+   "path": "fixtures/statistics",
+   "params": {
+    "fixture": 1584476
+   },
+   "reste_jour": "96",
+   "erreurs": []
+  },
+  {
+   "path": "fixtures/statistics",
+   "params": {
+    "fixture": 1550208
+   },
+   "reste_jour": "95",
+   "erreurs": []
+  },
+  {
+   "path": "fixtures/statistics",
+   "params": {
+    "fixture": 1570467
+   },
+   "reste_jour": "94",
+   "erreurs": []
+  },
+  {
+   "path": "fixtures/lineups",
+   "params": {
+    "fixture": 1584481
+   },
+   "reste_jour": "93",
+   "erreurs": []
+  },
+  {
+   "path": "fixtures/lineups",
+   "params": {
+    "fixture": 1550212
+   },
+   "reste_jour": "92",
+   "erreurs": []
+  },
+  {
+   "path": "fixtures/lineups",
+   "params": {
+    "fixture": 1584476
+   },
+   "reste_jour": "99",
+   "erreurs": []
+  },
+  {
+   "path": "fixtures/lineups",
+   "params": {
+    "fixture": 1550208
+   },
+   "reste_jour": "98",
+   "erreurs": []
+  },
+  {
+   "path": "fixtures/lineups",
+   "params": {
+    "fixture": 1570467
+   },
+   "reste_jour": "97",
+   "erreurs": []
+  },
+  {
+   "path": "fixtures/players",
+   "params": {
+    "fixture": 1584481
+   },
+   "reste_jour": "96",
+   "erreurs": []
+  },
+  {
+   "path": "fixtures/players",
+   "params": {
+    "fixture": 1550212
+   },
+   "reste_jour": "95",
+   "erreurs": []
+  },
+  {
+   "path": "fixtures/players",
+   "params": {
+    "fixture": 1584476
+   },
+   "reste_jour": "94",
+   "erreurs": []
+  },
+  {
+   "path": "fixtures/players",
+   "params": {
+    "fixture": 1550208
+   },
+   "reste_jour": "93",
+   "erreurs": []
+  },
+  {
+   "path": "fixtures/players",
+   "params": {
+    "fixture": 1570467
+   },
+   "reste_jour": "92",
+   "erreurs": []
+  },
+  {
+   "path": "fixtures",
+   "params": {
+    "date": "2026-12-01",
+    "timezone": "Europe/Paris"
+   },
+   "reste_jour": "91",
+   "erreurs": []
+  },
+  {
+   "path": "injuries",
+   "params": {
+    "date": "2026-12-01"
+   },
+   "reste_jour": "99",
+   "erreurs": []
+  }
+ ]
+}
