@@ -1,0 +1,1241 @@
+{
+ "genere": "2026-12-02T07:25:21+00:00",
+ "hier_scores_autres": [],
+ "hier": {
+  "date": "2026-12-01",
+  "matchs": [
+   {
+    "id": 1557491,
+    "date": "2026-12-01T21:00:00+01:00",
+    "statut": "FT",
+    "comp": "E0",
+    "tour": "Regular Season - 13",
+    "dom": "Coventry",
+    "ext": "Ipswich",
+    "bd": 2,
+    "be": 0,
+    "tc_dom": 8.0,
+    "tt_dom": 21.0,
+    "tirs_surface_dom": 12.0,
+    "tirs_hors_surface_dom": 9.0,
+    "possession_dom": 46.0,
+    "xg_dom": 2.21,
+    "buts_evites_dom": null,
+    "rouges_dom": 0.0,
+    "tc_ext": 2.0,
+    "tt_ext": 13.0,
+    "tirs_surface_ext": 7.0,
+    "tirs_hors_surface_ext": 6.0,
+    "possession_ext": 54.0,
+    "xg_ext": 1.15,
+    "buts_evites_ext": null,
+    "rouges_ext": 0.0,
+    "schema_dom": "4-2-3-1",
+    "titulaires_dom": [
+     "C. Rushworth",
+     "M. van Ewijk",
+     "B. Thomas",
+     "E. Pinnock",
+     "S. Mfuni",
+     "V. Torp",
+     "M. Grimes",
+     "T. Sakamoto",
+     "J. Rudoni",
+     "Y. Gboho",
+     "B. Thomas-Asante"
+    ],
+    "entraineur_dom": "F. Lampard",
+    "schema_ext": "4-2-3-1",
+    "titulaires_ext": [
+     "C. Walton",
+     "A. Ouattara",
+     "D. O&apos;Shea",
+     "I. Diop",
+     "L. Davis",
+     "S. Lukić",
+     "E. Palacios",
+     "A. Fatawu",
+     "J. Enciso",
+     "J. Philogene",
+     "Emersonn"
+    ],
+    "entraineur_ext": "G. O'Neil",
+    "joueurs": [
+     {
+      "equipe": "ext",
+      "nom": "J. Philogene",
+      "poste": "M",
+      "minutes": 58,
+      "note": "6.4",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 5,
+      "passes_cles": 3
+     },
+     {
+      "equipe": "ext",
+      "nom": "L. Davis",
+      "poste": "D",
+      "minutes": 90,
+      "note": "5.59",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 4,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "I. Diop",
+      "poste": "D",
+      "minutes": 90,
+      "note": "6.73",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 6,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "Emersonn",
+      "poste": "F",
+      "minutes": 71,
+      "note": "5.93",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 1,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "ext",
+      "nom": "J. Enciso",
+      "poste": "M",
+      "minutes": 90,
+      "note": "6.47",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 5,
+      "passes_cles": 2
+     },
+     {
+      "equipe": "ext",
+      "nom": "A. Fatawu",
+      "poste": "M",
+      "minutes": 90,
+      "note": "6.28",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 8,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "ext",
+      "nom": "S. Lukić",
+      "poste": "M",
+      "minutes": 86,
+      "note": "6.29",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 5,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "ext",
+      "nom": "D. O&apos;Shea",
+      "poste": "D",
+      "minutes": 90,
+      "note": "6.89",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 9,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "A. Ouattara",
+      "poste": "D",
+      "minutes": 85,
+      "note": "6.68",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 8,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "E. Palacios",
+      "poste": "M",
+      "minutes": 85,
+      "note": "6.59",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 5,
+      "passes_cles": 3
+     },
+     {
+      "equipe": "ext",
+      "nom": "C. Walton",
+      "poste": "G",
+      "minutes": 90,
+      "note": "6.55",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 0,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "C. Akpom",
+      "poste": "F",
+      "minutes": 5,
+      "note": "6.17",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 0,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "J. Clarke",
+      "poste": "F",
+      "minutes": 32,
+      "note": "6.2",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 4,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "ext",
+      "nom": "Z. Flemming",
+      "poste": "F",
+      "minutes": 19,
+      "note": "6.11",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 0,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "Florentino",
+      "poste": "M",
+      "minutes": 5,
+      "note": "5.98",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 1,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "ext",
+      "nom": "A. Matusiwa",
+      "poste": "M",
+      "minutes": 4,
+      "note": "6.05",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 1,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "M. van Ewijk",
+      "poste": "D",
+      "minutes": 90,
+      "note": "7.13",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 9,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "Y. Gboho",
+      "poste": "M",
+      "minutes": 77,
+      "note": "6.69",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 5,
+      "passes_cles": 2
+     },
+     {
+      "equipe": "dom",
+      "nom": "M. Grimes",
+      "poste": "M",
+      "minutes": 85,
+      "note": "6.82",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 5,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "S. Mfuni",
+      "poste": "D",
+      "minutes": 90,
+      "note": "7.21",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 11,
+      "passes_cles": 2
+     },
+     {
+      "equipe": "dom",
+      "nom": "E. Pinnock",
+      "poste": "D",
+      "minutes": 90,
+      "note": "6.7",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 6,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "J. Rudoni",
+      "poste": "M",
+      "minutes": 89,
+      "note": "7.7",
+      "buts": 0,
+      "passes_d": 1,
+      "duels_gagnes": 8,
+      "passes_cles": 8
+     },
+     {
+      "equipe": "dom",
+      "nom": "T. Sakamoto",
+      "poste": "M",
+      "minutes": 90,
+      "note": "6.8",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 6,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "dom",
+      "nom": "B. Thomas-Asante",
+      "poste": "F",
+      "minutes": 90,
+      "note": "8.19",
+      "buts": 2,
+      "passes_d": 0,
+      "duels_gagnes": 1,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "B. Thomas",
+      "poste": "D",
+      "minutes": 90,
+      "note": "6.26",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 5,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "dom",
+      "nom": "V. Torp",
+      "poste": "M",
+      "minutes": 77,
+      "note": "7.2",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 7,
+      "passes_cles": 2
+     },
+     {
+      "equipe": "dom",
+      "nom": "C. Rushworth",
+      "poste": "G",
+      "minutes": 90,
+      "note": "6.43",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 0,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "dom",
+      "nom": "S. Cherif",
+      "poste": "F",
+      "minutes": 1,
+      "note": "6.54",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 1,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "G. Hamer",
+      "poste": "M",
+      "minutes": 5,
+      "note": "6.61",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 1,
+      "passes_cles": 0
+     },
+     {
+      "equipe": "dom",
+      "nom": "E. Mason-Clark",
+      "poste": "M",
+      "minutes": 13,
+      "note": "6.9",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 2,
+      "passes_cles": 1
+     },
+     {
+      "equipe": "dom",
+      "nom": "F. Onyeka",
+      "poste": "M",
+      "minutes": 13,
+      "note": "6.55",
+      "buts": 0,
+      "passes_d": 0,
+      "duels_gagnes": 2,
+      "passes_cles": 0
+     }
+    ]
+   }
+  ]
+ },
+ "aujourdhui": {
+  "date": "2026-12-02",
+  "matchs": [
+   {
+    "id": 1570561,
+    "date": "2026-12-02T19:00:00+01:00",
+    "statut": "NS",
+    "comp": "SP1",
+    "tour": "Regular Season - 23",
+    "dom": "Real Sociedad",
+    "ext": "Real Madrid",
+    "bd": null,
+    "be": null
+   },
+   {
+    "id": 1557490,
+    "date": "2026-12-02T20:30:00+01:00",
+    "statut": "NS",
+    "comp": "E0",
+    "tour": "Regular Season - 13",
+    "dom": "Chelsea",
+    "ext": "Crystal Palace",
+    "bd": null,
+    "be": null
+   },
+   {
+    "id": 1557492,
+    "date": "2026-12-02T20:30:00+01:00",
+    "statut": "NS",
+    "comp": "E0",
+    "tour": "Regular Season - 13",
+    "dom": "Hull City",
+    "ext": "Nottingham Forest",
+    "bd": null,
+    "be": null
+   },
+   {
+    "id": 1557493,
+    "date": "2026-12-02T20:30:00+01:00",
+    "statut": "NS",
+    "comp": "E0",
+    "tour": "Regular Season - 13",
+    "dom": "Liverpool",
+    "ext": "Sunderland",
+    "bd": null,
+    "be": null
+   },
+   {
+    "id": 1557494,
+    "date": "2026-12-02T20:30:00+01:00",
+    "statut": "NS",
+    "comp": "E0",
+    "tour": "Regular Season - 13",
+    "dom": "Manchester City",
+    "ext": "Leeds",
+    "bd": null,
+    "be": null
+   },
+   {
+    "id": 1557487,
+    "date": "2026-12-02T21:15:00+01:00",
+    "statut": "NS",
+    "comp": "E0",
+    "tour": "Regular Season - 13",
+    "dom": "Aston Villa",
+    "ext": "Everton",
+    "bd": null,
+    "be": null
+   },
+   {
+    "id": 1557488,
+    "date": "2026-12-02T21:15:00+01:00",
+    "statut": "NS",
+    "comp": "E0",
+    "tour": "Regular Season - 13",
+    "dom": "Bournemouth",
+    "ext": "Brighton",
+    "bd": null,
+    "be": null
+   },
+   {
+    "id": 1557489,
+    "date": "2026-12-02T21:15:00+01:00",
+    "statut": "NS",
+    "comp": "E0",
+    "tour": "Regular Season - 13",
+    "dom": "Brentford",
+    "ext": "Arsenal",
+    "bd": null,
+    "be": null
+   },
+   {
+    "id": 1557495,
+    "date": "2026-12-02T21:15:00+01:00",
+    "statut": "NS",
+    "comp": "E0",
+    "tour": "Regular Season - 13",
+    "dom": "Newcastle",
+    "ext": "Manchester United",
+    "bd": null,
+    "be": null
+   },
+   {
+    "id": 1570555,
+    "date": "2026-12-02T21:30:00+01:00",
+    "statut": "NS",
+    "comp": "SP1",
+    "tour": "Regular Season - 23",
+    "dom": "Barcelona",
+    "ext": "Atletico Madrid",
+    "bd": null,
+    "be": null
+   }
+  ],
+  "absents": [
+   {
+    "fixture": 1570561,
+    "equipe": "Real Sociedad",
+    "joueur": "J. Aramburu",
+    "type": "Missing Fixture",
+    "raison": "Yellow Cards"
+   },
+   {
+    "fixture": 1570561,
+    "equipe": "Real Sociedad",
+    "joueur": "A. Barrenetxea",
+    "type": "Missing Fixture",
+    "raison": "Hamstring Injury"
+   },
+   {
+    "fixture": 1570561,
+    "equipe": "Real Sociedad",
+    "joueur": "Y. Herrera",
+    "type": "Missing Fixture",
+    "raison": "Foot Injury"
+   },
+   {
+    "fixture": 1570561,
+    "equipe": "Real Sociedad",
+    "joueur": "A. Odriozola",
+    "type": "Missing Fixture",
+    "raison": "Knee Injury - ACL"
+   },
+   {
+    "fixture": 1570561,
+    "equipe": "Real Madrid",
+    "joueur": "R. Asencio",
+    "type": "Missing Fixture",
+    "raison": "Broken Leg"
+   },
+   {
+    "fixture": 1570561,
+    "equipe": "Real Madrid",
+    "joueur": "J. Bellingham",
+    "type": "Missing Fixture",
+    "raison": "Red Card"
+   },
+   {
+    "fixture": 1570561,
+    "equipe": "Real Madrid",
+    "joueur": "Endrick",
+    "type": "Missing Fixture",
+    "raison": "Groin Injury"
+   },
+   {
+    "fixture": 1570561,
+    "equipe": "Real Madrid",
+    "joueur": "I. Konate",
+    "type": "Missing Fixture",
+    "raison": "Muscle Injury"
+   },
+   {
+    "fixture": 1570561,
+    "equipe": "Real Madrid",
+    "joueur": "Rodrygo",
+    "type": "Missing Fixture",
+    "raison": "Knee Injury - ACL"
+   },
+   {
+    "fixture": 1557490,
+    "equipe": "Chelsea",
+    "joueur": "J. Gittens",
+    "type": "Missing Fixture",
+    "raison": "Ankle Injury"
+   },
+   {
+    "fixture": 1557490,
+    "equipe": "Chelsea",
+    "joueur": "J. Hato",
+    "type": "Missing Fixture",
+    "raison": "Back Injury"
+   },
+   {
+    "fixture": 1557490,
+    "equipe": "Chelsea",
+    "joueur": "R. James",
+    "type": "Missing Fixture",
+    "raison": "Knee Injury"
+   },
+   {
+    "fixture": 1557490,
+    "equipe": "Chelsea",
+    "joueur": "Joao Pedro",
+    "type": "Missing Fixture",
+    "raison": "Thigh Injury"
+   },
+   {
+    "fixture": 1557490,
+    "equipe": "Chelsea",
+    "joueur": "M. Lacroix",
+    "type": "Missing Fixture",
+    "raison": "Muscle Injury"
+   },
+   {
+    "fixture": 1557490,
+    "equipe": "Crystal Palace",
+    "joueur": "A. Disasi",
+    "type": "Missing Fixture",
+    "raison": "Loan Agreement"
+   },
+   {
+    "fixture": 1557490,
+    "equipe": "Crystal Palace",
+    "joueur": "C. Riad",
+    "type": "Missing Fixture",
+    "raison": "Knee Injury - ACL"
+   },
+   {
+    "fixture": 1557490,
+    "equipe": "Crystal Palace",
+    "joueur": "I. Sarr",
+    "type": "Missing Fixture",
+    "raison": "Groin Injury"
+   },
+   {
+    "fixture": 1557490,
+    "equipe": "Crystal Palace",
+    "joueur": "T. Tomiyasu",
+    "type": "Missing Fixture",
+    "raison": "Calf Injury"
+   },
+   {
+    "fixture": 1557492,
+    "equipe": "Hull City",
+    "joueur": "J. Gelhardt",
+    "type": "Missing Fixture",
+    "raison": "Muscle Injury"
+   },
+   {
+    "fixture": 1557492,
+    "equipe": "Hull City",
+    "joueur": "T. Iroegbunam",
+    "type": "Missing Fixture",
+    "raison": "Hamstring Injury"
+   },
+   {
+    "fixture": 1557492,
+    "equipe": "Hull City",
+    "joueur": "E. Matazo",
+    "type": "Missing Fixture",
+    "raison": "Knee Injury"
+   },
+   {
+    "fixture": 1557492,
+    "equipe": "Hull City",
+    "joueur": "H. Morita",
+    "type": "Missing Fixture",
+    "raison": "Muscle Injury"
+   },
+   {
+    "fixture": 1557492,
+    "equipe": "Hull City",
+    "joueur": "M. Targett",
+    "type": "Missing Fixture",
+    "raison": "Ankle Injury"
+   },
+   {
+    "fixture": 1557492,
+    "equipe": "Hull City",
+    "joueur": "R. Vaz",
+    "type": "Missing Fixture",
+    "raison": "Inactive"
+   },
+   {
+    "fixture": 1557492,
+    "equipe": "Nottingham Forest",
+    "joueur": "N. Dominguez",
+    "type": "Missing Fixture",
+    "raison": "Muscle Injury"
+   },
+   {
+    "fixture": 1557492,
+    "equipe": "Nottingham Forest",
+    "joueur": "N. Savona",
+    "type": "Missing Fixture",
+    "raison": "Knee Injury"
+   },
+   {
+    "fixture": 1557493,
+    "equipe": "Liverpool",
+    "joueur": "C. Bradley",
+    "type": "Missing Fixture",
+    "raison": "Knee Injury"
+   },
+   {
+    "fixture": 1557493,
+    "equipe": "Liverpool",
+    "joueur": "H. Ekitike",
+    "type": "Missing Fixture",
+    "raison": "Achilles Tendon Injury"
+   },
+   {
+    "fixture": 1557493,
+    "equipe": "Liverpool",
+    "joueur": "C. Gakpo",
+    "type": "Missing Fixture",
+    "raison": "Calf Injury"
+   },
+   {
+    "fixture": 1557493,
+    "equipe": "Liverpool",
+    "joueur": "G. Leoni",
+    "type": "Missing Fixture",
+    "raison": "Knee Injury"
+   },
+   {
+    "fixture": 1557493,
+    "equipe": "Liverpool",
+    "joueur": "A. Nallo",
+    "type": "Missing Fixture",
+    "raison": "Leg Injury"
+   },
+   {
+    "fixture": 1557493,
+    "equipe": "Liverpool",
+    "joueur": "R. Gravenberch",
+    "type": "Questionable",
+    "raison": "Heel Injury"
+   },
+   {
+    "fixture": 1557493,
+    "equipe": "Sunderland",
+    "joueur": "D. Ballard",
+    "type": "Missing Fixture",
+    "raison": "Muscle Injury"
+   },
+   {
+    "fixture": 1557493,
+    "equipe": "Sunderland",
+    "joueur": "B. Brobbey",
+    "type": "Missing Fixture",
+    "raison": "Muscle Injury"
+   },
+   {
+    "fixture": 1557493,
+    "equipe": "Sunderland",
+    "joueur": "H. Diarra",
+    "type": "Missing Fixture",
+    "raison": "Muscle Injury"
+   },
+   {
+    "fixture": 1557493,
+    "equipe": "Sunderland",
+    "joueur": "E. Le Fee",
+    "type": "Missing Fixture",
+    "raison": "Injury"
+   },
+   {
+    "fixture": 1557493,
+    "equipe": "Sunderland",
+    "joueur": "T. Meunier",
+    "type": "Missing Fixture",
+    "raison": "Red Card"
+   },
+   {
+    "fixture": 1557493,
+    "equipe": "Sunderland",
+    "joueur": "R. Mundle",
+    "type": "Missing Fixture",
+    "raison": "Knee Injury"
+   },
+   {
+    "fixture": 1557493,
+    "equipe": "Sunderland",
+    "joueur": "G. Xhaka",
+    "type": "Missing Fixture",
+    "raison": "Calf Injury"
+   },
+   {
+    "fixture": 1557493,
+    "equipe": "Sunderland",
+    "joueur": "O. Alderete",
+    "type": "Questionable",
+    "raison": "Illness"
+   },
+   {
+    "fixture": 1557494,
+    "equipe": "Manchester City",
+    "joueur": "A. Semenyo",
+    "type": "Missing Fixture",
+    "raison": "Knee Injury"
+   },
+   {
+    "fixture": 1557494,
+    "equipe": "Manchester City",
+    "joueur": "R. Cherki",
+    "type": "Questionable",
+    "raison": "Coach's Decision"
+   },
+   {
+    "fixture": 1557494,
+    "equipe": "Leeds",
+    "joueur": "J. Bogle",
+    "type": "Missing Fixture",
+    "raison": "Yellow Cards"
+   },
+   {
+    "fixture": 1557494,
+    "equipe": "Leeds",
+    "joueur": "M. Joseph",
+    "type": "Missing Fixture",
+    "raison": "Knee Injury"
+   },
+   {
+    "fixture": 1557487,
+    "equipe": "Aston Villa",
+    "joueur": "A. Onana",
+    "type": "Missing Fixture",
+    "raison": "Knee Injury - ACL"
+   },
+   {
+    "fixture": 1557487,
+    "equipe": "Aston Villa",
+    "joueur": "M. Ruggeri",
+    "type": "Missing Fixture",
+    "raison": "Muscle Injury"
+   },
+   {
+    "fixture": 1557487,
+    "equipe": "Everton",
+    "joueur": "C. Norgaard",
+    "type": "Missing Fixture",
+    "raison": "Achilles Tendon Injury"
+   },
+   {
+    "fixture": 1557487,
+    "equipe": "Everton",
+    "joueur": "J. Tarkowski",
+    "type": "Missing Fixture",
+    "raison": "Red Card"
+   },
+   {
+    "fixture": 1557488,
+    "equipe": "Bournemouth",
+    "joueur": "J. Araujo",
+    "type": "Missing Fixture",
+    "raison": "Thigh Injury"
+   },
+   {
+    "fixture": 1557488,
+    "equipe": "Bournemouth",
+    "joueur": "J. Kluivert",
+    "type": "Missing Fixture",
+    "raison": "Red Card"
+   },
+   {
+    "fixture": 1557488,
+    "equipe": "Bournemouth",
+    "joueur": "J. Sanchez",
+    "type": "Missing Fixture",
+    "raison": "Ankle Injury"
+   },
+   {
+    "fixture": 1557488,
+    "equipe": "Bournemouth",
+    "joueur": "A. Toth",
+    "type": "Missing Fixture",
+    "raison": "Muscle Injury"
+   },
+   {
+    "fixture": 1557488,
+    "equipe": "Bournemouth",
+    "joueur": "B. Gannon-Doak",
+    "type": "Questionable",
+    "raison": "Illness"
+   },
+   {
+    "fixture": 1557488,
+    "equipe": "Brighton",
+    "joueur": "O. Boscagli",
+    "type": "Missing Fixture",
+    "raison": "Yellow Cards"
+   },
+   {
+    "fixture": 1557488,
+    "equipe": "Brighton",
+    "joueur": "L. Dunk",
+    "type": "Missing Fixture",
+    "raison": "Injury"
+   },
+   {
+    "fixture": 1557488,
+    "equipe": "Brighton",
+    "joueur": "E. Ferguson",
+    "type": "Missing Fixture",
+    "raison": "Ankle Injury"
+   },
+   {
+    "fixture": 1557488,
+    "equipe": "Brighton",
+    "joueur": "K. Mitoma",
+    "type": "Missing Fixture",
+    "raison": "Hamstring Injury"
+   },
+   {
+    "fixture": 1557488,
+    "equipe": "Brighton",
+    "joueur": "M. O'Riley",
+    "type": "Missing Fixture",
+    "raison": "Ankle Injury"
+   },
+   {
+    "fixture": 1557488,
+    "equipe": "Brighton",
+    "joueur": "S. Tzimas",
+    "type": "Missing Fixture",
+    "raison": "Lacking Match Fitness"
+   },
+   {
+    "fixture": 1557488,
+    "equipe": "Brighton",
+    "joueur": "M. Yalcouye",
+    "type": "Missing Fixture",
+    "raison": "Knee Injury"
+   },
+   {
+    "fixture": 1557488,
+    "equipe": "Brighton",
+    "joueur": "Z. Yohanna",
+    "type": "Missing Fixture",
+    "raison": "Injury"
+   },
+   {
+    "fixture": 1557488,
+    "equipe": "Brighton",
+    "joueur": "J. Hadjam",
+    "type": "Questionable",
+    "raison": "Ankle Injury"
+   },
+   {
+    "fixture": 1557488,
+    "equipe": "Brighton",
+    "joueur": "L. Vuskovic",
+    "type": "Questionable",
+    "raison": "Ankle Injury"
+   },
+   {
+    "fixture": 1557488,
+    "equipe": "Brighton",
+    "joueur": "M. Wieffer",
+    "type": "Questionable",
+    "raison": "Ankle Injury"
+   },
+   {
+    "fixture": 1557489,
+    "equipe": "Brentford",
+    "joueur": "N. Collins",
+    "type": "Missing Fixture",
+    "raison": "Knee Injury"
+   },
+   {
+    "fixture": 1557489,
+    "equipe": "Brentford",
+    "joueur": "K. Furo",
+    "type": "Missing Fixture",
+    "raison": "Surgery"
+   },
+   {
+    "fixture": 1557489,
+    "equipe": "Brentford",
+    "joueur": "R. Henry",
+    "type": "Missing Fixture",
+    "raison": "Hip Injury"
+   },
+   {
+    "fixture": 1557489,
+    "equipe": "Brentford",
+    "joueur": "A. Hickey",
+    "type": "Missing Fixture",
+    "raison": "Hamstring Injury"
+   },
+   {
+    "fixture": 1557489,
+    "equipe": "Brentford",
+    "joueur": "I. Thiago",
+    "type": "Missing Fixture",
+    "raison": "Red Card"
+   },
+   {
+    "fixture": 1557489,
+    "equipe": "Brentford",
+    "joueur": "C. Wilson",
+    "type": "Missing Fixture",
+    "raison": "Foot Injury"
+   },
+   {
+    "fixture": 1557489,
+    "equipe": "Brentford",
+    "joueur": "Y. Yarmolyuk",
+    "type": "Questionable",
+    "raison": "Knock"
+   },
+   {
+    "fixture": 1557489,
+    "equipe": "Arsenal",
+    "joueur": "B. Saka",
+    "type": "Missing Fixture",
+    "raison": "Thigh Injury"
+   },
+   {
+    "fixture": 1557489,
+    "equipe": "Arsenal",
+    "joueur": "M. Zubimendi",
+    "type": "Missing Fixture",
+    "raison": "Muscle Injury"
+   },
+   {
+    "fixture": 1557489,
+    "equipe": "Arsenal",
+    "joueur": "D. Rice",
+    "type": "Questionable",
+    "raison": "Muscle Injury"
+   },
+   {
+    "fixture": 1557495,
+    "equipe": "Newcastle",
+    "joueur": "M. Fernandez-Pardo",
+    "type": "Missing Fixture",
+    "raison": "Heel Injury"
+   },
+   {
+    "fixture": 1557495,
+    "equipe": "Newcastle",
+    "joueur": "E. Jaouen",
+    "type": "Questionable",
+    "raison": "Muscle Injury"
+   },
+   {
+    "fixture": 1557495,
+    "equipe": "Newcastle",
+    "joueur": "S. Steur",
+    "type": "Questionable",
+    "raison": "Illness"
+   },
+   {
+    "fixture": 1557495,
+    "equipe": "Manchester United",
+    "joueur": "C. Baleba",
+    "type": "Missing Fixture",
+    "raison": "Thigh Injury"
+   },
+   {
+    "fixture": 1557495,
+    "equipe": "Manchester United",
+    "joueur": "H. Maguire",
+    "type": "Missing Fixture",
+    "raison": "Yellow Cards"
+   },
+   {
+    "fixture": 1557495,
+    "equipe": "Manchester United",
+    "joueur": "M. Rashford",
+    "type": "Missing Fixture",
+    "raison": "Hip Injury"
+   },
+   {
+    "fixture": 1557495,
+    "equipe": "Manchester United",
+    "joueur": "B. Sesko",
+    "type": "Missing Fixture",
+    "raison": "Leg Injury"
+   },
+   {
+    "fixture": 1557495,
+    "equipe": "Manchester United",
+    "joueur": "M. Ugarte",
+    "type": "Missing Fixture",
+    "raison": "Knee Injury"
+   },
+   {
+    "fixture": 1557495,
+    "equipe": "Manchester United",
+    "joueur": "N. Mazraoui",
+    "type": "Questionable",
+    "raison": "Illness"
+   },
+   {
+    "fixture": 1557495,
+    "equipe": "Newcastle",
+    "joueur": "Joelinton",
+    "type": "Missing Fixture",
+    "raison": "Muscle Injury"
+   },
+   {
+    "fixture": 1557495,
+    "equipe": "Newcastle",
+    "joueur": "M. Fernandez-Pardo",
+    "type": "Questionable",
+    "raison": "Injury"
+   },
+   {
+    "fixture": 1570555,
+    "equipe": "Barcelona",
+    "joueur": "R. Bardghji",
+    "type": "Missing Fixture",
+    "raison": "Knee Injury - ACL"
+   },
+   {
+    "fixture": 1570555,
+    "equipe": "Barcelona",
+    "joueur": "M. Bernal",
+    "type": "Missing Fixture",
+    "raison": "Injury"
+   },
+   {
+    "fixture": 1570555,
+    "equipe": "Barcelona",
+    "joueur": "F. de Jong",
+    "type": "Missing Fixture",
+    "raison": "Calf Injury"
+   },
+   {
+    "fixture": 1570555,
+    "equipe": "Barcelona",
+    "joueur": "X. Espart",
+    "type": "Missing Fixture",
+    "raison": "Ankle Injury"
+   },
+   {
+    "fixture": 1570555,
+    "equipe": "Barcelona",
+    "joueur": "F. Lopez",
+    "type": "Missing Fixture",
+    "raison": "Red Card"
+   },
+   {
+    "fixture": 1570555,
+    "equipe": "Atletico Madrid",
+    "joueur": "A. Lookman",
+    "type": "Missing Fixture",
+    "raison": "Knee Injury"
+   },
+   {
+    "fixture": 1570555,
+    "equipe": "Atletico Madrid",
+    "joueur": "M. Pubill",
+    "type": "Missing Fixture",
+    "raison": "Yellow Cards"
+   },
+   {
+    "fixture": 1570555,
+    "equipe": "Atletico Madrid",
+    "joueur": "C. Romero",
+    "type": "Missing Fixture",
+    "raison": "Muscle Injury"
+   },
+   {
+    "fixture": 1570555,
+    "equipe": "Atletico Madrid",
+    "joueur": "A. Sorloth",
+    "type": "Missing Fixture",
+    "raison": "Calf Injury"
+   }
+  ]
+ },
+ "rattrapage": {
+  "matchs_ajoutes": 0,
+  "reste_a_rattraper": 0,
+  "deja_en_base": 112
+ },
+ "appels": [
+  {
+   "path": "fixtures",
+   "params": {
+    "date": "2026-12-01",
+    "timezone": "Europe/Paris"
+   },
+   "reste_jour": "99",
+   "erreurs": []
+  },
+  {
+   "path": "fixtures/statistics",
+   "params": {
+    "fixture": 1557491
+   },
+   "reste_jour": "98",
+   "erreurs": []
+  },
+  {
+   "path": "fixtures/lineups",
+   "params": {
+    "fixture": 1557491
+   },
+   "reste_jour": "97",
+   "erreurs": []
+  },
+  {
+   "path": "fixtures/players",
+   "params": {
+    "fixture": 1557491
+   },
+   "reste_jour": "96",
+   "erreurs": []
+  },
+  {
+   "path": "fixtures",
+   "params": {
+    "date": "2026-12-02",
+    "timezone": "Europe/Paris"
+   },
+   "reste_jour": "95",
+   "erreurs": []
+  },
+  {
+   "path": "injuries",
+   "params": {
+    "date": "2026-12-02"
+   },
+   "reste_jour": "94",
+   "erreurs": []
+  }
+ ]
+}
