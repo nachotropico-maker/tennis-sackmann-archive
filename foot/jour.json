@@ -1,1 +1,7 @@
-[{"id":"2026-12-03-e0-tottenham-fulham","date":"2026-12-03","heure":"21:00","comp":"E0","tour":"13e journée","dom":"Tottenham","ext":"Fulham","api_dom":"Tottenham","api_ext":"Fulham","fixture":1557496}]
+[
+{"id":"2026-12-04-t1-galatasaray-rizespor","date":"2026-12-04","heure":"18:00","comp":"T1","tour":"14e journée","dom":"Galatasaray","ext":"Rizespor","api_dom":"Galatasaray","api_ext":"Rizespor","fixture":1584488},
+{"id":"2026-12-04-d1-bayern-munich-paderborn","date":"2026-12-04","heure":"20:30","comp":"D1","tour":"12e journée","dom":"Bayern Munich","ext":"Paderborn","api_dom":"Bayern München","api_ext":"SC Paderborn 07","fixture":1575239},
+{"id":"2026-12-04-i1-bologne-as-rome","date":"2026-12-04","heure":"20:45","comp":"I1","tour":"14e journée","dom":"Bologne","ext":"AS Rome","api_dom":"Bologna","api_ext":"AS Roma","fixture":1550218},
+{"id":"2026-12-04-f1-toulouse-paris-saint-germain","date":"2026-12-04","heure":"20:45","comp":"F1","tour":"13e journée","dom":"Toulouse","ext":"Paris Saint-Germain","api_dom":"Toulouse","api_ext":"Paris Saint Germain","fixture":1552844},
+{"id":"2026-12-04-sp1-alaves-espanyol","date":"2026-12-04","heure":"21:00","comp":"SP1","tour":"15e journée","dom":"Alavés","ext":"Espanyol","api_dom":"Alaves","api_ext":"Espanyol","fixture":1570473}
+]
