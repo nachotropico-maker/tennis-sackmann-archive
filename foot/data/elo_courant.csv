@@ -1,14 +1,14 @@
 club,pays,ligue,elo,elo_septembre,nom_espn,maj
 Barcelona,ESP,SP1,2043.4,1970.3,Barcelona,2026-12-02
 Arsenal,ENG,E0,2020.3,2025.0,Arsenal,2026-12-02
-Bayern Munich,GER,D1,1957.1,1971.6,Bayern Munich,2026-11-28
+Bayern Munich,GER,D1,1958.4,1971.6,Bayern Munich,2026-12-04
 Inter,ITA,I1,1971.3,1943.4,Internazionale,2026-11-28
 Man City,ENG,E0,1959.6,1988.6,Manchester City,2026-12-02
 Real Madrid,ESP,SP1,1951.2,1932.3,Real Madrid,2026-12-02
-Paris SG,FRA,F1,1948.8,1919.6,Paris Saint-Germain,2026-11-28
+Paris SG,FRA,F1,1956.2,1919.6,Paris Saint-Germain,2026-12-04
 Brighton,ENG,E0,1911.1,1823.7,Brighton & Hove Albion,2026-12-02
 Liverpool,ENG,E0,1925.1,1895.2,Liverpool,2026-12-02
-Roma,ITA,I1,1902.9,1834.1,AS Roma,2026-11-29
+Roma,ITA,I1,1890.6,1834.1,AS Roma,2026-12-04
 Bournemouth,ENG,E0,1898.8,1856.0,AFC Bournemouth,2026-12-02
 Dortmund,GER,D1,1869.2,1846.7,Borussia Dortmund,2026-11-29
 Aston Villa,ENG,E0,1856.6,1860.1,Aston Villa,2026-12-02
@@ -34,10 +34,10 @@ PSV Eindhoven,NED,N1,1784.5,1799.1,PSV Eindhoven,2026-11-28
 Fulham,ENG,E0,1780.2,1775.7,Fulham,2026-12-03
 Club Brugge,BEL,B1,1742.2,1738.0,Club Brugge,2026-11-29
 Juventus,ITA,I1,1769.4,1819.9,Juventus,2026-11-29
-Sp Lisbon,POR,P1,1764.5,1796.3,Sporting CP,2026-11-29
+Sp Lisbon,POR,P1,1765.6,1796.3,Sporting CP,2026-12-04
 Newcastle,ENG,E0,1798.0,1821.8,Newcastle United,2026-12-02
 Marseille,FRA,F1,1774.1,1742.8,Marseille,2026-11-29
-Bologna,ITA,I1,1754.8,1711.7,Bologna,2026-11-27
+Bologna,ITA,I1,1767.1,1711.7,Bologna,2026-12-04
 Villarreal,ESP,SP1,1774.2,1780.8,Villarreal,2026-11-29
 Freiburg,GER,D1,1759.6,1687.2,SC Freiburg,2026-11-29
 Lyon,FRA,F1,1719.7,1750.7,Lyon,2026-11-29
@@ -51,12 +51,12 @@ Atalanta,ITA,I1,1726.8,1798.4,Atalanta,2026-11-30
 Feyenoord,NED,N1,1698.2,1675.3,Feyenoord Rotterdam,2026-11-29
 Rennes,FRA,F1,1678.9,1732.1,Stade Rennais,2026-11-29
 Crystal Palace,ENG,E0,1694.1,1771.8,Crystal Palace,2026-12-02
-Galatasaray,TUR,T1,1712.0,1675.4,Galatasaray,2026-11-30
+Galatasaray,TUR,T1,1714.4,1675.4,Galatasaray,2026-12-04
 Paris FC,FRA,F1,1690.3,1638.9,Paris FC,2026-11-27
 Celta,ESP,SP1,1678.9,1682.4,Celta Vigo,2026-11-29
 Frosinone,ITA,I1,1705.0,1591.2,Frosinone,2026-11-28
 Nice,FRA,F1,1698.8,1619.5,Nice,2026-11-28
-Toulouse,FRA,F1,1690.2,1654.1,Toulouse,2026-11-29
+Toulouse,FRA,F1,1682.8,1654.1,Toulouse,2026-12-04
 Sunderland,ENG,E0,1659.8,1726.1,Sunderland,2026-12-02
 Ein Frankfurt,GER,D1,1684.2,1684.9,Eintracht Frankfurt,2026-11-28
 Torino,ITA,I1,1673.6,1641.1,Torino,2026-11-28
@@ -76,9 +76,9 @@ Twente,NED,N1,1654.9,1601.6,FC Twente,2026-11-29
 Fenerbahce,TUR,T1,1664.6,1658.3,Fenerbahce,2026-11-29
 Ipswich,ENG,E0,1639.3,1634.2,Ipswich Town,2026-12-01
 Mainz,GER,D1,1652.0,1672.9,Mainz,2026-11-28
-Espanol,ESP,SP1,1642.8,1630.5,Espanyol,2026-11-30
+Espanol,ESP,SP1,1644.9,1630.5,Espanyol,2026-12-04
 Valencia,ESP,SP1,1633.1,1673.8,Valencia,2026-11-29
-Alaves,ESP,SP1,1653.2,1671.3,Alavés,2026-11-28
+Alaves,ESP,SP1,1651.1,1671.3,Alavés,2026-12-04
 Trabzonspor,TUR,T1,1651.5,1538.9,Trabzonspor,2026-11-30
 Getafe,ESP,SP1,1619.1,1654.4,Getafe,2026-11-30
 Elche,ESP,SP1,1616.4,1608.6,Elche,2026-11-28
@@ -106,7 +106,7 @@ Venezia,ITA,I1,1559.5,1599.4,Venezia,2026-11-27
 Monza,ITA,I1,1570.7,1554.8,Monza,2026-11-29
 Famalicao,POR,P1,1547.1,1534.7,FC Famalicao,2026-11-30
 Besiktas,TUR,T1,1563.1,1518.4,Besiktas,2026-11-30
-Paderborn,GER,D1,1565.5,1539.2,SC Paderborn 07,2026-11-28
+Paderborn,GER,D1,1564.2,1539.2,SC Paderborn 07,2026-12-04
 Udinese,ITA,I1,1557.8,1668.4,Udinese,2026-11-29
 Amedspor,TUR,T1,1550.7,1500.9,Amed SFK,2026-11-28
 Schalke 04,GER,D1,1526.4,1535.0,Schalke 04,2026-11-28
@@ -135,18 +135,18 @@ Kasimpasa,TUR,T1,1469.6,1414.1,Kasimpasa,2026-11-27
 Guimaraes,POR,P1,1474.9,1487.9,Vitória de Guimaraes,2026-11-28
 Mechelen,BEL,B1,1462.6,1476.5,KV Mechelen,2026-11-28
 Go Ahead Eagles,NED,N1,1471.0,1483.2,Go Ahead Eagles,2026-11-28
-Groningen,NED,N1,1466.4,1466.7,FC Groningen,2026-11-27
+Groningen,NED,N1,1467.3,1466.7,FC Groningen,2026-12-04
 Alverca,POR,P1,1487.2,1436.0,Alverca,2026-11-28
 Moreirense,POR,P1,1453.4,1464.6,Moreirense,2026-11-28
 Oud-Heverlee Leuven,BEL,B1,1448.8,1402.9,OHL,2026-11-27
-Telstar,NED,N1,1431.7,1472.9,Telstar,2026-11-28
+Telstar,NED,N1,1430.8,1472.9,Telstar,2026-12-04
 Cercle Brugge,BEL,B1,1452.5,1443.8,Cercle Brugge KSV,2026-11-28
 Cambuur,NED,N1,1434.0,1303.8,SC Cambuur,2026-11-28
 Kocaelispor,TUR,T1,1444.4,1385.0,Kocaelispor,2026-11-29
 Sparta Rotterdam,NED,N1,1431.6,1463.9,Sparta Rotterdam,2026-11-28
 Zwolle,NED,N1,1428.3,1434.8,PEC Zwolle,2026-11-29
 Antwerp,BEL,B1,1417.4,1488.3,Antwerp,2026-11-29
-Rizespor,TUR,T1,1427.2,1417.4,Caykur Rizespor,2026-11-27
+Rizespor,TUR,T1,1424.8,1417.4,Caykur Rizespor,2026-12-04
 Estrela,POR,P1,1417.5,1455.0,Estrela,2026-11-28
 Casa Pia,POR,P1,1415.9,1393.4,Casa Pia,2026-11-30
 Rio Ave,POR,P1,1394.1,1440.8,Rio Ave,2026-11-28
@@ -157,7 +157,7 @@ Estoril,POR,P1,1365.2,1437.6,Estoril,2026-11-29
 Alanyaspor,TUR,T1,1354.0,1396.0,Alanyaspor,2026-11-27
 Konyaspor,TUR,T1,1375.9,1370.1,Konyaspor,2026-11-27
 Erzurum BB,TUR,T1,1352.7,1329.6,Erzurum BB,2026-11-29
-Maritimo,POR,P1,1333.4,1414.0,Maritimo,2026-11-27
+Maritimo,POR,P1,1332.3,1414.0,Maritimo,2026-12-04
 Excelsior,NED,N1,1355.1,1423.8,Excelsior,2026-11-28
 Beveren,BEL,B1,1349.2,1316.9,Waasland-Beveren,2026-11-28
 Den Haag,NED,N1,1323.8,1290.4,ADO Den Haag,2026-11-29
