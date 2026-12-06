@@ -1,4 +1,4 @@
-# Carnet de bord du projet (Agent Tennis + Agent Foot)
+# Carnet de bord du projet (Agent Tennis)
 
 Notes de la conversation de développement, pour reprendre le fil dans n'importe quelle conversation.
 L'utilisateur est francophone, suit tout depuis son téléphone, et veut **comprendre** le sport, pas parier.
@@ -41,3 +41,9 @@ Le **tennis est le sujet principal** de la conversation de développement (déci
 - Test exp_vitesse_v2.py : mesurer la vitesse de l'édition EN COURS améliore légèrement (WTA 66,20→66,27 %, ATP stable) ; interactions service/retour × vitesse inutiles.
 - Retenu : speed_ratio() mélange édition précédente + semaine en cours, + fichier manuel vitesse_courts.csv. Poids style×vitesse doublé (ATP 0,044→0,088).
 - Norrie–Struff : utilisateur Norrie (retour), agent Struff 51,6 %.
+
+
+### 06/12 — Agent Foot arrêté et supprimé (demande utilisateur)
+- Tâche planifiée foot supprimée, GitHub Action API-Football et dossier foot/ retirés du dépôt (restent dans l'historique git), page Agent Foot supprimée.
+- Reste à faire par l'utilisateur : supprimer le secret API_FOOTBALL_KEY sur GitHub et, s'il le souhaite, son compte API-Football.
+- Les sections Foot ci-dessus sont conservées pour mémoire uniquement.
