@@ -75,3 +75,9 @@ Le **tennis est le sujet principal** de la conversation de développement (déci
 - Étendu le 07/12 aux 120 premiers du classement Elo de chaque circuit (240 joueurs). Les données sont dans le fichier agent/page/joueurs.js publié avec la page (index.html + joueurs.js) ; la collection `joueurs` de la base (10 joueurs) ne sert plus que de secours.
 - Onglet : recherche, tri (classement Elo, plus / moins prévisibles, matchs), 30 joueurs puis « voir plus ». Moins de 30 matchs = échantillon réduit.
 - Mise à jour : relancer stats_joueurs.py puis republier index.html + joueurs.js (publish_files, mode patch). Toujours publier les DEUX fichiers.
+
+### 07/12 — Fiches joueurs : vue « Performances du joueur » (points 1 à 6)
+- 1 victoires vs attentes (somme des probabilités), par saison/surface/catégorie/tournoi ; 2 service et retour (11 stats, par surface, vs moyenne du circuit) ;
+  3 moments qui comptent (TB, sets décisifs, BP) ; 4 bilan selon le classement de l'adversaire + surprises ; 5 physique (lendemain d'un match long/rapide, premiers tours vs QF+, matchs longs) ; 6 retournements (remontées après 1er set perdu, défaites après 1er set gagné, moyenne ≈ 20 %).
+- Tout est filtrable par saison. Données dans page/joueurs.js (~1,8 Mo, ~330 Ko compressé).
+- Constats : Cobolli +16 victoires vs attentes depuis 2024 (le plus sous-estimé de l'ATP), 67 % de sets décisifs gagnés, 4-18 contre le top 10 ; Sinner remonte 80 % des matchs après un 1er set perdu (20/25).

@@ -59,7 +59,7 @@ def predictions(tour):
                                      tourney_country(r.tourney_name), r.tourney_name)
             rows.append({"date": int(r.tourney_date), "tournoi": r.tourney_name, "niveau": str(r.tourney_level), "surface": r.surf,
                          "tour_tab": r.round, "score": r.score, "gagnant": r.winner_name, "perdant": r.loser_name,
-                         "best_of": r.best_of, "w_rank": r.winner_rank, "l_rank": r.loser_rank,
+                         "best_of": r.best_of, "w_rank": r.winner_rank, "l_rank": r.loser_rank, "jour": int(r.mdate), "minutes": r.minutes,
                          **{c: getattr(r, c) for c in STATS}, **f})
         st.update(r)
     X = pd.DataFrame(rows)
@@ -132,6 +132,59 @@ def adversaires(x):
     moins = k[k.o_rank > k.j_rank]; mieux = k[k.o_rank < k.j_rank]
     return rows, [int((~moins.victoire).sum()), int(len(moins)), int(mieux.victoire.sum()), int(len(mieux))]
 
+FIN = {"QF", "SF", "F"}
+
+def premier_set(score):
+    """+1 si le vainqueur du match a gagné le 1er set, -1 s'il l'a perdu, 0 si inconnu."""
+    t = str(score).split()
+    if not t: return 0
+    m = re.match(r"(\d+)-(\d+)", t[0])
+    if not m: return 0
+    a, b = int(m.group(1)), int(m.group(2))
+    if max(a, b) < 6 or a == b: return 0   # set non terminé (abandon)
+    return 1 if a > b else -1
+
+def match_long(q):
+    _, _, _, dec, ret = parse_score(q.score, q.best_of)
+    lim = 240 if q.best_of == 5 else 150
+    return bool(dec) or (q.minutes == q.minutes and q.minutes >= lim)
+
+def contexte(m):
+    """Colonnes : match précédent du joueur dans le même tournoi (long ou non), fin de tournoi, 1er set."""
+    m = m.sort_values(["jour", "date"]).copy()
+    prev_long, prev_court = [], []
+    last = None
+    for q in m.itertuples():
+        same = last is not None and last.tournoi == q.tournoi and last.date == q.date and 0 <= q.jour - last.jour <= 2
+        prev_long.append(same and match_long(last)); prev_court.append(same and not match_long(last))
+        last = q
+    m["apres_long"] = prev_long; m["apres_court"] = prev_court
+    m["fin_tournoi"] = m.tour_tab.isin(FIN)
+    ps = m.score.map(premier_set)
+    m["set1"] = np.where(ps == 0, 0, np.where(m.victoire, ps, -ps))   # +1 : le joueur a gagné le 1er set
+    return m
+
+def physique(x):
+    rows = []
+    for nom, k in (("Le lendemain d'un match long", x.apres_long), ("Le lendemain d'un match rapide", x.apres_court),
+                   ("Premiers tours", ~x.fin_tournoi), ("Quarts de finale et après", x.fin_tournoi)):
+        g = x[k]
+        if len(g): rows.append({"nom": nom, "matchs": int(len(g)), "pct_bons": round(g.victoire.mean() * 100, 1),
+                                "bilan": f"{int(g.victoire.sum())}-{int(len(g) - g.victoire.sum())}",
+                                "ecart": round(float(g.victoire.sum() - g.p_joueur.sum()), 1)})
+    longs = x[[match_long(q) for q in x.itertuples()]]
+    if len(longs): rows.append({"nom": "Matchs longs (set décisif ou plus de 2 h 30)", "matchs": int(len(longs)),
+                                "pct_bons": round(longs.victoire.mean() * 100, 1),
+                                "bilan": f"{int(longs.victoire.sum())}-{int(len(longs) - longs.victoire.sum())}",
+                                "ecart": round(float(longs.victoire.sum() - longs.p_joueur.sum()), 1)})
+    return rows
+
+def retournements(x):
+    """[victoires après avoir perdu le 1er set, matchs où il a perdu le 1er set,
+        défaites après avoir gagné le 1er set, matchs où il a gagné le 1er set]"""
+    p, g = x[x.set1 == -1], x[x.set1 == 1]
+    return [int(p.victoire.sum()), int(len(p)), int((~g.victoire).sum()), int(len(g))]
+
 def bloc(m, key):
     g = m.groupby(key, sort=False).agg(matchs=("bon", "size"), bons=("bon", "sum"), victoires=("victoire", "sum"),
                                        attendu=("p_joueur", "sum")).reset_index()
@@ -145,6 +198,7 @@ for tour in ["atp", "wta"]:
     noms = joueurs(tour)
     P = predictions(tour)
     moy = round(float((P.p_gagnant > .5).mean() * 100), 1)
+    ps = P.score.map(premier_set); moy_remontee = round(float((ps == -1).sum() / (ps != 0).sum() * 100), 1)
     Pc = P.assign(victoire=True, surf=P.surface.map(SURF).fillna("Autre"))
     moy_service = service_par_surface(cotes(Pc))   # moyenne d'un joueur du circuit (vainqueurs et perdants confondus)
     Pl = P.assign(victoire=False, surf=P.surface.map(SURF).fillna("Autre"))
@@ -164,6 +218,7 @@ for tour in ["atp", "wta"]:
         m["adversaire"] = m.perdant.where(m.victoire, m.gagnant)
         m = cotes(m)
         m["tranche_adv"] = m.o_rank.map(tranche)
+        m = contexte(m)
         def chiffres(x):
             fav = x.p_joueur > .5
             return {"matchs": int(len(x)), "pct_bons": round(x.bon.mean() * 100, 1),
@@ -172,7 +227,8 @@ for tour in ["atp", "wta"]:
                     "bons_quand_outsider": round((~x[~fav].victoire).mean() * 100, 1) if (~fav).any() else None,
                     "victoires": int(x.victoire.sum()), "attendues": round(float(x.p_joueur.sum()), 1),
                     "service": service_par_surface(x), "moments": moments(x),
-                    **dict(zip(("adversaires", "surprises"), adversaires(x)))}
+                    **dict(zip(("adversaires", "surprises"), adversaires(x))),
+                    "physique": physique(x), "retournements": retournements(x)}
         def rates(x, n):
             r = x[~x.bon].assign(ecart=lambda z: (z.p_gagnant - .5).abs()).sort_values("ecart", ascending=False).head(n)
             return [{"date": int(q.date), "tournoi": q.tournoi, "tour": q.tour_tab, "adversaire": q.adversaire,
@@ -182,13 +238,13 @@ for tour in ["atp", "wta"]:
         rate = m[~m.bon].assign(ecart=lambda x: (x.p_gagnant - .5).abs()).sort_values("ecart", ascending=False).head(5)
         out.append({
             "id": slug(j), "nom": j, "rang_elo": rang, "circuit": tour.upper(), "depuis": DEPUIS,
-            "moyenne_circuit": moy, "moyenne_service": moy_service, "matchs": int(len(m)), "pct_bons": round(m.bon.mean() * 100, 1),
+            "moyenne_circuit": moy, "moyenne_service": moy_service, "moyenne_remontee": moy_remontee, "matchs": int(len(m)), "pct_bons": round(m.bon.mean() * 100, 1),
             "pct_victoires": round(m.victoire.mean() * 100, 1), "pct_favori": round((m.p_joueur > .5).mean() * 100, 1),
             "bons_quand_favori": round(m[m.p_joueur > .5].victoire.mean() * 100, 1) if (m.p_joueur > .5).any() else None,
             "bons_quand_outsider": round((~m[m.p_joueur <= .5].victoire).mean() * 100, 1) if (m.p_joueur <= .5).any() else None,
             "saisons": sorted(bloc(m, "annee"), key=lambda x: x["nom"]),
             "surfaces": bloc(m, "surf"), "categories": bloc(m, "categorie"), "tournois": bloc(m, "tournoi"),
-            "annees": annees, **{k: v for k, v in chiffres(m).items() if k in ("victoires", "attendues", "service", "moments", "adversaires", "surprises")},
+            "annees": annees, **{k: v for k, v in chiffres(m).items() if k in ("victoires", "attendues", "service", "moments", "adversaires", "surprises", "physique", "retournements")},
             "plus_gros_rates": [{"date": int(r.date), "tournoi": r.tournoi, "tour": r.tour_tab, "adversaire": r.adversaire,
                                  "victoire": bool(r.victoire), "score": str(r.score),
                                  "proba_joueur": round(float(r.p_joueur) * 100)} for r in rate.itertuples()],
@@ -198,7 +254,7 @@ json.dump(out, open(os.path.join(DATA, "stats_joueurs.json"), "w"), ensure_ascii
 # Version compacte pour la page : listes [nom, matchs, %, bilan], tournois joués au moins 2 fois (25 au plus)
 def compact(x, min_tn=2, max_tn=25):
     y = dict(x)
-    for k in ("saisons", "surfaces", "categories", "tournois", "adversaires"):
+    for k in ("saisons", "surfaces", "categories", "tournois", "adversaires", "physique"):
         if k not in x: continue
         rows = x[k] if k != "tournois" else [r for r in x[k] if r["matchs"] >= min_tn][:max_tn]
         y[k] = [[r["nom"], r["matchs"], r["pct_bons"], r["bilan"], r.get("ecart")] for r in rows]
