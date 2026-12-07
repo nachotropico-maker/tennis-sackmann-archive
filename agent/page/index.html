@@ -232,11 +232,12 @@ input[type=search]{border:1px solid var(--line);background:var(--surface);border
   <main id="view" aria-live="polite"></main>
 </div>
 
+<script src="joueurs.js"></script>
 <script>
 const SURF = {Hard:"Dur", Clay:"Terre battue", Grass:"Gazon"};
 const MONTHS = ["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."];
 const DAYS = ["dimanche","lundi","mardi","mercredi","jeudi","vendredi","samedi"];
-const state = {view:"jour", tour:"all", day:null, days:[], matches:{}, bilan:null, modele:null, rank:{}, rankTour:"atp", rankSurf:"global", q:"", joueurs:[], openJ:null, allTn:false, db:null, err:null, loaded:false};
+const state = {view:"jour", tour:"all", day:null, days:[], matches:{}, bilan:null, modele:null, rank:{}, rankTour:"atp", rankSurf:"global", q:"", joueurs:[], openJ:null, allTn:false, jq:"", jsort:"elo", jmax:30, db:null, err:null, loaded:false};
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const pct = x => x == null ? "–" : Math.round(x * 100) + " %";
@@ -488,17 +489,33 @@ function jNorm(j){
   return out;
 }
 function viewJoueurs(){
-  const js = state.joueurs.filter(j => state.tour === "all" || j.circuit.toLowerCase() === state.tour);
   if(!state.joueurs.length) return `<div class="empty">Statistiques des joueurs indisponibles pour l'instant.</div>`;
-  return `<div class="toolbar"><p class="note" style="margin:0;max-width:560px">Part des matchs où le favori de l'agent a gagné, depuis janvier 2024. Le modèle n'a jamais vu ces résultats : il a été réglé sur 2012-2022. Touche un joueur pour voir le détail.</p>${tourSeg()}</div>
-  <div class="jlist">${js.map(j => { const open = state.openJ === j.id; return `<article class="jrow" data-open="${open ? 1 : 0}">
+  const q = state.jq.trim().toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+  let js = state.joueurs.filter(j => (state.tour === "all" || j.circuit.toLowerCase() === state.tour)
+    && (!q || j.nom.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").includes(q)));
+  const by = {elo:(a,b) => (a.circuit === b.circuit ? 0 : a.circuit < b.circuit ? -1 : 1) * (state.tour === "all" ? 0 : 1) || (a.rang_elo ?? 999) - (b.rang_elo ?? 999),
+              pct:(a,b) => b.pct_bons - a.pct_bons, bas:(a,b) => a.pct_bons - b.pct_bons, matchs:(a,b) => b.matchs - a.matchs}[state.jsort];
+  js = [...js].sort(by);
+  if(state.jsort === "pct" || state.jsort === "bas") js = js.filter(j => j.matchs >= 30).concat(js.filter(j => j.matchs < 30));
+  const shown = q ? js : js.slice(0, state.jmax);
+  const atp = state.joueurs.find(x => x.circuit === "ATP"), wta = state.joueurs.find(x => x.circuit === "WTA");
+  return `<p class="note" style="margin:0">Part des matchs où le favori de l'agent a gagné, depuis janvier 2024, pour les 120 premiers du classement Elo de chaque circuit. Le modèle n'a jamais vu ces résultats : il a été réglé sur 2012-2022. Touche un joueur pour voir le détail.</p>
+  <div class="toolbar">
+    <div style="display:flex;gap:10px;flex-wrap:wrap">${tourSeg()}
+      <div class="seg" role="group" aria-label="Trier">${[["elo","Classement Elo"],["pct","Plus prévisibles"],["bas","Moins prévisibles"],["matchs","Matchs"]].map(([k,l]) => `<button data-js="${k}" aria-pressed="${state.jsort===k}">${l}</button>`).join("")}</div>
+    </div>
+    <label for="jq" style="position:absolute;left:-9999px">Chercher un joueur</label>
+    <input type="search" id="jq" placeholder="Chercher un joueur…" value="${esc(state.jq)}">
+  </div>
+  <div class="jlist">${shown.map(j => { const open = state.openJ === j.id; const few = j.matchs < 30; return `<article class="jrow" data-open="${open ? 1 : 0}">
     <button data-j="${esc(j.id)}" aria-expanded="${open}">
-      <span class="jname">${esc(j.nom)}<small>${esc(j.circuit)} · ${j.matchs} matchs</small></span>
-      <span class="jpct" style="color:${jColor(j.pct_bons)}">${jFmt(j.pct_bons)}<small> %</small></span>
+      <span class="jname">${esc(j.nom)}<small>${j.rang_elo ? "n° " + j.rang_elo + " Elo " : ""}${esc(j.circuit)} · ${j.matchs} matchs${few ? " · échantillon réduit" : ""}</small></span>
+      <span class="jpct" style="color:${jColor(j.pct_bons)}${few ? ";opacity:.6" : ""}">${jFmt(j.pct_bons)}<small> %</small></span>
       <span class="jtrack" aria-hidden="true"><span class="f" style="width:${j.pct_bons}%;background:${jColor(j.pct_bons)}"></span><span class="m" style="left:${j.moyenne_circuit}%"></span></span>
       <span class="jmeta"><span>${jFmt(j.pct_victoires)} % de victoires · favori ${jFmt(j.pct_favori)} % du temps</span><span>${open ? "Fermer ▴" : "Détail ▾"}</span></span>
-    </button>${open ? jDetail(j) : ""}</article>`; }).join("")}</div>
-  <p class="note">Trait vertical : moyenne de l'agent sur tout le circuit (${state.joueurs[0] ? jFmt(state.joueurs.find(x => x.circuit === "ATP")?.moyenne_circuit) + " % ATP, " + jFmt(state.joueurs.find(x => x.circuit === "WTA")?.moyenne_circuit) + " % WTA" : ""}). Plus un joueur gagne souvent quand il est favori, plus l'agent a raison avec lui.</p>`;
+    </button>${open ? jDetail(j) : ""}</article>`; }).join("") || `<div class="empty">Aucun joueur ne correspond.</div>`}</div>
+  ${!q && js.length > shown.length ? `<p style="text-align:center;margin:0"><button class="linkbtn" data-jmore>Voir ${Math.min(30, js.length - shown.length)} joueurs de plus (${js.length - shown.length} restants)</button></p>` : ""}
+  <p class="note">Trait vertical : moyenne de l'agent sur tout le circuit (${atp ? jFmt(atp.moyenne_circuit) + " % ATP" : ""}${wta ? ", " + jFmt(wta.moyenne_circuit) + " % WTA" : ""}). Moins de 30 matchs depuis 2024 : échantillon réduit, à lire avec prudence. Plus un joueur gagne souvent quand il est favori, plus l'agent a raison avec lui.</p>`;
 }
 
 function viewRank(){
@@ -716,6 +733,10 @@ function bind(){
   if(p) p.onclick = () => { if(i < state.days.length-1){ state.day = state.days[i+1].date; loadMatches(state.day); } };
   if(n) n.onclick = () => { if(i > 0){ state.day = state.days[i-1].date; loadMatches(state.day); } };
   document.querySelectorAll("[data-j]").forEach(b => b.onclick = () => { state.openJ = state.openJ === b.dataset.j ? null : b.dataset.j; state.allTn = false; render(); const el = document.querySelector(`[data-j="${b.dataset.j}"]`); if(el && state.openJ) el.scrollIntoView({block:"start", behavior:"smooth"}); });
+  document.querySelectorAll("[data-js]").forEach(b => b.onclick = () => { state.jsort = b.dataset.js; state.jmax = 30; render(); });
+  const jm = document.querySelector("[data-jmore]"); if(jm) jm.onclick = () => { state.jmax += 30; render(); };
+  const jq = document.getElementById("jq");
+  if(jq) jq.oninput = () => { state.jq = jq.value; const pos = jq.selectionStart; render(); const n2 = document.getElementById("jq"); n2.focus(); n2.setSelectionRange(pos,pos); };
   const at = document.querySelector("[data-alltn]"); if(at) at.onclick = () => { state.allTn = !state.allTn; render(); };
   document.querySelectorAll("[data-rt]").forEach(b => b.onclick = () => { state.rankTour = b.dataset.rt; render(); });
   document.querySelectorAll("[data-rs]").forEach(b => b.onclick = () => { state.rankSurf = b.dataset.rs; render(); });
@@ -741,6 +762,7 @@ function loadMatches(date){
 }
 
 (async function init(){
+  if(Array.isArray(window.JOUEURS_STATS)) state.joueurs = window.JOUEURS_STATS.map(jNorm);
   route();
   const timer = setTimeout(() => { if(!state.loaded){ state.err = "Les données ne répondent pas encore. Réessaie dans un instant."; render(); } }, 10000);
   let db = null;
@@ -757,7 +779,7 @@ function loadMatches(date){
   }, e => { clearTimeout(timer); state.loaded = true; state.err = null; render(); });
   db.doc("meta/bilan").onSnapshot(s => { state.bilan = s.exists ? s.data() : null; render(); }, () => {});
   db.doc("meta/modele").onSnapshot(s => { state.modele = s.exists ? s.data() : null; render(); }, () => {});
-  db.collection("joueurs").onSnapshot(s => { state.joueurs = s.docs.map(d => jNorm(d.data())).sort((a,b) => b.pct_bons - a.pct_bons); if(state.view === "joueurs") render(); }, () => {});
+  if(!state.joueurs.length) db.collection("joueurs").onSnapshot(s => { state.joueurs = s.docs.map(d => jNorm(d.data())); if(state.view === "joueurs") render(); }, () => {});
   ["atp","wta"].forEach(t => db.doc("classements/" + t).onSnapshot(s => { state.rank[t] = s.exists ? (s.data().lignes || []) : []; if(state.view === "classements") render(); }, () => {}));
 })();
 </script>

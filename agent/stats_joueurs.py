@@ -1,15 +1,17 @@
 """% de bons pronos de l'agent, joueur par joueur (onglet « Joueurs » de la page).
 Chaque match du circuit principal depuis 2024 est prédit par le modèle entraîné sur 2012-2022 seulement (il ne connaît
 pas ces résultats). Un bon prono = le favori de l'agent a gagné.
-Usage : python agent/stats_joueurs.py   -> agent/data/stats_joueurs.json (un document par joueur)"""
+Joueurs : les 120 premiers du classement Elo de chaque circuit (comme l'onglet « Classements Elo »).
+Usage : python agent/stats_joueurs.py   -> agent/data/stats_joueurs.json + agent/page/joueurs.js (chargé par la page)"""
 import json, os, re, unicodedata
 import numpy as np, pandas as pd
 from sklearn.linear_model import LogisticRegression
 from features import State, FEATURES, load_all, tourney_country
-from engine import DATA
+from engine import DATA, Model, ROOT
 
-JOUEURS = {"atp": ["Jannik Sinner", "Carlos Alcaraz", "Alexander Zverev", "Novak Djokovic", "Flavio Cobolli"],
-           "wta": ["Aryna Sabalenka", "Iga Swiatek", "Coco Gauff", "Elena Rybakina", "Jasmine Paolini"]}
+def joueurs(tour, n=120):
+    """Les n premiers du classement Elo (même liste que classements/atp et classements/wta)."""
+    return [(i + 1, r["nom"]) for i, r in enumerate(Model(tour).rankings(150)[:n])]
 DEPUIS = 20240101
 NIV = {"G": "Grand Chelem", "M": "Masters 1000", "PM": "WTA 1000", "P": "WTA 500", "A": "ATP 250 / 500",
        "I": "WTA 250", "F": "Masters de fin d'année", "D": "Coupe Davis / BJK Cup", "O": "Jeux olympiques"}
@@ -57,11 +59,14 @@ def bloc(m, key):
              "bilan": f"{int(r.victoires)}-{int(r.matchs - r.victoires)}"} for _, r in g.iterrows()]
 
 out = []
-for tour, noms in JOUEURS.items():
+for tour in ["atp", "wta"]:
+    noms = joueurs(tour)
     P = predictions(tour)
     moy = round(float((P.p_gagnant > .5).mean() * 100), 1)
-    for j in noms:
+    for rang, j in noms:
         m = P[(P.gagnant == j) | (P.perdant == j)].copy()
+        if m.empty:
+            continue
         m["victoire"] = m.gagnant == j
         m["p_joueur"] = m.p_gagnant.where(m.victoire, 1 - m.p_gagnant)
         m["bon"] = m.p_gagnant > .5
@@ -72,7 +77,7 @@ for tour, noms in JOUEURS.items():
         m["adversaire"] = m.perdant.where(m.victoire, m.gagnant)
         rate = m[~m.bon].assign(ecart=lambda x: (x.p_gagnant - .5).abs()).sort_values("ecart", ascending=False).head(5)
         out.append({
-            "id": slug(j), "nom": j, "circuit": tour.upper(), "depuis": DEPUIS,
+            "id": slug(j), "nom": j, "rang_elo": rang, "circuit": tour.upper(), "depuis": DEPUIS,
             "moyenne_circuit": moy, "matchs": int(len(m)), "pct_bons": round(m.bon.mean() * 100, 1),
             "pct_victoires": round(m.victoire.mean() * 100, 1), "pct_favori": round((m.p_joueur > .5).mean() * 100, 1),
             "bons_quand_favori": round(m[m.p_joueur > .5].victoire.mean() * 100, 1) if (m.p_joueur > .5).any() else None,
@@ -85,4 +90,16 @@ for tour, noms in JOUEURS.items():
         })
 out.sort(key=lambda x: -x["pct_bons"])
 json.dump(out, open(os.path.join(DATA, "stats_joueurs.json"), "w"), ensure_ascii=False, indent=1)
-for o in out: print(o["nom"], o["matchs"], o["pct_bons"], [ (s["nom"], s["pct_bons"]) for s in o["saisons"]])
+# Version compacte pour la page : listes [nom, matchs, %, bilan], tournois joués au moins 2 fois (25 au plus)
+def compact(x):
+    y = dict(x)
+    for k in ("saisons", "surfaces", "categories", "tournois"):
+        rows = x[k] if k != "tournois" else [r for r in x[k] if r["matchs"] >= 2][:25]
+        y[k] = [[r["nom"], r["matchs"], r["pct_bons"], r["bilan"]] for r in rows]
+    y["plus_gros_rates"] = [[r["date"], r["tournoi"], r["tour"], r["adversaire"], int(r["victoire"]), r["score"], r["proba_joueur"]]
+                            for r in x["plus_gros_rates"]]
+    return y
+js = json.dumps([compact(x) for x in out], ensure_ascii=False, separators=(",", ":"))
+open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "page", "joueurs.js"), "w").write(
+    "/* Généré par agent/stats_joueurs.py — ne pas modifier à la main. */\nwindow.JOUEURS_STATS=" + js + ";\n")
+print(len(out), "joueurs ;", len(js) // 1024, "Ko")

@@ -72,3 +72,6 @@ Le **tennis est le sujet principal** de la conversation de développement (déci
 - Publié dans la base de la page, collection `joueurs` (format compact : listes [nom, matchs, %, bilan]) ; onglet « Joueurs » : clic sur un joueur = détail dépliable.
 - 10 joueurs pour commencer (Sinner, Alcaraz, Zverev, Djokovic, Cobolli ; Sabalenka, Swiatek, Gauff, Rybakina, Paolini). Moyenne de l'agent depuis 2024 : 66,1 % ATP, 65,9 % WTA.
 - Pour ajouter des joueurs : éditer JOUEURS dans stats_joueurs.py, relancer, réécrire les documents `joueurs/<id>`.
+- Étendu le 07/12 aux 120 premiers du classement Elo de chaque circuit (240 joueurs). Les données sont dans le fichier agent/page/joueurs.js publié avec la page (index.html + joueurs.js) ; la collection `joueurs` de la base (10 joueurs) ne sert plus que de secours.
+- Onglet : recherche, tri (classement Elo, plus / moins prévisibles, matchs), 30 joueurs puis « voir plus ». Moins de 30 matchs = échantillon réduit.
+- Mise à jour : relancer stats_joueurs.py puis republier index.html + joueurs.js (publish_files, mode patch). Toujours publier les DEUX fichiers.
