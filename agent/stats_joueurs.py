@@ -6,7 +6,7 @@ Usage : python agent/stats_joueurs.py   -> agent/data/stats_joueurs.json + agent
 import json, os, re, unicodedata
 import numpy as np, pandas as pd
 from sklearn.linear_model import LogisticRegression
-from features import State, FEATURES, load_all, tourney_country
+from features import State, FEATURES, load_all, tourney_country, parse_score
 from engine import DATA, Model, ROOT
 
 def joueurs(tour, n=120):
@@ -59,6 +59,7 @@ def predictions(tour):
                                      tourney_country(r.tourney_name), r.tourney_name)
             rows.append({"date": int(r.tourney_date), "tournoi": r.tourney_name, "niveau": str(r.tourney_level), "surface": r.surf,
                          "tour_tab": r.round, "score": r.score, "gagnant": r.winner_name, "perdant": r.loser_name,
+                         "best_of": r.best_of, "w_rank": r.winner_rank, "l_rank": r.loser_rank,
                          **{c: getattr(r, c) for c in STATS}, **f})
         st.update(r)
     X = pd.DataFrame(rows)
@@ -76,7 +77,7 @@ SV_LABELS = ["matchs_stats", "premieres", "pts_1re", "pts_2e", "aces", "doubles_
 def cotes(m):
     """Colonnes « joueur » (j_) et « adversaire » (o_) à partir des colonnes vainqueur / perdant."""
     out = {}
-    for c in ("ace", "df", "svpt", "1stIn", "1stWon", "2ndWon", "bpSaved", "bpFaced"):
+    for c in ("ace", "df", "svpt", "1stIn", "1stWon", "2ndWon", "bpSaved", "bpFaced", "rank"):
         out["j_" + c] = np.where(m.victoire, m["w_" + c], m["l_" + c])
         out["o_" + c] = np.where(m.victoire, m["l_" + c], m["w_" + c])
     return m.assign(**out)
@@ -98,6 +99,38 @@ def service_par_surface(x):
     for sf in ("Dur", "Terre battue", "Gazon"):
         d[sf] = service(x[x.surf == sf])
     return {k: v for k, v in d.items() if v}
+
+TRANCHES = [(10, "Top 10"), (50, "11e à 50e"), (100, "51e à 100e"), (10**6, "Au-delà de la 100e place")]
+
+def tranche(r):
+    if r != r or not r: return "Classement inconnu"
+    for lim, nom in TRANCHES:
+        if r <= lim: return nom
+
+def moments(x):
+    """Tie-breaks, sets décisifs, balles de break : [tb gagnés, tb perdus, sets décisifs gagnés, perdus,
+    BP sauvées, BP subies, BP converties, BP obtenues]."""
+    tbw = tbl = dw = dl = 0
+    for q in x.itertuples():
+        _, a, b, dec, ret = parse_score(q.score, q.best_of)
+        if ret: continue
+        if q.victoire: tbw += a; tbl += b; dw += bool(dec)
+        else: tbw += b; tbl += a; dl += bool(dec)
+    y = x.dropna(subset=["j_bpFaced", "o_bpFaced"])
+    return [int(tbw), int(tbl), int(dw), int(dl), int(y.j_bpSaved.sum()), int(y.j_bpFaced.sum()),
+            int((y.o_bpFaced - y.o_bpSaved).sum()), int(y.o_bpFaced.sum())]
+
+def adversaires(x):
+    """Bilan selon le classement ATP / WTA de l'adversaire le jour du match, et surprises."""
+    rows = []
+    for _, nom in TRANCHES + [(0, "Classement inconnu")]:
+        g = x[x.tranche_adv == nom]
+        if len(g): rows.append({"nom": nom, "matchs": int(len(g)), "pct_bons": round(g.victoire.mean() * 100, 1),
+                                "bilan": f"{int(g.victoire.sum())}-{int(len(g) - g.victoire.sum())}",
+                                "ecart": round(float(g.victoire.sum() - g.p_joueur.sum()), 1)})
+    k = x.dropna(subset=["j_rank", "o_rank"])
+    moins = k[k.o_rank > k.j_rank]; mieux = k[k.o_rank < k.j_rank]
+    return rows, [int((~moins.victoire).sum()), int(len(moins)), int(mieux.victoire.sum()), int(len(mieux))]
 
 def bloc(m, key):
     g = m.groupby(key, sort=False).agg(matchs=("bon", "size"), bons=("bon", "sum"), victoires=("victoire", "sum"),
@@ -130,6 +163,7 @@ for tour in ["atp", "wta"]:
         m["surf"] = m.surface.map(SURF).fillna("Autre")
         m["adversaire"] = m.perdant.where(m.victoire, m.gagnant)
         m = cotes(m)
+        m["tranche_adv"] = m.o_rank.map(tranche)
         def chiffres(x):
             fav = x.p_joueur > .5
             return {"matchs": int(len(x)), "pct_bons": round(x.bon.mean() * 100, 1),
@@ -137,7 +171,8 @@ for tour in ["atp", "wta"]:
                     "bons_quand_favori": round(x[fav].victoire.mean() * 100, 1) if fav.any() else None,
                     "bons_quand_outsider": round((~x[~fav].victoire).mean() * 100, 1) if (~fav).any() else None,
                     "victoires": int(x.victoire.sum()), "attendues": round(float(x.p_joueur.sum()), 1),
-                    "service": service_par_surface(x)}
+                    "service": service_par_surface(x), "moments": moments(x),
+                    **dict(zip(("adversaires", "surprises"), adversaires(x)))}
         def rates(x, n):
             r = x[~x.bon].assign(ecart=lambda z: (z.p_gagnant - .5).abs()).sort_values("ecart", ascending=False).head(n)
             return [{"date": int(q.date), "tournoi": q.tournoi, "tour": q.tour_tab, "adversaire": q.adversaire,
@@ -153,7 +188,7 @@ for tour in ["atp", "wta"]:
             "bons_quand_outsider": round((~m[m.p_joueur <= .5].victoire).mean() * 100, 1) if (m.p_joueur <= .5).any() else None,
             "saisons": sorted(bloc(m, "annee"), key=lambda x: x["nom"]),
             "surfaces": bloc(m, "surf"), "categories": bloc(m, "categorie"), "tournois": bloc(m, "tournoi"),
-            "annees": annees, **{k: v for k, v in chiffres(m).items() if k in ("victoires", "attendues", "service")},
+            "annees": annees, **{k: v for k, v in chiffres(m).items() if k in ("victoires", "attendues", "service", "moments", "adversaires", "surprises")},
             "plus_gros_rates": [{"date": int(r.date), "tournoi": r.tournoi, "tour": r.tour_tab, "adversaire": r.adversaire,
                                  "victoire": bool(r.victoire), "score": str(r.score),
                                  "proba_joueur": round(float(r.p_joueur) * 100)} for r in rate.itertuples()],
@@ -163,7 +198,7 @@ json.dump(out, open(os.path.join(DATA, "stats_joueurs.json"), "w"), ensure_ascii
 # Version compacte pour la page : listes [nom, matchs, %, bilan], tournois joués au moins 2 fois (25 au plus)
 def compact(x, min_tn=2, max_tn=25):
     y = dict(x)
-    for k in ("saisons", "surfaces", "categories", "tournois"):
+    for k in ("saisons", "surfaces", "categories", "tournois", "adversaires"):
         if k not in x: continue
         rows = x[k] if k != "tournois" else [r for r in x[k] if r["matchs"] >= min_tn][:max_tn]
         y[k] = [[r["nom"], r["matchs"], r["pct_bons"], r["bilan"], r.get("ecart")] for r in rows]

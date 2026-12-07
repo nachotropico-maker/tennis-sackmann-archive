@@ -480,6 +480,36 @@ function jDiv(rows){
     <span class="t jdiv" role="img" aria-label="${esc(r.nom)} : ${jSigned(e)} victoires par rapport aux attentes"><span style="left:${e >= 0 ? 50 : 50 - w}%;width:${w}%;background:${e >= 0 ? "var(--good)" : "var(--bad)"}"></span><i style="left:50%"></i></span>
     <span class="p" style="color:${e >= 0 ? "var(--good)" : "var(--bad)"}">${jSigned(e)}</span></div>`; }).join("")}</div>`;
 }
+function jMoments(j, d, per){
+  const m = d.moments; if(!m) return "";
+  const [tbw, tbl, dw, dl, bps, bpf, bpc, bpo] = m, mo = (j.moyenne_service || {}).Toutes || [];
+  const pc = (a, b) => b ? a / b * 100 : null;
+  const card = (titre, v, base, detail) => { const dlt = v != null && base != null ? v - base : null;
+    return `<div class="jkpi"><div class="v">${v == null ? "–" : jFmt(Math.round(v * 10) / 10) + " %"}</div><div class="l">${titre}<br>${detail}${dlt != null ? ` · <span style="color:${dlt > 2 ? "var(--good)" : dlt < -2 ? "var(--bad)" : "var(--muted)"}">${jSigned(Math.round(dlt * 10) / 10)} pt${Math.abs(dlt) >= 2 ? "s" : ""} vs moyenne</span>` : ""}</div></div>`; };
+  return `<div class="jsec"><h3>Les moments qui comptent${per}</h3>
+    <div class="jkpis">
+      ${card("Tie-breaks gagnés", pc(tbw, tbw + tbl), 50, `${tbw} gagnés, ${tbl} perdus`)}
+      ${card("Sets décisifs gagnés", pc(dw, dw + dl), 50, `${dw} gagnés, ${dl} perdus`)}
+      ${card("Balles de break sauvées", pc(bps, bpf), mo[8], `${bps} sur ${bpf}`)}
+      ${card("Balles de break converties", pc(bpc, bpo), mo[9], `${bpc} sur ${bpo}`)}
+    </div>
+    <p class="note">Moyenne : 50 % pour les tie-breaks et les sets décisifs (il y a toujours un gagnant et un perdant), moyenne du circuit ${esc(j.circuit)} depuis 2024 pour les balles de break. Notre test du 7 décembre a montré que ces chiffres changent beaucoup d'une saison à l'autre : une très bonne saison sur les points importants est souvent suivie d'une saison normale.</p></div>`;
+}
+function jAdv(d, per){
+  if(!d.adversaires || !d.adversaires.length) return "";
+  const s = d.surprises || [0,0,0,0];
+  const rows = d.adversaires.map(r => ({...r}));
+  return `<div class="jsec"><h3>Contre qui il gagne${per}</h3>
+    <div class="jbars">${rows.map(r => `<div class="jbar${r.matchs < 4 ? " few" : ""}">
+      <span class="lab">${esc(r.nom)} <small>${r.matchs} m. · ${esc(r.bilan)} · ${jSigned(r.ecart)} vs attendu</small></span>
+      <span class="t" role="img" aria-label="${esc(r.nom)} : ${jFmt(r.pct_bons)} % de victoires"><span style="width:${r.pct_bons}%;background:${(r.ecart || 0) >= 0 ? "var(--good)" : "var(--bad)"}"></span><i style="left:50%"></i></span>
+      <span class="p">${jFmt(r.pct_bons)} %</span></div>`).join("")}</div>
+    <div class="jkpis" style="margin-top:10px">
+      <div class="jkpi"><div class="v">${s[1] ? jFmt(Math.round(s[0] / s[1] * 1000) / 10) + " %" : "–"}</div><div class="l">de défaites contre des joueurs moins bien classés (${s[0]} sur ${s[1]} matchs)</div></div>
+      <div class="jkpi"><div class="v">${s[3] ? jFmt(Math.round(s[2] / s[3] * 1000) / 10) + " %" : "–"}</div><div class="l">de victoires contre des joueurs mieux classés (${s[2]} sur ${s[3]} matchs)</div></div>
+    </div>
+    <p class="note">Classement ${"ATP / WTA"} de l'adversaire le jour du match. % de victoires dans chaque tranche ; barre verte si le joueur a fait mieux que prévu par l'agent contre ces adversaires, rouge sinon. Trait vertical : 50 %. « Classement inconnu » : matchs récents saisis sans le classement.</p></div>`;
+}
 function jPerf(j, d, y){
   const e = d.victoires - d.attendues;
   const sv = d.service || {}, mo = j.moyenne_service || {};
@@ -495,6 +525,8 @@ function jPerf(j, d, y){
     <div class="jsec"><h3>Par catégorie de tournoi${per}</h3>${jDiv(d.categories)}</div>
     <div class="jsec"><h3>Par tournoi${per}</h3>${jDiv((state.allTn ? d.tournois : d.tournois.slice(0, 10)))}
       ${d.tournois.length > 10 ? `<p style="margin:8px 0 0"><button class="linkbtn" data-alltn>${state.allTn ? "Voir seulement les 10 principaux" : "Voir les " + d.tournois.length + " tournois"}</button></p>` : ""}</div>
+    ${jMoments(j, d, per)}
+    ${jAdv(d, per)}
     <div class="jsec"><h3>Service et retour${per}</h3>
       ${a ? `<div class="seg" role="group" aria-label="Surface" style="margin-bottom:8px">${surfs.map(x => `<button data-jsurf="${esc(x)}" aria-pressed="${x === k}">${x === "Terre battue" ? "Terre" : esc(x)}</button>`).join("")}</div>
       <div class="ftab"><table class="jsv"><thead><tr><th></th><th class="n">${esc(j.nom.split(" ").slice(-1)[0])}</th><th class="n">Moyenne ${esc(j.circuit)}</th><th class="n">Écart</th></tr></thead><tbody>
@@ -542,7 +574,7 @@ function jLink(n){
 function jNorm(j){
   const bar = r => Array.isArray(r) ? {nom:r[0], matchs:r[1], pct_bons:r[2], bilan:r[3], ecart:r[4]} : r;
   const out = {...j};
-  ["saisons","surfaces","categories","tournois"].forEach(k => out[k] = (j[k] || []).map(bar));
+  ["saisons","surfaces","categories","tournois","adversaires"].forEach(k => out[k] = (j[k] || []).map(bar));
   out.plus_gros_rates = (j.plus_gros_rates || []).map(r => Array.isArray(r) ? {date:r[0], tournoi:r[1], tour:r[2], adversaire:r[3], victoire:!!r[4], score:r[5], proba_joueur:r[6]} : r);
   if(j.annees){ out.annees = {}; Object.keys(j.annees).forEach(a => out.annees[a] = jNorm(j.annees[a])); }
   return out;
