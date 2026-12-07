@@ -122,8 +122,8 @@ def to_ord(yyyymmdd):
 # ---------- chargement complet ----------
 KEEP = ["tourney_name", "surface", "tourney_level", "tourney_date", "match_num", "winner_id", "winner_name",
         "loser_id", "loser_name", "score", "best_of", "round", "minutes", "winner_ioc", "loser_ioc", "court",
-        "w_ace", "w_svpt", "w_1stWon", "w_2ndWon", "w_bpSaved", "w_bpFaced",
-        "l_ace", "l_svpt", "l_1stWon", "l_2ndWon", "l_bpSaved", "l_bpFaced"]
+        "w_ace", "w_df", "w_svpt", "w_1stIn", "w_1stWon", "w_2ndWon", "w_bpSaved", "w_bpFaced",
+        "l_ace", "l_df", "l_svpt", "l_1stIn", "l_1stWon", "l_2ndWon", "l_bpSaved", "l_bpFaced"]
 
 
 def load_all(tour):

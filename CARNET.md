@@ -47,3 +47,9 @@ Le **tennis est le sujet principal** de la conversation de développement (déci
 - Tâche planifiée foot supprimée, GitHub Action API-Football et dossier foot/ retirés du dépôt (restent dans l'historique git), page Agent Foot supprimée.
 - Reste à faire par l'utilisateur : supprimer le secret API_FOOTBALL_KEY sur GitHub et, s'il le souhaite, son compte API-Football.
 - Les sections Foot ci-dessus sont conservées pour mémoire uniquement.
+
+### 07/12 — Test 5 : 2e balle et retour sur 2e balle (agent/exp_deuxieme_balle.py)
+- Variantes testées (entraînement 2012-2022, test 2023+) : ajout 2e balle + retour sur 2e ; détail complet 1re/2e ; détail à la place du global ; duels croisés.
+- Résultat : aucune amélioration nette (écarts ≤ 0,2 pt de précision, Brier identique, bruit statistique ±0,45 pt). Modèle inchangé.
+- Enseignement : quand on découpe, les poids les plus forts sont la solidité de SA 2e balle et le retour sur la 1re adverse (cohérent avec Bologne), mais l'info est déjà contenue dans service/retour globaux + Elo.
+- Utile en revanche pour l'explication des matchs (à afficher dans les raisons plus tard).
