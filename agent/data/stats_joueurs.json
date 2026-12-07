@@ -143,7 +143,7 @@
     "bilan": "62-6"
    },
    {
-    "nom": "ATP 250 / 500",
+    "nom": "ATP 500",
     "matchs": 30,
     "pct_bons": 90.0,
     "bilan": "27-3"
@@ -398,10 +398,10 @@
     "bilan": "54-5"
    },
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 55,
-    "pct_bons": 87.3,
-    "bilan": "49-6"
+    "nom": "ATP 500",
+    "matchs": 47,
+    "pct_bons": 89.4,
+    "bilan": "43-4"
    },
    {
     "nom": "Masters de fin d'année",
@@ -416,10 +416,22 @@
     "bilan": "5-1"
    },
    {
+    "nom": "Épreuves par équipes",
+    "matchs": 5,
+    "pct_bons": 80.0,
+    "bilan": "4-1"
+   },
+   {
     "nom": "Coupe Davis / BJK Cup",
     "matchs": 5,
     "pct_bons": 100.0,
     "bilan": "5-0"
+   },
+   {
+    "nom": "ATP 250",
+    "matchs": 3,
+    "pct_bons": 66.7,
+    "bilan": "2-1"
    },
    {
     "nom": "Autre",
@@ -944,16 +956,28 @@
     "bilan": "71-25"
    },
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 79,
-    "pct_bons": 69.6,
-    "bilan": "54-25"
-   },
-   {
     "nom": "Grand Chelem",
     "matchs": 65,
     "pct_bons": 89.2,
     "bilan": "55-10"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 53,
+    "pct_bons": 73.6,
+    "bilan": "38-15"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 15,
+    "pct_bons": 60.0,
+    "bilan": "9-6"
+   },
+   {
+    "nom": "ATP 250",
+    "matchs": 11,
+    "pct_bons": 63.6,
+    "bilan": "7-4"
    },
    {
     "nom": "Masters de fin d'année",
@@ -1271,10 +1295,10 @@
     "bilan": "18-5"
    },
    {
-    "nom": "WTA 250",
-    "matchs": 16,
-    "pct_bons": 75.0,
-    "bilan": "12-4"
+    "nom": "Épreuves par équipes",
+    "matchs": 15,
+    "pct_bons": 80.0,
+    "bilan": "12-3"
    },
    {
     "nom": "Jeux olympiques",
@@ -1293,6 +1317,12 @@
     "matchs": 3,
     "pct_bons": 100.0,
     "bilan": "3-0"
+   },
+   {
+    "nom": "WTA 250",
+    "matchs": 1,
+    "pct_bons": 0.0,
+    "bilan": "0-1"
    }
   ],
   "tournois": [
@@ -1545,15 +1575,21 @@
    },
    {
     "nom": "WTA 250",
-    "matchs": 16,
-    "pct_bons": 87.5,
-    "bilan": "13-3"
+    "matchs": 12,
+    "pct_bons": 83.3,
+    "bilan": "10-2"
    },
    {
     "nom": "Masters de fin d'année",
     "matchs": 8,
     "pct_bons": 62.5,
     "bilan": "6-2"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 4,
+    "pct_bons": 100.0,
+    "bilan": "3-1"
    },
    {
     "nom": "Coupe Davis / BJK Cup",
@@ -2060,16 +2096,28 @@
     "bilan": "22-14"
    },
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 24,
-    "pct_bons": 75.0,
-    "bilan": "19-5"
+    "nom": "ATP 250",
+    "matchs": 14,
+    "pct_bons": 85.7,
+    "bilan": "12-2"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 7,
+    "pct_bons": 57.1,
+    "bilan": "5-2"
    },
    {
     "nom": "Jeux olympiques",
     "matchs": 6,
     "pct_bons": 100.0,
     "bilan": "6-0"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 3,
+    "pct_bons": 66.7,
+    "bilan": "2-1"
    },
    {
     "nom": "Coupe Davis / BJK Cup",
@@ -2328,9 +2376,9 @@
    },
    {
     "nom": "WTA 250",
-    "matchs": 18,
-    "pct_bons": 66.7,
-    "bilan": "13-5"
+    "matchs": 16,
+    "pct_bons": 68.8,
+    "bilan": "12-4"
    },
    {
     "nom": "Masters de fin d'année",
@@ -2343,6 +2391,12 @@
     "matchs": 3,
     "pct_bons": 66.7,
     "bilan": "1-2"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 2,
+    "pct_bons": 50.0,
+    "bilan": "1-1"
    },
    {
     "nom": "Jeux olympiques",
@@ -2982,9 +3036,9 @@
    },
    {
     "nom": "WTA 250",
-    "matchs": 17,
-    "pct_bons": 70.6,
-    "bilan": "11-6"
+    "matchs": 14,
+    "pct_bons": 64.3,
+    "bilan": "9-5"
    },
    {
     "nom": "Jeux olympiques",
@@ -2997,6 +3051,12 @@
     "matchs": 5,
     "pct_bons": 100.0,
     "bilan": "3-2"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 3,
+    "pct_bons": 100.0,
+    "bilan": "2-1"
    }
   ],
   "tournois": [
@@ -3266,10 +3326,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 94,
-    "pct_bons": 73.4,
-    "bilan": "71-23"
+    "nom": "ATP 500",
+    "matchs": 68,
+    "pct_bons": 79.4,
+    "bilan": "51-17"
    },
    {
     "nom": "Masters 1000",
@@ -3282,6 +3342,18 @@
     "matchs": 46,
     "pct_bons": 84.8,
     "bilan": "35-11"
+   },
+   {
+    "nom": "ATP 250",
+    "matchs": 14,
+    "pct_bons": 71.4,
+    "bilan": "10-4"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 12,
+    "pct_bons": 41.7,
+    "bilan": "10-2"
    },
    {
     "nom": "Masters de fin d'année",
@@ -3593,10 +3665,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 51,
-    "pct_bons": 76.5,
-    "bilan": "28-23"
+    "nom": "ATP 250",
+    "matchs": 41,
+    "pct_bons": 78.0,
+    "bilan": "25-16"
    },
    {
     "nom": "Grand Chelem",
@@ -3609,6 +3681,12 @@
     "matchs": 14,
     "pct_bons": 64.3,
     "bilan": "4-10"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 10,
+    "pct_bons": 70.0,
+    "bilan": "3-7"
    },
    {
     "nom": "Coupe Davis / BJK Cup",
@@ -4169,12 +4247,6 @@
     "bilan": "46-11"
    },
    {
-    "nom": "WTA 250",
-    "matchs": 15,
-    "pct_bons": 73.3,
-    "bilan": "13-2"
-   },
-   {
     "nom": "WTA 500",
     "matchs": 14,
     "pct_bons": 50.0,
@@ -4185,6 +4257,18 @@
     "matchs": 10,
     "pct_bons": 60.0,
     "bilan": "7-3"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 9,
+    "pct_bons": 66.7,
+    "bilan": "8-1"
+   },
+   {
+    "nom": "WTA 250",
+    "matchs": 6,
+    "pct_bons": 83.3,
+    "bilan": "5-1"
    },
    {
     "nom": "Jeux olympiques",
@@ -4437,9 +4521,9 @@
    },
    {
     "nom": "WTA 250",
-    "matchs": 10,
+    "matchs": 8,
     "pct_bons": 100.0,
-    "bilan": "3-7"
+    "bilan": "3-5"
    },
    {
     "nom": "WTA 1000",
@@ -4448,16 +4532,22 @@
     "bilan": "3-4"
    },
    {
+    "nom": "Autre",
+    "matchs": 3,
+    "pct_bons": 66.7,
+    "bilan": "2-1"
+   },
+   {
     "nom": "WTA 500",
     "matchs": 3,
     "pct_bons": 100.0,
     "bilan": "0-3"
    },
    {
-    "nom": "Autre",
-    "matchs": 3,
-    "pct_bons": 66.7,
-    "bilan": "2-1"
+    "nom": "Épreuves par équipes",
+    "matchs": 2,
+    "pct_bons": 100.0,
+    "bilan": "0-2"
    }
   ],
   "tournois": [
@@ -4673,22 +4763,28 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 79,
-    "pct_bons": 73.4,
-    "bilan": "58-21"
-   },
-   {
     "nom": "Masters 1000",
     "matchs": 78,
     "pct_bons": 73.1,
     "bilan": "51-27"
    },
    {
+    "nom": "ATP 500",
+    "matchs": 49,
+    "pct_bons": 71.4,
+    "bilan": "35-14"
+   },
+   {
     "nom": "Grand Chelem",
     "matchs": 39,
     "pct_bons": 74.4,
     "bilan": "27-12"
+   },
+   {
+    "nom": "ATP 250",
+    "matchs": 28,
+    "pct_bons": 82.1,
+    "bilan": "23-5"
    },
    {
     "nom": "Masters de fin d'année",
@@ -4701,6 +4797,12 @@
     "matchs": 3,
     "pct_bons": 66.7,
     "bilan": "2-1"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 2,
+    "pct_bons": 0.0,
+    "bilan": "0-2"
    },
    {
     "nom": "Autre",
@@ -4994,22 +5096,28 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 70,
-    "pct_bons": 71.4,
-    "bilan": "50-20"
-   },
-   {
     "nom": "Masters 1000",
     "matchs": 58,
     "pct_bons": 63.8,
     "bilan": "37-21"
    },
    {
+    "nom": "ATP 250",
+    "matchs": 44,
+    "pct_bons": 77.3,
+    "bilan": "33-11"
+   },
+   {
     "nom": "Grand Chelem",
     "matchs": 44,
     "pct_bons": 86.4,
     "bilan": "32-12"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 26,
+    "pct_bons": 61.5,
+    "bilan": "17-9"
    },
    {
     "nom": "Jeux olympiques",
@@ -5879,12 +5987,6 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 92,
-    "pct_bons": 67.4,
-    "bilan": "65-27"
-   },
-   {
     "nom": "Masters 1000",
     "matchs": 63,
     "pct_bons": 73.0,
@@ -5895,6 +5997,24 @@
     "matchs": 49,
     "pct_bons": 83.7,
     "bilan": "37-12"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 38,
+    "pct_bons": 65.8,
+    "bilan": "26-12"
+   },
+   {
+    "nom": "ATP 250",
+    "matchs": 38,
+    "pct_bons": 76.3,
+    "bilan": "30-8"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 16,
+    "pct_bons": 50.0,
+    "bilan": "9-7"
    },
    {
     "nom": "Masters de fin d'année",
@@ -6218,16 +6338,22 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 46,
-    "pct_bons": 71.7,
-    "bilan": "20-26"
+    "nom": "ATP 250",
+    "matchs": 30,
+    "pct_bons": 66.7,
+    "bilan": "13-17"
    },
    {
     "nom": "Masters 1000",
     "matchs": 27,
     "pct_bons": 70.4,
     "bilan": "11-16"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 16,
+    "pct_bons": 81.2,
+    "bilan": "7-9"
    },
    {
     "nom": "Grand Chelem",
@@ -6759,9 +6885,9 @@
    },
    {
     "nom": "WTA 250",
-    "matchs": 47,
-    "pct_bons": 68.1,
-    "bilan": "32-15"
+    "matchs": 43,
+    "pct_bons": 67.4,
+    "bilan": "29-14"
    },
    {
     "nom": "Grand Chelem",
@@ -6774,6 +6900,12 @@
     "matchs": 27,
     "pct_bons": 77.8,
     "bilan": "13-14"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 4,
+    "pct_bons": 75.0,
+    "bilan": "3-1"
    }
   ],
   "tournois": [
@@ -7430,10 +7562,16 @@
     "bilan": "14-5"
    },
    {
+    "nom": "Épreuves par équipes",
+    "matchs": 7,
+    "pct_bons": 71.4,
+    "bilan": "6-1"
+   },
+   {
     "nom": "WTA 250",
-    "matchs": 11,
-    "pct_bons": 72.7,
-    "bilan": "9-2"
+    "matchs": 4,
+    "pct_bons": 75.0,
+    "bilan": "3-1"
    }
   ],
   "tournois": [
@@ -7923,9 +8061,15 @@
    },
    {
     "nom": "WTA 250",
-    "matchs": 15,
-    "pct_bons": 73.3,
-    "bilan": "11-4"
+    "matchs": 11,
+    "pct_bons": 63.6,
+    "bilan": "9-2"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 4,
+    "pct_bons": 100.0,
+    "bilan": "2-2"
    },
    {
     "nom": "Jeux olympiques",
@@ -8220,15 +8364,21 @@
    },
    {
     "nom": "WTA 250",
-    "matchs": 23,
-    "pct_bons": 69.6,
-    "bilan": "16-7"
+    "matchs": 21,
+    "pct_bons": 71.4,
+    "bilan": "15-6"
    },
    {
     "nom": "WTA 500",
     "matchs": 12,
     "pct_bons": 50.0,
     "bilan": "5-7"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 2,
+    "pct_bons": 50.0,
+    "bilan": "1-1"
    },
    {
     "nom": "Jeux olympiques",
@@ -9542,10 +9692,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 15,
-    "pct_bons": 60.0,
-    "bilan": "9-6"
+    "nom": "ATP 250",
+    "matchs": 12,
+    "pct_bons": 58.3,
+    "bilan": "7-5"
    },
    {
     "nom": "Grand Chelem",
@@ -9558,6 +9708,12 @@
     "matchs": 3,
     "pct_bons": 66.7,
     "bilan": "0-3"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 3,
+    "pct_bons": 66.7,
+    "bilan": "2-1"
    }
   ],
   "tournois": [
@@ -10424,16 +10580,22 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 89,
-    "pct_bons": 68.5,
-    "bilan": "51-38"
+    "nom": "ATP 250",
+    "matchs": 61,
+    "pct_bons": 65.6,
+    "bilan": "34-27"
    },
    {
     "nom": "Masters 1000",
     "matchs": 39,
     "pct_bons": 66.7,
     "bilan": "14-25"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 25,
+    "pct_bons": 84.0,
+    "bilan": "14-11"
    },
    {
     "nom": "Grand Chelem",
@@ -10452,6 +10614,12 @@
     "matchs": 3,
     "pct_bons": 100.0,
     "bilan": "2-1"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 3,
+    "pct_bons": 0.0,
+    "bilan": "3-0"
    }
   ],
   "tournois": [
@@ -12356,16 +12524,22 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 39,
-    "pct_bons": 69.2,
-    "bilan": "19-20"
+    "nom": "ATP 250",
+    "matchs": 26,
+    "pct_bons": 73.1,
+    "bilan": "14-12"
    },
    {
     "nom": "Masters 1000",
     "matchs": 15,
     "pct_bons": 80.0,
     "bilan": "5-10"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 13,
+    "pct_bons": 61.5,
+    "bilan": "5-8"
    },
    {
     "nom": "Grand Chelem",
@@ -12944,16 +13118,22 @@
     "bilan": "21-8"
    },
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 23,
-    "pct_bons": 69.6,
-    "bilan": "16-7"
+    "nom": "ATP 500",
+    "matchs": 15,
+    "pct_bons": 66.7,
+    "bilan": "9-6"
    },
    {
     "nom": "Grand Chelem",
     "matchs": 11,
     "pct_bons": 81.8,
     "bilan": "7-4"
+   },
+   {
+    "nom": "ATP 250",
+    "matchs": 7,
+    "pct_bons": 71.4,
+    "bilan": "6-1"
    },
    {
     "nom": "Masters de fin d'année",
@@ -12966,6 +13146,12 @@
     "matchs": 3,
     "pct_bons": 100.0,
     "bilan": "2-1"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 1,
+    "pct_bons": 100.0,
+    "bilan": "1-0"
    }
   ],
   "tournois": [
@@ -13217,16 +13403,22 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 94,
-    "pct_bons": 72.3,
-    "bilan": "47-47"
+    "nom": "ATP 250",
+    "matchs": 60,
+    "pct_bons": 75.0,
+    "bilan": "29-31"
    },
    {
     "nom": "Masters 1000",
     "matchs": 44,
     "pct_bons": 61.4,
     "bilan": "19-25"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 32,
+    "pct_bons": 65.6,
+    "bilan": "17-15"
    },
    {
     "nom": "Grand Chelem",
@@ -13244,6 +13436,12 @@
     "nom": "Jeux olympiques",
     "matchs": 2,
     "pct_bons": 50.0,
+    "bilan": "1-1"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 2,
+    "pct_bons": 100.0,
     "bilan": "1-1"
    }
   ],
@@ -13919,7 +14117,7 @@
     "bilan": "4-6"
    },
    {
-    "nom": "ATP 250 / 500",
+    "nom": "ATP 250",
     "matchs": 3,
     "pct_bons": 66.7,
     "bilan": "2-1"
@@ -14888,16 +15086,28 @@
     "bilan": "29-19"
    },
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 38,
-    "pct_bons": 63.2,
-    "bilan": "24-14"
-   },
-   {
     "nom": "Grand Chelem",
     "matchs": 29,
     "pct_bons": 72.4,
     "bilan": "19-10"
+   },
+   {
+    "nom": "ATP 250",
+    "matchs": 24,
+    "pct_bons": 75.0,
+    "bilan": "18-6"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 13,
+    "pct_bons": 38.5,
+    "bilan": "5-8"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 1,
+    "pct_bons": 100.0,
+    "bilan": "1-0"
    }
   ],
   "tournois": [
@@ -15452,16 +15662,22 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 105,
-    "pct_bons": 72.4,
-    "bilan": "60-45"
+    "nom": "ATP 250",
+    "matchs": 76,
+    "pct_bons": 73.7,
+    "bilan": "46-30"
    },
    {
     "nom": "Masters 1000",
     "matchs": 39,
     "pct_bons": 59.0,
     "bilan": "16-23"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 29,
+    "pct_bons": 69.0,
+    "bilan": "14-15"
    },
    {
     "nom": "Grand Chelem",
@@ -16064,22 +16280,34 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 72,
-    "pct_bons": 66.7,
-    "bilan": "50-22"
-   },
-   {
     "nom": "Masters 1000",
     "matchs": 71,
     "pct_bons": 66.2,
     "bilan": "46-25"
    },
    {
+    "nom": "ATP 500",
+    "matchs": 32,
+    "pct_bons": 68.8,
+    "bilan": "22-10"
+   },
+   {
+    "nom": "ATP 250",
+    "matchs": 30,
+    "pct_bons": 66.7,
+    "bilan": "20-10"
+   },
+   {
     "nom": "Grand Chelem",
     "matchs": 29,
     "pct_bons": 79.3,
     "bilan": "19-10"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 10,
+    "pct_bons": 60.0,
+    "bilan": "8-2"
    },
    {
     "nom": "Coupe Davis / BJK Cup",
@@ -16409,12 +16637,6 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 62,
-    "pct_bons": 66.1,
-    "bilan": "40-22"
-   },
-   {
     "nom": "Masters 1000",
     "matchs": 46,
     "pct_bons": 69.6,
@@ -16425,6 +16647,24 @@
     "matchs": 26,
     "pct_bons": 69.2,
     "bilan": "16-10"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 26,
+    "pct_bons": 61.5,
+    "bilan": "16-10"
+   },
+   {
+    "nom": "ATP 250",
+    "matchs": 21,
+    "pct_bons": 71.4,
+    "bilan": "15-6"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 15,
+    "pct_bons": 66.7,
+    "bilan": "9-6"
    },
    {
     "nom": "Coupe Davis / BJK Cup",
@@ -16706,16 +16946,22 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 72,
-    "pct_bons": 65.3,
-    "bilan": "37-35"
-   },
-   {
     "nom": "Masters 1000",
     "matchs": 45,
     "pct_bons": 75.6,
     "bilan": "23-22"
+   },
+   {
+    "nom": "ATP 250",
+    "matchs": 41,
+    "pct_bons": 61.0,
+    "bilan": "23-18"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 29,
+    "pct_bons": 72.4,
+    "bilan": "13-16"
    },
    {
     "nom": "Grand Chelem",
@@ -16728,6 +16974,12 @@
     "matchs": 5,
     "pct_bons": 80.0,
     "bilan": "4-1"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 2,
+    "pct_bons": 50.0,
+    "bilan": "1-1"
    },
    {
     "nom": "Autre",
@@ -17075,10 +17327,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 14,
-    "pct_bons": 57.1,
-    "bilan": "7-7"
+    "nom": "ATP 250",
+    "matchs": 11,
+    "pct_bons": 63.6,
+    "bilan": "5-6"
    },
    {
     "nom": "Masters 1000",
@@ -17091,6 +17343,12 @@
     "matchs": 5,
     "pct_bons": 80.0,
     "bilan": "4-1"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 3,
+    "pct_bons": 33.3,
+    "bilan": "2-1"
    },
    {
     "nom": "Grand Chelem",
@@ -17288,10 +17546,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 66,
-    "pct_bons": 71.2,
-    "bilan": "30-36"
+    "nom": "ATP 250",
+    "matchs": 51,
+    "pct_bons": 70.6,
+    "bilan": "24-27"
    },
    {
     "nom": "Masters 1000",
@@ -17306,10 +17564,22 @@
     "bilan": "4-12"
    },
    {
+    "nom": "ATP 500",
+    "matchs": 12,
+    "pct_bons": 75.0,
+    "bilan": "5-7"
+   },
+   {
     "nom": "Coupe Davis / BJK Cup",
     "matchs": 4,
     "pct_bons": 75.0,
     "bilan": "2-2"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 3,
+    "pct_bons": 66.7,
+    "bilan": "1-2"
    },
    {
     "nom": "Jeux olympiques",
@@ -17675,22 +17945,28 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 74,
-    "pct_bons": 73.0,
-    "bilan": "48-26"
-   },
-   {
     "nom": "Masters 1000",
     "matchs": 60,
     "pct_bons": 55.0,
     "bilan": "35-25"
    },
    {
+    "nom": "ATP 250",
+    "matchs": 45,
+    "pct_bons": 73.3,
+    "bilan": "31-14"
+   },
+   {
     "nom": "Grand Chelem",
     "matchs": 36,
     "pct_bons": 80.6,
     "bilan": "26-10"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 29,
+    "pct_bons": 72.4,
+    "bilan": "17-12"
    },
    {
     "nom": "Jeux olympiques",
@@ -18038,22 +18314,28 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 46,
-    "pct_bons": 69.6,
-    "bilan": "34-12"
-   },
-   {
     "nom": "Masters 1000",
     "matchs": 42,
     "pct_bons": 64.3,
     "bilan": "26-16"
    },
    {
+    "nom": "ATP 500",
+    "matchs": 27,
+    "pct_bons": 66.7,
+    "bilan": "20-7"
+   },
+   {
     "nom": "Grand Chelem",
     "matchs": 22,
     "pct_bons": 72.7,
     "bilan": "15-7"
+   },
+   {
+    "nom": "ATP 250",
+    "matchs": 19,
+    "pct_bons": 73.7,
+    "bilan": "14-5"
    },
    {
     "nom": "Coupe Davis / BJK Cup",
@@ -18335,12 +18617,6 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 22,
-    "pct_bons": 63.6,
-    "bilan": "8-14"
-   },
-   {
     "nom": "Grand Chelem",
     "matchs": 17,
     "pct_bons": 70.6,
@@ -18351,6 +18627,18 @@
     "matchs": 17,
     "pct_bons": 76.5,
     "bilan": "6-11"
+   },
+   {
+    "nom": "ATP 250",
+    "matchs": 15,
+    "pct_bons": 60.0,
+    "bilan": "5-10"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 7,
+    "pct_bons": 71.4,
+    "bilan": "3-4"
    },
    {
     "nom": "Coupe Davis / BJK Cup",
@@ -18602,22 +18890,28 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 66,
-    "pct_bons": 63.6,
-    "bilan": "35-31"
-   },
-   {
     "nom": "Masters 1000",
     "matchs": 64,
     "pct_bons": 70.3,
     "bilan": "37-27"
    },
    {
+    "nom": "ATP 500",
+    "matchs": 40,
+    "pct_bons": 65.0,
+    "bilan": "21-19"
+   },
+   {
     "nom": "Grand Chelem",
     "matchs": 37,
     "pct_bons": 70.3,
     "bilan": "25-12"
+   },
+   {
+    "nom": "ATP 250",
+    "matchs": 26,
+    "pct_bons": 61.5,
+    "bilan": "14-12"
    }
   ],
   "tournois": [
@@ -18905,16 +19199,22 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 31,
-    "pct_bons": 80.6,
-    "bilan": "14-17"
-   },
-   {
     "nom": "Masters 1000",
     "matchs": 18,
     "pct_bons": 61.1,
     "bilan": "5-13"
+   },
+   {
+    "nom": "ATP 250",
+    "matchs": 17,
+    "pct_bons": 76.5,
+    "bilan": "8-9"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 14,
+    "pct_bons": 85.7,
+    "bilan": "6-8"
    },
    {
     "nom": "Grand Chelem",
@@ -19493,16 +19793,22 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 82,
-    "pct_bons": 72.0,
-    "bilan": "54-28"
-   },
-   {
     "nom": "Masters 1000",
     "matchs": 56,
     "pct_bons": 64.3,
     "bilan": "33-23"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 41,
+    "pct_bons": 73.2,
+    "bilan": "24-17"
+   },
+   {
+    "nom": "ATP 250",
+    "matchs": 37,
+    "pct_bons": 75.7,
+    "bilan": "28-9"
    },
    {
     "nom": "Grand Chelem",
@@ -19521,6 +19827,12 @@
     "matchs": 4,
     "pct_bons": 50.0,
     "bilan": "3-1"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 4,
+    "pct_bons": 25.0,
+    "bilan": "2-2"
    },
    {
     "nom": "Masters de fin d'année",
@@ -19856,10 +20168,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 27,
-    "pct_bons": 63.0,
-    "bilan": "14-13"
+    "nom": "ATP 250",
+    "matchs": 23,
+    "pct_bons": 60.9,
+    "bilan": "13-10"
    },
    {
     "nom": "Grand Chelem",
@@ -19872,6 +20184,12 @@
     "matchs": 5,
     "pct_bons": 60.0,
     "bilan": "1-4"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 4,
+    "pct_bons": 75.0,
+    "bilan": "1-3"
    }
   ],
   "tournois": [
@@ -20741,10 +21059,10 @@
     "bilan": "18-11"
    },
    {
-    "nom": "WTA 250",
-    "matchs": 11,
-    "pct_bons": 81.8,
-    "bilan": "5-6"
+    "nom": "Épreuves par équipes",
+    "matchs": 7,
+    "pct_bons": 85.7,
+    "bilan": "4-3"
    },
    {
     "nom": "Masters de fin d'année",
@@ -20757,6 +21075,12 @@
     "matchs": 6,
     "pct_bons": 83.3,
     "bilan": "5-1"
+   },
+   {
+    "nom": "WTA 250",
+    "matchs": 4,
+    "pct_bons": 75.0,
+    "bilan": "1-3"
    },
    {
     "nom": "Jeux olympiques",
@@ -21311,16 +21635,22 @@
     "bilan": "21-17"
    },
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 33,
-    "pct_bons": 66.7,
-    "bilan": "16-17"
+    "nom": "ATP 250",
+    "matchs": 22,
+    "pct_bons": 59.1,
+    "bilan": "13-9"
    },
    {
     "nom": "Grand Chelem",
     "matchs": 22,
     "pct_bons": 68.2,
     "bilan": "11-11"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 11,
+    "pct_bons": 81.8,
+    "bilan": "3-8"
    },
    {
     "nom": "Jeux olympiques",
@@ -21608,16 +21938,22 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 72,
-    "pct_bons": 65.3,
-    "bilan": "37-35"
+    "nom": "ATP 250",
+    "matchs": 59,
+    "pct_bons": 67.8,
+    "bilan": "32-27"
    },
    {
     "nom": "Masters 1000",
     "matchs": 24,
     "pct_bons": 58.3,
     "bilan": "12-12"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 13,
+    "pct_bons": 53.8,
+    "bilan": "5-8"
    },
    {
     "nom": "Grand Chelem",
@@ -21941,10 +22277,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 12,
-    "pct_bons": 58.3,
-    "bilan": "7-5"
+    "nom": "ATP 250",
+    "matchs": 10,
+    "pct_bons": 60.0,
+    "bilan": "6-4"
    },
    {
     "nom": "Grand Chelem",
@@ -21956,6 +22292,12 @@
     "nom": "Masters 1000",
     "matchs": 2,
     "pct_bons": 100.0,
+    "bilan": "1-1"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 2,
+    "pct_bons": 50.0,
     "bilan": "1-1"
    }
   ],
@@ -22118,10 +22460,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 12,
-    "pct_bons": 58.3,
-    "bilan": "5-7"
+    "nom": "ATP 250",
+    "matchs": 10,
+    "pct_bons": 50.0,
+    "bilan": "4-6"
    },
    {
     "nom": "Masters 1000",
@@ -22134,6 +22476,12 @@
     "matchs": 4,
     "pct_bons": 100.0,
     "bilan": "1-3"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 2,
+    "pct_bons": 100.0,
+    "bilan": "1-1"
    },
    {
     "nom": "Coupe Davis / BJK Cup",
@@ -22331,10 +22679,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 75,
-    "pct_bons": 70.7,
-    "bilan": "33-42"
+    "nom": "ATP 250",
+    "matchs": 56,
+    "pct_bons": 64.3,
+    "bilan": "29-27"
    },
    {
     "nom": "Masters 1000",
@@ -22347,6 +22695,18 @@
     "matchs": 26,
     "pct_bons": 69.2,
     "bilan": "14-12"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 17,
+    "pct_bons": 88.2,
+    "bilan": "4-13"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 2,
+    "pct_bons": 100.0,
+    "bilan": "0-2"
    },
    {
     "nom": "Autre",
@@ -22706,10 +23066,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 18,
-    "pct_bons": 66.7,
-    "bilan": "7-11"
+    "nom": "ATP 250",
+    "matchs": 17,
+    "pct_bons": 64.7,
+    "bilan": "7-10"
    },
    {
     "nom": "Grand Chelem",
@@ -22728,6 +23088,12 @@
     "matchs": 3,
     "pct_bons": 66.7,
     "bilan": "1-2"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 1,
+    "pct_bons": 100.0,
+    "bilan": "0-1"
    }
   ],
   "tournois": [
@@ -22949,16 +23315,22 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 37,
-    "pct_bons": 59.5,
-    "bilan": "19-18"
+    "nom": "ATP 250",
+    "matchs": 28,
+    "pct_bons": 60.7,
+    "bilan": "15-13"
    },
    {
     "nom": "Grand Chelem",
     "matchs": 9,
     "pct_bons": 77.8,
     "bilan": "3-6"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 9,
+    "pct_bons": 55.6,
+    "bilan": "4-5"
    },
    {
     "nom": "Masters 1000",
@@ -23204,10 +23576,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 16,
-    "pct_bons": 62.5,
-    "bilan": "5-11"
+    "nom": "ATP 250",
+    "matchs": 13,
+    "pct_bons": 53.8,
+    "bilan": "5-8"
    },
    {
     "nom": "Masters 1000",
@@ -23220,6 +23592,12 @@
     "matchs": 7,
     "pct_bons": 85.7,
     "bilan": "2-5"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 3,
+    "pct_bons": 100.0,
+    "bilan": "0-3"
    },
    {
     "nom": "Coupe Davis / BJK Cup",
@@ -24288,9 +24666,9 @@
   "categories": [
    {
     "nom": "WTA 250",
-    "matchs": 23,
-    "pct_bons": 56.5,
-    "bilan": "8-15"
+    "matchs": 21,
+    "pct_bons": 57.1,
+    "bilan": "7-14"
    },
    {
     "nom": "WTA 1000",
@@ -24309,6 +24687,12 @@
     "matchs": 3,
     "pct_bons": 100.0,
     "bilan": "0-3"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 2,
+    "pct_bons": 50.0,
+    "bilan": "1-1"
    },
    {
     "nom": "Jeux olympiques",
@@ -24596,10 +24980,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 71,
-    "pct_bons": 70.4,
-    "bilan": "31-40"
+    "nom": "ATP 250",
+    "matchs": 51,
+    "pct_bons": 66.7,
+    "bilan": "23-28"
    },
    {
     "nom": "Masters 1000",
@@ -24612,6 +24996,12 @@
     "matchs": 23,
     "pct_bons": 65.2,
     "bilan": "11-12"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 20,
+    "pct_bons": 80.0,
+    "bilan": "8-12"
    },
    {
     "nom": "Coupe Davis / BJK Cup",
@@ -25292,16 +25682,22 @@
     "bilan": "10-18"
    },
    {
-    "nom": "WTA 250",
-    "matchs": 27,
-    "pct_bons": 66.7,
-    "bilan": "15-12"
-   },
-   {
     "nom": "Grand Chelem",
     "matchs": 24,
     "pct_bons": 62.5,
     "bilan": "12-12"
+   },
+   {
+    "nom": "WTA 250",
+    "matchs": 19,
+    "pct_bons": 73.7,
+    "bilan": "10-9"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 8,
+    "pct_bons": 50.0,
+    "bilan": "5-3"
    },
    {
     "nom": "Jeux olympiques",
@@ -25982,10 +26378,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 44,
-    "pct_bons": 70.5,
-    "bilan": "20-24"
+    "nom": "ATP 250",
+    "matchs": 34,
+    "pct_bons": 61.8,
+    "bilan": "17-17"
    },
    {
     "nom": "Masters 1000",
@@ -25998,6 +26394,12 @@
     "matchs": 16,
     "pct_bons": 68.8,
     "bilan": "7-9"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 10,
+    "pct_bons": 100.0,
+    "bilan": "3-7"
    },
    {
     "nom": "Coupe Davis / BJK Cup",
@@ -26321,16 +26723,22 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 33,
-    "pct_bons": 66.7,
-    "bilan": "18-15"
+    "nom": "ATP 250",
+    "matchs": 21,
+    "pct_bons": 71.4,
+    "bilan": "13-8"
    },
    {
     "nom": "Masters 1000",
     "matchs": 14,
     "pct_bons": 42.9,
     "bilan": "4-10"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 12,
+    "pct_bons": 58.3,
+    "bilan": "5-7"
    },
    {
     "nom": "Grand Chelem",
@@ -26619,15 +27027,21 @@
    },
    {
     "nom": "WTA 250",
-    "matchs": 14,
-    "pct_bons": 78.6,
-    "bilan": "5-9"
+    "matchs": 13,
+    "pct_bons": 76.9,
+    "bilan": "5-8"
    },
    {
     "nom": "Grand Chelem",
     "matchs": 11,
     "pct_bons": 72.7,
     "bilan": "2-9"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 1,
+    "pct_bons": 100.0,
+    "bilan": "0-1"
    }
   ],
   "tournois": [
@@ -26903,16 +27317,16 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 54,
-    "pct_bons": 64.8,
-    "bilan": "33-21"
-   },
-   {
     "nom": "Masters 1000",
     "matchs": 37,
     "pct_bons": 67.6,
     "bilan": "21-16"
+   },
+   {
+    "nom": "ATP 250",
+    "matchs": 33,
+    "pct_bons": 66.7,
+    "bilan": "22-11"
    },
    {
     "nom": "Grand Chelem",
@@ -26921,10 +27335,22 @@
     "bilan": "14-9"
    },
    {
+    "nom": "ATP 500",
+    "matchs": 19,
+    "pct_bons": 57.9,
+    "bilan": "10-9"
+   },
+   {
     "nom": "Masters de fin d'année",
     "matchs": 10,
     "pct_bons": 50.0,
     "bilan": "7-3"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 2,
+    "pct_bons": 100.0,
+    "bilan": "1-1"
    }
   ],
   "tournois": [
@@ -27218,22 +27644,34 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 70,
-    "pct_bons": 62.9,
-    "bilan": "44-26"
-   },
-   {
     "nom": "Masters 1000",
     "matchs": 58,
     "pct_bons": 63.8,
     "bilan": "35-23"
    },
    {
+    "nom": "ATP 500",
+    "matchs": 38,
+    "pct_bons": 60.5,
+    "bilan": "23-15"
+   },
+   {
     "nom": "Grand Chelem",
     "matchs": 28,
     "pct_bons": 67.9,
     "bilan": "16-12"
+   },
+   {
+    "nom": "ATP 250",
+    "matchs": 24,
+    "pct_bons": 62.5,
+    "bilan": "15-9"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 8,
+    "pct_bons": 75.0,
+    "bilan": "6-2"
    },
    {
     "nom": "Coupe Davis / BJK Cup",
@@ -27563,16 +28001,22 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 91,
-    "pct_bons": 69.2,
-    "bilan": "59-32"
+    "nom": "ATP 500",
+    "matchs": 56,
+    "pct_bons": 67.9,
+    "bilan": "36-20"
    },
    {
     "nom": "Masters 1000",
     "matchs": 54,
     "pct_bons": 53.7,
     "bilan": "28-26"
+   },
+   {
+    "nom": "ATP 250",
+    "matchs": 35,
+    "pct_bons": 71.4,
+    "bilan": "23-12"
    },
    {
     "nom": "Grand Chelem",
@@ -27896,16 +28340,16 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 82,
-    "pct_bons": 58.5,
-    "bilan": "54-28"
-   },
-   {
     "nom": "Masters 1000",
     "matchs": 62,
     "pct_bons": 66.1,
     "bilan": "39-23"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 51,
+    "pct_bons": 68.6,
+    "bilan": "36-15"
    },
    {
     "nom": "Grand Chelem",
@@ -27914,10 +28358,22 @@
     "bilan": "33-12"
    },
    {
+    "nom": "ATP 250",
+    "matchs": 29,
+    "pct_bons": 41.4,
+    "bilan": "17-12"
+   },
+   {
     "nom": "Masters de fin d'année",
     "matchs": 6,
     "pct_bons": 100.0,
     "bilan": "2-4"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 2,
+    "pct_bons": 50.0,
+    "bilan": "1-1"
    },
    {
     "nom": "Coupe Davis / BJK Cup",
@@ -28229,16 +28685,22 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 99,
-    "pct_bons": 63.6,
-    "bilan": "55-44"
+    "nom": "ATP 250",
+    "matchs": 72,
+    "pct_bons": 63.9,
+    "bilan": "44-28"
    },
    {
     "nom": "Masters 1000",
     "matchs": 45,
     "pct_bons": 68.9,
     "bilan": "21-24"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 26,
+    "pct_bons": 61.5,
+    "bilan": "11-15"
    },
    {
     "nom": "Grand Chelem",
@@ -28257,6 +28719,12 @@
     "matchs": 1,
     "pct_bons": 100.0,
     "bilan": "1-0"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 1,
+    "pct_bons": 100.0,
+    "bilan": "0-1"
    }
   ],
   "tournois": [
@@ -28592,16 +29060,22 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 87,
-    "pct_bons": 66.7,
-    "bilan": "54-33"
+    "nom": "ATP 250",
+    "matchs": 53,
+    "pct_bons": 67.9,
+    "bilan": "38-15"
    },
    {
     "nom": "Masters 1000",
     "matchs": 39,
     "pct_bons": 59.0,
     "bilan": "19-20"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 33,
+    "pct_bons": 63.6,
+    "bilan": "16-17"
    },
    {
     "nom": "Grand Chelem",
@@ -28617,6 +29091,12 @@
    },
    {
     "nom": "Jeux olympiques",
+    "matchs": 1,
+    "pct_bons": 100.0,
+    "bilan": "0-1"
+   },
+   {
+    "nom": "Épreuves par équipes",
     "matchs": 1,
     "pct_bons": 100.0,
     "bilan": "0-1"
@@ -29294,16 +29774,22 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 81,
-    "pct_bons": 65.4,
-    "bilan": "54-27"
-   },
-   {
     "nom": "Masters 1000",
     "matchs": 56,
     "pct_bons": 60.7,
     "bilan": "32-24"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 42,
+    "pct_bons": 71.4,
+    "bilan": "27-15"
+   },
+   {
+    "nom": "ATP 250",
+    "matchs": 37,
+    "pct_bons": 59.5,
+    "bilan": "27-10"
    },
    {
     "nom": "Grand Chelem",
@@ -29316,6 +29802,12 @@
     "matchs": 10,
     "pct_bons": 50.0,
     "bilan": "7-3"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 2,
+    "pct_bons": 50.0,
+    "bilan": "0-2"
    }
   ],
   "tournois": [
@@ -29621,16 +30113,16 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 56,
-    "pct_bons": 64.3,
-    "bilan": "36-20"
-   },
-   {
     "nom": "Masters 1000",
     "matchs": 51,
     "pct_bons": 60.8,
     "bilan": "32-19"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 37,
+    "pct_bons": 64.9,
+    "bilan": "25-12"
    },
    {
     "nom": "Grand Chelem",
@@ -29639,10 +30131,22 @@
     "bilan": "14-8"
    },
    {
+    "nom": "ATP 250",
+    "matchs": 18,
+    "pct_bons": 66.7,
+    "bilan": "11-7"
+   },
+   {
     "nom": "Coupe Davis / BJK Cup",
     "matchs": 4,
     "pct_bons": 50.0,
     "bilan": "2-2"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 1,
+    "pct_bons": 0.0,
+    "bilan": "0-1"
    },
    {
     "nom": "Autre",
@@ -30638,10 +31142,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 62,
-    "pct_bons": 67.7,
-    "bilan": "32-30"
+    "nom": "ATP 250",
+    "matchs": 45,
+    "pct_bons": 62.2,
+    "bilan": "24-21"
    },
    {
     "nom": "Masters 1000",
@@ -30654,6 +31158,12 @@
     "matchs": 19,
     "pct_bons": 78.9,
     "bilan": "9-10"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 17,
+    "pct_bons": 82.4,
+    "bilan": "8-9"
    },
    {
     "nom": "Coupe Davis / BJK Cup",
@@ -31298,16 +31808,16 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 27,
-    "pct_bons": 70.4,
-    "bilan": "11-16"
-   },
-   {
     "nom": "Masters 1000",
     "matchs": 20,
     "pct_bons": 50.0,
     "bilan": "8-12"
+   },
+   {
+    "nom": "ATP 250",
+    "matchs": 19,
+    "pct_bons": 68.4,
+    "bilan": "9-10"
    },
    {
     "nom": "Grand Chelem",
@@ -31320,6 +31830,18 @@
     "matchs": 6,
     "pct_bons": 66.7,
     "bilan": "3-3"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 6,
+    "pct_bons": 66.7,
+    "bilan": "1-5"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 2,
+    "pct_bons": 100.0,
+    "bilan": "1-1"
    }
   ],
   "tournois": [
@@ -31571,10 +32093,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 40,
-    "pct_bons": 57.5,
-    "bilan": "18-22"
+    "nom": "ATP 250",
+    "matchs": 33,
+    "pct_bons": 57.6,
+    "bilan": "16-17"
    },
    {
     "nom": "Masters 1000",
@@ -31587,6 +32109,12 @@
     "matchs": 9,
     "pct_bons": 77.8,
     "bilan": "4-5"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 7,
+    "pct_bons": 57.1,
+    "bilan": "2-5"
    }
   ],
   "tournois": [
@@ -31856,10 +32384,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 78,
-    "pct_bons": 66.7,
-    "bilan": "41-37"
+    "nom": "ATP 250",
+    "matchs": 61,
+    "pct_bons": 67.2,
+    "bilan": "37-24"
    },
    {
     "nom": "Masters 1000",
@@ -31872,6 +32400,12 @@
     "matchs": 19,
     "pct_bons": 84.2,
     "bilan": "7-12"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 17,
+    "pct_bons": 64.7,
+    "bilan": "4-13"
    },
    {
     "nom": "Jeux olympiques",
@@ -32873,10 +33407,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 65,
-    "pct_bons": 64.6,
-    "bilan": "34-31"
+    "nom": "ATP 250",
+    "matchs": 42,
+    "pct_bons": 64.3,
+    "bilan": "26-16"
    },
    {
     "nom": "Masters 1000",
@@ -32889,6 +33423,12 @@
     "matchs": 28,
     "pct_bons": 57.1,
     "bilan": "16-12"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 23,
+    "pct_bons": 65.2,
+    "bilan": "8-15"
    },
    {
     "nom": "Coupe Davis / BJK Cup",
@@ -33218,10 +33758,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 14,
-    "pct_bons": 57.1,
-    "bilan": "6-8"
+    "nom": "ATP 250",
+    "matchs": 12,
+    "pct_bons": 58.3,
+    "bilan": "6-6"
    },
    {
     "nom": "Masters 1000",
@@ -33246,6 +33786,12 @@
     "matchs": 3,
     "pct_bons": 66.7,
     "bilan": "1-2"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 2,
+    "pct_bons": 50.0,
+    "bilan": "0-2"
    }
   ],
   "tournois": [
@@ -33455,16 +34001,22 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 56,
-    "pct_bons": 60.7,
-    "bilan": "27-29"
+    "nom": "ATP 250",
+    "matchs": 35,
+    "pct_bons": 62.9,
+    "bilan": "17-18"
    },
    {
     "nom": "Masters 1000",
     "matchs": 27,
     "pct_bons": 70.4,
     "bilan": "11-16"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 21,
+    "pct_bons": 57.1,
+    "bilan": "10-11"
    },
    {
     "nom": "Grand Chelem",
@@ -34328,16 +34880,22 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 72,
-    "pct_bons": 61.1,
-    "bilan": "38-34"
+    "nom": "ATP 250",
+    "matchs": 49,
+    "pct_bons": 59.2,
+    "bilan": "28-21"
    },
    {
     "nom": "Masters 1000",
     "matchs": 46,
     "pct_bons": 69.6,
     "bilan": "23-23"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 22,
+    "pct_bons": 63.6,
+    "bilan": "10-12"
    },
    {
     "nom": "Grand Chelem",
@@ -34355,6 +34913,12 @@
     "nom": "Jeux olympiques",
     "matchs": 1,
     "pct_bons": 0.0,
+    "bilan": "0-1"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 1,
+    "pct_bons": 100.0,
     "bilan": "0-1"
    },
    {
@@ -34703,10 +35267,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 80,
-    "pct_bons": 65.0,
-    "bilan": "40-40"
+    "nom": "ATP 250",
+    "matchs": 60,
+    "pct_bons": 60.0,
+    "bilan": "33-27"
    },
    {
     "nom": "Masters 1000",
@@ -34719,6 +35283,12 @@
     "matchs": 30,
     "pct_bons": 70.0,
     "bilan": "18-12"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 20,
+    "pct_bons": 80.0,
+    "bilan": "7-13"
    },
    {
     "nom": "Coupe Davis / BJK Cup",
@@ -35090,16 +35660,22 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 67,
-    "pct_bons": 56.7,
-    "bilan": "46-21"
-   },
-   {
     "nom": "Masters 1000",
     "matchs": 62,
     "pct_bons": 75.8,
     "bilan": "40-22"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 46,
+    "pct_bons": 58.7,
+    "bilan": "34-12"
+   },
+   {
+    "nom": "ATP 250",
+    "matchs": 21,
+    "pct_bons": 52.4,
+    "bilan": "12-9"
    },
    {
     "nom": "Grand Chelem",
@@ -35441,16 +36017,22 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 24,
-    "pct_bons": 54.2,
-    "bilan": "11-13"
+    "nom": "ATP 250",
+    "matchs": 19,
+    "pct_bons": 57.9,
+    "bilan": "9-10"
    },
    {
     "nom": "Grand Chelem",
     "matchs": 8,
     "pct_bons": 50.0,
     "bilan": "2-6"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 5,
+    "pct_bons": 40.0,
+    "bilan": "2-3"
    },
    {
     "nom": "Coupe Davis / BJK Cup",
@@ -35666,12 +36248,6 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 78,
-    "pct_bons": 67.9,
-    "bilan": "45-33"
-   },
-   {
     "nom": "Masters 1000",
     "matchs": 52,
     "pct_bons": 48.1,
@@ -35682,6 +36258,24 @@
     "matchs": 41,
     "pct_bons": 73.2,
     "bilan": "29-12"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 40,
+    "pct_bons": 62.5,
+    "bilan": "22-18"
+   },
+   {
+    "nom": "ATP 250",
+    "matchs": 36,
+    "pct_bons": 75.0,
+    "bilan": "22-14"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 2,
+    "pct_bons": 50.0,
+    "bilan": "1-1"
    },
    {
     "nom": "Coupe Davis / BJK Cup",
@@ -36005,16 +36599,22 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 61,
-    "pct_bons": 67.2,
-    "bilan": "40-21"
-   },
-   {
     "nom": "Masters 1000",
     "matchs": 37,
     "pct_bons": 48.6,
     "bilan": "18-19"
+   },
+   {
+    "nom": "ATP 250",
+    "matchs": 34,
+    "pct_bons": 67.6,
+    "bilan": "24-10"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 27,
+    "pct_bons": 66.7,
+    "bilan": "16-11"
    },
    {
     "nom": "Grand Chelem",
@@ -36641,16 +37241,22 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 42,
-    "pct_bons": 59.5,
-    "bilan": "22-20"
+    "nom": "ATP 250",
+    "matchs": 26,
+    "pct_bons": 46.2,
+    "bilan": "15-11"
    },
    {
     "nom": "Masters 1000",
     "matchs": 23,
     "pct_bons": 56.5,
     "bilan": "10-13"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 15,
+    "pct_bons": 80.0,
+    "bilan": "7-8"
    },
    {
     "nom": "Grand Chelem",
@@ -36663,6 +37269,12 @@
     "matchs": 2,
     "pct_bons": 100.0,
     "bilan": "2-0"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 1,
+    "pct_bons": 100.0,
+    "bilan": "0-1"
    }
   ],
   "tournois": [
@@ -36950,16 +37562,22 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 54,
-    "pct_bons": 64.8,
-    "bilan": "25-29"
+    "nom": "ATP 250",
+    "matchs": 38,
+    "pct_bons": 68.4,
+    "bilan": "18-20"
    },
    {
     "nom": "Masters 1000",
     "matchs": 25,
     "pct_bons": 48.0,
     "bilan": "10-15"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 16,
+    "pct_bons": 56.2,
+    "bilan": "7-9"
    },
    {
     "nom": "Grand Chelem",
@@ -37277,16 +37895,22 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 78,
-    "pct_bons": 62.8,
-    "bilan": "33-45"
+    "nom": "ATP 250",
+    "matchs": 46,
+    "pct_bons": 67.4,
+    "bilan": "19-27"
    },
    {
     "nom": "Masters 1000",
     "matchs": 33,
     "pct_bons": 66.7,
     "bilan": "12-21"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 32,
+    "pct_bons": 56.2,
+    "bilan": "14-18"
    },
    {
     "nom": "Grand Chelem",
@@ -38046,9 +38670,9 @@
    },
    {
     "nom": "WTA 250",
-    "matchs": 23,
-    "pct_bons": 60.9,
-    "bilan": "14-9"
+    "matchs": 22,
+    "pct_bons": 63.6,
+    "bilan": "14-8"
    },
    {
     "nom": "Grand Chelem",
@@ -38061,6 +38685,12 @@
     "matchs": 3,
     "pct_bons": 100.0,
     "bilan": "3-0"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 1,
+    "pct_bons": 0.0,
+    "bilan": "0-1"
    }
   ],
   "tournois": [
@@ -39074,10 +39704,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 31,
-    "pct_bons": 67.7,
-    "bilan": "14-17"
+    "nom": "ATP 250",
+    "matchs": 26,
+    "pct_bons": 65.4,
+    "bilan": "12-14"
    },
    {
     "nom": "Grand Chelem",
@@ -39096,6 +39726,12 @@
     "matchs": 6,
     "pct_bons": 50.0,
     "bilan": "2-4"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 5,
+    "pct_bons": 80.0,
+    "bilan": "2-3"
    }
   ],
   "tournois": [
@@ -39347,16 +39983,22 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 80,
-    "pct_bons": 58.8,
-    "bilan": "36-44"
+    "nom": "ATP 250",
+    "matchs": 54,
+    "pct_bons": 51.9,
+    "bilan": "26-28"
    },
    {
     "nom": "Masters 1000",
     "matchs": 40,
     "pct_bons": 70.0,
     "bilan": "14-26"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 26,
+    "pct_bons": 73.1,
+    "bilan": "10-16"
    },
    {
     "nom": "Grand Chelem",
@@ -40061,16 +40703,22 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 88,
-    "pct_bons": 61.4,
-    "bilan": "50-38"
-   },
-   {
     "nom": "Masters 1000",
     "matchs": 61,
     "pct_bons": 65.6,
     "bilan": "36-25"
+   },
+   {
+    "nom": "ATP 250",
+    "matchs": 50,
+    "pct_bons": 56.0,
+    "bilan": "30-20"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 34,
+    "pct_bons": 70.6,
+    "bilan": "18-16"
    },
    {
     "nom": "Grand Chelem",
@@ -40083,6 +40731,12 @@
     "matchs": 8,
     "pct_bons": 62.5,
     "bilan": "5-3"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 4,
+    "pct_bons": 50.0,
+    "bilan": "2-2"
    },
    {
     "nom": "Jeux olympiques",
@@ -40449,9 +41103,9 @@
   "categories": [
    {
     "nom": "WTA 250",
-    "matchs": 26,
-    "pct_bons": 61.5,
-    "bilan": "15-11"
+    "matchs": 24,
+    "pct_bons": 58.3,
+    "bilan": "14-10"
    },
    {
     "nom": "WTA 1000",
@@ -40470,6 +41124,12 @@
     "matchs": 10,
     "pct_bons": 60.0,
     "bilan": "3-7"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 2,
+    "pct_bons": 100.0,
+    "bilan": "1-1"
    }
   ],
   "tournois": [
@@ -41102,10 +41762,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 78,
-    "pct_bons": 62.8,
-    "bilan": "39-39"
+    "nom": "ATP 250",
+    "matchs": 61,
+    "pct_bons": 63.9,
+    "bilan": "32-29"
    },
    {
     "nom": "Masters 1000",
@@ -41118,6 +41778,12 @@
     "matchs": 19,
     "pct_bons": 57.9,
     "bilan": "8-11"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 17,
+    "pct_bons": 58.8,
+    "bilan": "7-10"
    },
    {
     "nom": "Jeux olympiques",
@@ -41489,10 +42155,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 37,
-    "pct_bons": 67.6,
-    "bilan": "12-25"
+    "nom": "ATP 250",
+    "matchs": 27,
+    "pct_bons": 63.0,
+    "bilan": "10-17"
    },
    {
     "nom": "Masters 1000",
@@ -41505,6 +42171,12 @@
     "matchs": 18,
     "pct_bons": 61.1,
     "bilan": "7-11"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 10,
+    "pct_bons": 80.0,
+    "bilan": "2-8"
    },
    {
     "nom": "Jeux olympiques",
@@ -41823,9 +42495,15 @@
    },
    {
     "nom": "WTA 250",
-    "matchs": 8,
+    "matchs": 6,
     "pct_bons": 50.0,
-    "bilan": "6-2"
+    "bilan": "5-1"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 2,
+    "pct_bons": 50.0,
+    "bilan": "1-1"
    },
    {
     "nom": "Autre",
@@ -42719,16 +43397,16 @@
   ],
   "categories": [
    {
-    "nom": "WTA 250",
-    "matchs": 39,
-    "pct_bons": 56.4,
-    "bilan": "17-22"
-   },
-   {
     "nom": "WTA 1000",
     "matchs": 37,
     "pct_bons": 75.7,
     "bilan": "18-19"
+   },
+   {
+    "nom": "WTA 250",
+    "matchs": 35,
+    "pct_bons": 60.0,
+    "bilan": "15-20"
    },
    {
     "nom": "Grand Chelem",
@@ -42741,6 +43419,12 @@
     "matchs": 6,
     "pct_bons": 50.0,
     "bilan": "2-4"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 4,
+    "pct_bons": 25.0,
+    "bilan": "2-2"
    },
    {
     "nom": "Coupe Davis / BJK Cup",
@@ -43064,16 +43748,22 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 19,
-    "pct_bons": 63.2,
-    "bilan": "9-10"
-   },
-   {
     "nom": "Masters 1000",
     "matchs": 12,
     "pct_bons": 58.3,
     "bilan": "6-6"
+   },
+   {
+    "nom": "ATP 250",
+    "matchs": 11,
+    "pct_bons": 54.5,
+    "bilan": "6-5"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 8,
+    "pct_bons": 75.0,
+    "bilan": "3-5"
    },
    {
     "nom": "Grand Chelem",
@@ -43319,10 +44009,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 63,
-    "pct_bons": 63.5,
-    "bilan": "27-36"
+    "nom": "ATP 250",
+    "matchs": 54,
+    "pct_bons": 63.0,
+    "bilan": "24-30"
    },
    {
     "nom": "Masters 1000",
@@ -43335,6 +44025,12 @@
     "matchs": 15,
     "pct_bons": 60.0,
     "bilan": "3-12"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 9,
+    "pct_bons": 66.7,
+    "bilan": "3-6"
    },
    {
     "nom": "Jeux olympiques",
@@ -43652,16 +44348,22 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 23,
-    "pct_bons": 60.9,
-    "bilan": "11-12"
+    "nom": "ATP 250",
+    "matchs": 15,
+    "pct_bons": 66.7,
+    "bilan": "6-9"
    },
    {
     "nom": "Grand Chelem",
     "matchs": 14,
     "pct_bons": 64.3,
     "bilan": "6-8"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 8,
+    "pct_bons": 50.0,
+    "bilan": "5-3"
    },
    {
     "nom": "Masters 1000",
@@ -43908,15 +44610,21 @@
    },
    {
     "nom": "WTA 250",
-    "matchs": 18,
-    "pct_bons": 50.0,
-    "bilan": "10-8"
+    "matchs": 14,
+    "pct_bons": 35.7,
+    "bilan": "8-6"
    },
    {
     "nom": "Jeux olympiques",
     "matchs": 6,
     "pct_bons": 83.3,
     "bilan": "5-1"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 4,
+    "pct_bons": 100.0,
+    "bilan": "2-2"
    }
   ],
   "tournois": [
@@ -44786,16 +45494,22 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 41,
-    "pct_bons": 61.0,
-    "bilan": "23-18"
+    "nom": "ATP 250",
+    "matchs": 27,
+    "pct_bons": 59.3,
+    "bilan": "17-10"
    },
    {
     "nom": "Masters 1000",
     "matchs": 20,
     "pct_bons": 65.0,
     "bilan": "8-12"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 14,
+    "pct_bons": 64.3,
+    "bilan": "6-8"
    },
    {
     "nom": "Grand Chelem",
@@ -45071,10 +45785,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 21,
-    "pct_bons": 57.1,
-    "bilan": "10-11"
+    "nom": "ATP 250",
+    "matchs": 20,
+    "pct_bons": 55.0,
+    "bilan": "10-10"
    },
    {
     "nom": "Masters 1000",
@@ -45093,6 +45807,12 @@
     "matchs": 5,
     "pct_bons": 60.0,
     "bilan": "2-3"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 1,
+    "pct_bons": 100.0,
+    "bilan": "0-1"
    }
   ],
   "tournois": [
@@ -45759,9 +46479,9 @@
   "categories": [
    {
     "nom": "WTA 250",
-    "matchs": 46,
-    "pct_bons": 63.0,
-    "bilan": "32-14"
+    "matchs": 41,
+    "pct_bons": 63.4,
+    "bilan": "28-13"
    },
    {
     "nom": "WTA 1000",
@@ -45780,6 +46500,12 @@
     "matchs": 20,
     "pct_bons": 70.0,
     "bilan": "8-12"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 5,
+    "pct_bons": 60.0,
+    "bilan": "4-1"
    },
    {
     "nom": "Coupe Davis / BJK Cup",
@@ -46710,15 +47436,21 @@
    },
    {
     "nom": "WTA 250",
-    "matchs": 5,
-    "pct_bons": 60.0,
-    "bilan": "2-3"
+    "matchs": 4,
+    "pct_bons": 50.0,
+    "bilan": "1-3"
    },
    {
     "nom": "WTA 500",
     "matchs": 3,
     "pct_bons": 66.7,
     "bilan": "1-2"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 1,
+    "pct_bons": 100.0,
+    "bilan": "1-0"
    },
    {
     "nom": "Coupe Davis / BJK Cup",
@@ -46904,10 +47636,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 32,
-    "pct_bons": 62.5,
-    "bilan": "14-18"
+    "nom": "ATP 250",
+    "matchs": 25,
+    "pct_bons": 60.0,
+    "bilan": "12-13"
    },
    {
     "nom": "Masters 1000",
@@ -46920,6 +47652,12 @@
     "matchs": 10,
     "pct_bons": 70.0,
     "bilan": "4-6"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 7,
+    "pct_bons": 71.4,
+    "bilan": "2-5"
    },
    {
     "nom": "Masters de fin d'année",
@@ -47921,22 +48659,34 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 87,
-    "pct_bons": 58.6,
-    "bilan": "54-33"
-   },
-   {
     "nom": "Masters 1000",
     "matchs": 47,
     "pct_bons": 59.6,
     "bilan": "26-21"
    },
    {
+    "nom": "ATP 500",
+    "matchs": 43,
+    "pct_bons": 58.1,
+    "bilan": "25-18"
+   },
+   {
+    "nom": "ATP 250",
+    "matchs": 42,
+    "pct_bons": 59.5,
+    "bilan": "27-15"
+   },
+   {
     "nom": "Grand Chelem",
     "matchs": 25,
     "pct_bons": 76.0,
     "bilan": "15-10"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 2,
+    "pct_bons": 50.0,
+    "bilan": "2-0"
    }
   ],
   "tournois": [
@@ -48296,16 +49046,22 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 91,
-    "pct_bons": 59.3,
-    "bilan": "57-34"
+    "nom": "ATP 250",
+    "matchs": 49,
+    "pct_bons": 65.3,
+    "bilan": "33-16"
    },
    {
     "nom": "Masters 1000",
     "matchs": 45,
     "pct_bons": 57.8,
     "bilan": "21-24"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 40,
+    "pct_bons": 52.5,
+    "bilan": "23-17"
    },
    {
     "nom": "Grand Chelem",
@@ -48323,6 +49079,12 @@
     "nom": "Jeux olympiques",
     "matchs": 2,
     "pct_bons": 100.0,
+    "bilan": "1-1"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 2,
+    "pct_bons": 50.0,
     "bilan": "1-1"
    },
    {
@@ -48677,10 +49439,16 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 77,
-    "pct_bons": 63.6,
-    "bilan": "47-30"
+    "nom": "ATP 250",
+    "matchs": 40,
+    "pct_bons": 72.5,
+    "bilan": "23-17"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 37,
+    "pct_bons": 54.1,
+    "bilan": "24-13"
    },
    {
     "nom": "Masters 1000",
@@ -49397,16 +50165,16 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 64,
-    "pct_bons": 59.4,
-    "bilan": "37-27"
-   },
-   {
     "nom": "Masters 1000",
     "matchs": 49,
     "pct_bons": 61.2,
     "bilan": "32-17"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 31,
+    "pct_bons": 64.5,
+    "bilan": "17-14"
    },
    {
     "nom": "Grand Chelem",
@@ -49415,10 +50183,22 @@
     "bilan": "20-10"
    },
    {
+    "nom": "ATP 250",
+    "matchs": 27,
+    "pct_bons": 55.6,
+    "bilan": "18-9"
+   },
+   {
     "nom": "Coupe Davis / BJK Cup",
     "matchs": 7,
     "pct_bons": 85.7,
     "bilan": "4-3"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 6,
+    "pct_bons": 50.0,
+    "bilan": "2-4"
    },
    {
     "nom": "Masters de fin d'année",
@@ -49748,10 +50528,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 71,
-    "pct_bons": 57.7,
-    "bilan": "26-45"
+    "nom": "ATP 250",
+    "matchs": 49,
+    "pct_bons": 53.1,
+    "bilan": "19-30"
    },
    {
     "nom": "Masters 1000",
@@ -49764,6 +50544,18 @@
     "matchs": 22,
     "pct_bons": 68.2,
     "bilan": "11-11"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 18,
+    "pct_bons": 61.1,
+    "bilan": "6-12"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 4,
+    "pct_bons": 100.0,
+    "bilan": "1-3"
    },
    {
     "nom": "Coupe Davis / BJK Cup",
@@ -50147,10 +50939,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 16,
-    "pct_bons": 50.0,
-    "bilan": "8-8"
+    "nom": "ATP 250",
+    "matchs": 15,
+    "pct_bons": 46.7,
+    "bilan": "8-7"
    },
    {
     "nom": "Masters 1000",
@@ -50163,6 +50955,12 @@
     "matchs": 6,
     "pct_bons": 100.0,
     "bilan": "2-4"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 1,
+    "pct_bons": 100.0,
+    "bilan": "0-1"
    }
   ],
   "tournois": [
@@ -50360,22 +51158,28 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 12,
-    "pct_bons": 75.0,
-    "bilan": "4-8"
-   },
-   {
     "nom": "Grand Chelem",
     "matchs": 9,
     "pct_bons": 66.7,
     "bilan": "3-6"
    },
    {
+    "nom": "ATP 250",
+    "matchs": 9,
+    "pct_bons": 66.7,
+    "bilan": "4-5"
+   },
+   {
     "nom": "Coupe Davis / BJK Cup",
     "matchs": 8,
     "pct_bons": 37.5,
     "bilan": "3-5"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 3,
+    "pct_bons": 100.0,
+    "bilan": "0-3"
    },
    {
     "nom": "Masters 1000",
@@ -50585,22 +51389,28 @@
     "bilan": "22-28"
    },
    {
-    "nom": "WTA 250",
-    "matchs": 47,
-    "pct_bons": 68.1,
-    "bilan": "32-15"
-   },
-   {
     "nom": "WTA 500",
     "matchs": 44,
     "pct_bons": 54.5,
     "bilan": "26-18"
    },
    {
+    "nom": "WTA 250",
+    "matchs": 43,
+    "pct_bons": 67.4,
+    "bilan": "30-13"
+   },
+   {
     "nom": "Grand Chelem",
     "matchs": 23,
     "pct_bons": 69.6,
     "bilan": "11-12"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 4,
+    "pct_bons": 75.0,
+    "bilan": "2-2"
    },
    {
     "nom": "Jeux olympiques",
@@ -50948,16 +51758,22 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 93,
-    "pct_bons": 59.1,
-    "bilan": "54-39"
-   },
-   {
     "nom": "Masters 1000",
     "matchs": 50,
     "pct_bons": 60.0,
     "bilan": "25-25"
+   },
+   {
+    "nom": "ATP 250",
+    "matchs": 48,
+    "pct_bons": 54.2,
+    "bilan": "28-20"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 44,
+    "pct_bons": 65.9,
+    "bilan": "25-19"
    },
    {
     "nom": "Grand Chelem",
@@ -50970,6 +51786,12 @@
     "matchs": 3,
     "pct_bons": 100.0,
     "bilan": "3-0"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 1,
+    "pct_bons": 0.0,
+    "bilan": "1-0"
    }
   ],
   "tournois": [
@@ -51311,16 +52133,22 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 67,
-    "pct_bons": 55.2,
-    "bilan": "32-35"
+    "nom": "ATP 250",
+    "matchs": 35,
+    "pct_bons": 54.3,
+    "bilan": "15-20"
    },
    {
     "nom": "Masters 1000",
     "matchs": 32,
     "pct_bons": 68.8,
     "bilan": "14-18"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 30,
+    "pct_bons": 56.7,
+    "bilan": "17-13"
    },
    {
     "nom": "Grand Chelem",
@@ -51333,6 +52161,12 @@
     "matchs": 4,
     "pct_bons": 25.0,
     "bilan": "1-3"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 2,
+    "pct_bons": 50.0,
+    "bilan": "0-2"
    },
    {
     "nom": "Jeux olympiques",
@@ -51698,16 +52532,22 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 34,
-    "pct_bons": 61.8,
-    "bilan": "16-18"
+    "nom": "ATP 250",
+    "matchs": 20,
+    "pct_bons": 55.0,
+    "bilan": "10-10"
    },
    {
     "nom": "Masters 1000",
     "matchs": 18,
     "pct_bons": 72.2,
     "bilan": "7-11"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 14,
+    "pct_bons": 71.4,
+    "bilan": "6-8"
    },
    {
     "nom": "Grand Chelem",
@@ -52352,10 +53192,16 @@
     "bilan": "1-1"
    },
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 2,
-    "pct_bons": 50.0,
-    "bilan": "0-2"
+    "nom": "ATP 500",
+    "matchs": 1,
+    "pct_bons": 100.0,
+    "bilan": "0-1"
+   },
+   {
+    "nom": "ATP 250",
+    "matchs": 1,
+    "pct_bons": 0.0,
+    "bilan": "0-1"
    }
   ],
   "tournois": [
@@ -53123,10 +53969,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 59,
-    "pct_bons": 62.7,
-    "bilan": "26-33"
+    "nom": "ATP 250",
+    "matchs": 41,
+    "pct_bons": 56.1,
+    "bilan": "19-22"
    },
    {
     "nom": "Masters 1000",
@@ -53139,6 +53985,12 @@
     "matchs": 22,
     "pct_bons": 59.1,
     "bilan": "11-11"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 18,
+    "pct_bons": 77.8,
+    "bilan": "7-11"
    },
    {
     "nom": "Coupe Davis / BJK Cup",
@@ -53480,16 +54332,22 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 82,
-    "pct_bons": 58.5,
-    "bilan": "46-36"
-   },
-   {
     "nom": "Masters 1000",
     "matchs": 42,
     "pct_bons": 61.9,
     "bilan": "20-22"
+   },
+   {
+    "nom": "ATP 250",
+    "matchs": 41,
+    "pct_bons": 61.0,
+    "bilan": "25-16"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 37,
+    "pct_bons": 59.5,
+    "bilan": "21-16"
    },
    {
     "nom": "Grand Chelem",
@@ -53502,6 +54360,12 @@
     "matchs": 8,
     "pct_bons": 87.5,
     "bilan": "4-4"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 4,
+    "pct_bons": 25.0,
+    "bilan": "0-4"
    },
    {
     "nom": "Jeux olympiques",
@@ -54608,16 +55472,16 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 58,
-    "pct_bons": 55.2,
-    "bilan": "32-26"
-   },
-   {
     "nom": "Masters 1000",
     "matchs": 43,
     "pct_bons": 58.1,
     "bilan": "22-21"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 28,
+    "pct_bons": 60.7,
+    "bilan": "16-12"
    },
    {
     "nom": "Grand Chelem",
@@ -54626,9 +55490,21 @@
     "bilan": "17-11"
    },
    {
+    "nom": "ATP 250",
+    "matchs": 26,
+    "pct_bons": 50.0,
+    "bilan": "14-12"
+   },
+   {
     "nom": "Coupe Davis / BJK Cup",
     "matchs": 4,
     "pct_bons": 100.0,
+    "bilan": "2-2"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 4,
+    "pct_bons": 50.0,
     "bilan": "2-2"
    },
    {
@@ -54960,9 +55836,9 @@
    },
    {
     "nom": "WTA 250",
-    "matchs": 26,
-    "pct_bons": 57.7,
-    "bilan": "13-13"
+    "matchs": 23,
+    "pct_bons": 60.9,
+    "bilan": "12-11"
    },
    {
     "nom": "Grand Chelem",
@@ -54975,6 +55851,12 @@
     "matchs": 8,
     "pct_bons": 62.5,
     "bilan": "3-5"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 3,
+    "pct_bons": 33.3,
+    "bilan": "1-2"
    },
    {
     "nom": "Jeux olympiques",
@@ -55535,16 +56417,22 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 77,
-    "pct_bons": 55.8,
-    "bilan": "39-38"
+    "nom": "ATP 250",
+    "matchs": 46,
+    "pct_bons": 54.3,
+    "bilan": "25-21"
    },
    {
     "nom": "Masters 1000",
     "matchs": 43,
     "pct_bons": 60.5,
     "bilan": "20-23"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 31,
+    "pct_bons": 58.1,
+    "bilan": "14-17"
    },
    {
     "nom": "Grand Chelem",
@@ -55899,9 +56787,9 @@
    },
    {
     "nom": "WTA 250",
-    "matchs": 26,
-    "pct_bons": 80.8,
-    "bilan": "19-7"
+    "matchs": 23,
+    "pct_bons": 78.3,
+    "bilan": "17-6"
    },
    {
     "nom": "WTA 1000",
@@ -55926,6 +56814,12 @@
     "matchs": 4,
     "pct_bons": 50.0,
     "bilan": "2-2"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 3,
+    "pct_bons": 100.0,
+    "bilan": "2-1"
    }
   ],
   "tournois": [
@@ -56897,16 +57791,22 @@
     "bilan": "9-7"
    },
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 12,
-    "pct_bons": 50.0,
-    "bilan": "9-3"
+    "nom": "ATP 250",
+    "matchs": 11,
+    "pct_bons": 45.5,
+    "bilan": "9-2"
    },
    {
     "nom": "Grand Chelem",
     "matchs": 6,
     "pct_bons": 83.3,
     "bilan": "3-3"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 1,
+    "pct_bons": 100.0,
+    "bilan": "0-1"
    },
    {
     "nom": "Coupe Davis / BJK Cup",
@@ -57473,10 +58373,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 42,
-    "pct_bons": 57.1,
-    "bilan": "20-22"
+    "nom": "ATP 250",
+    "matchs": 28,
+    "pct_bons": 53.6,
+    "bilan": "13-15"
    },
    {
     "nom": "Masters 1000",
@@ -57489,6 +58389,12 @@
     "matchs": 14,
     "pct_bons": 71.4,
     "bilan": "5-9"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 14,
+    "pct_bons": 64.3,
+    "bilan": "7-7"
    }
   ],
   "tournois": [
@@ -58607,15 +59513,15 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 16,
-    "pct_bons": 56.2,
-    "bilan": "9-7"
-   },
-   {
     "nom": "Grand Chelem",
     "matchs": 12,
     "pct_bons": 41.7,
+    "bilan": "7-5"
+   },
+   {
+    "nom": "ATP 250",
+    "matchs": 12,
+    "pct_bons": 58.3,
     "bilan": "7-5"
    },
    {
@@ -58623,6 +59529,12 @@
     "matchs": 6,
     "pct_bons": 83.3,
     "bilan": "2-4"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 4,
+    "pct_bons": 50.0,
+    "bilan": "2-2"
    },
    {
     "nom": "Coupe Davis / BJK Cup",
@@ -58827,9 +59739,9 @@
   "categories": [
    {
     "nom": "WTA 250",
-    "matchs": 42,
-    "pct_bons": 54.8,
-    "bilan": "26-16"
+    "matchs": 40,
+    "pct_bons": 52.5,
+    "bilan": "26-14"
    },
    {
     "nom": "WTA 1000",
@@ -58848,6 +59760,12 @@
     "matchs": 13,
     "pct_bons": 61.5,
     "bilan": "4-9"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 2,
+    "pct_bons": 100.0,
+    "bilan": "0-2"
    },
    {
     "nom": "Coupe Davis / BJK Cup",
@@ -59486,16 +60404,22 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 71,
-    "pct_bons": 64.8,
-    "bilan": "37-34"
+    "nom": "ATP 250",
+    "matchs": 43,
+    "pct_bons": 65.1,
+    "bilan": "27-16"
    },
    {
     "nom": "Masters 1000",
     "matchs": 39,
     "pct_bons": 51.3,
     "bilan": "19-20"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 24,
+    "pct_bons": 70.8,
+    "bilan": "7-17"
    },
    {
     "nom": "Grand Chelem",
@@ -59508,6 +60432,12 @@
     "matchs": 11,
     "pct_bons": 36.4,
     "bilan": "8-3"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 4,
+    "pct_bons": 25.0,
+    "bilan": "3-1"
    },
    {
     "nom": "Jeux olympiques",
@@ -59867,16 +60797,22 @@
     "bilan": "26-21"
    },
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 44,
-    "pct_bons": 65.9,
-    "bilan": "15-29"
+    "nom": "ATP 250",
+    "matchs": 25,
+    "pct_bons": 60.0,
+    "bilan": "11-14"
    },
    {
     "nom": "Grand Chelem",
     "matchs": 23,
     "pct_bons": 69.6,
     "bilan": "11-12"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 19,
+    "pct_bons": 73.7,
+    "bilan": "4-15"
    },
    {
     "nom": "Jeux olympiques",
@@ -60200,10 +61136,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 41,
-    "pct_bons": 70.7,
-    "bilan": "23-18"
+    "nom": "ATP 250",
+    "matchs": 30,
+    "pct_bons": 70.0,
+    "bilan": "17-13"
    },
    {
     "nom": "Masters 1000",
@@ -60216,6 +61152,12 @@
     "matchs": 13,
     "pct_bons": 53.8,
     "bilan": "4-9"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 11,
+    "pct_bons": 72.7,
+    "bilan": "6-5"
    },
    {
     "nom": "Coupe Davis / BJK Cup",
@@ -60503,10 +61445,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 19,
-    "pct_bons": 63.2,
-    "bilan": "5-14"
+    "nom": "ATP 250",
+    "matchs": 14,
+    "pct_bons": 71.4,
+    "bilan": "4-10"
    },
    {
     "nom": "Grand Chelem",
@@ -60519,6 +61461,12 @@
     "matchs": 12,
     "pct_bons": 41.7,
     "bilan": "5-7"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 5,
+    "pct_bons": 40.0,
+    "bilan": "1-4"
    }
   ],
   "tournois": [
@@ -61418,12 +62366,6 @@
   ],
   "categories": [
    {
-    "nom": "WTA 250",
-    "matchs": 16,
-    "pct_bons": 62.5,
-    "bilan": "7-9"
-   },
-   {
     "nom": "Grand Chelem",
     "matchs": 14,
     "pct_bons": 64.3,
@@ -61434,6 +62376,18 @@
     "matchs": 13,
     "pct_bons": 46.2,
     "bilan": "6-7"
+   },
+   {
+    "nom": "WTA 250",
+    "matchs": 13,
+    "pct_bons": 61.5,
+    "bilan": "6-7"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 3,
+    "pct_bons": 66.7,
+    "bilan": "1-2"
    },
    {
     "nom": "WTA 500",
@@ -62219,10 +63173,16 @@
     "bilan": "19-13"
    },
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 29,
-    "pct_bons": 72.4,
-    "bilan": "9-20"
+    "nom": "ATP 250",
+    "matchs": 16,
+    "pct_bons": 75.0,
+    "bilan": "4-12"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 13,
+    "pct_bons": 69.2,
+    "bilan": "5-8"
    },
    {
     "nom": "Grand Chelem",
@@ -63014,16 +63974,22 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 51,
-    "pct_bons": 58.8,
-    "bilan": "21-30"
-   },
-   {
     "nom": "Masters 1000",
     "matchs": 49,
     "pct_bons": 61.2,
     "bilan": "24-25"
+   },
+   {
+    "nom": "ATP 250",
+    "matchs": 26,
+    "pct_bons": 53.8,
+    "bilan": "10-16"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 25,
+    "pct_bons": 64.0,
+    "bilan": "11-14"
    },
    {
     "nom": "Grand Chelem",
@@ -63365,10 +64331,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 28,
-    "pct_bons": 57.1,
-    "bilan": "15-13"
+    "nom": "ATP 250",
+    "matchs": 25,
+    "pct_bons": 56.0,
+    "bilan": "14-11"
    },
    {
     "nom": "Masters 1000",
@@ -63381,6 +64347,12 @@
     "matchs": 4,
     "pct_bons": 50.0,
     "bilan": "1-3"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 3,
+    "pct_bons": 66.7,
+    "bilan": "1-2"
    }
   ],
   "tournois": [
@@ -63608,10 +64580,10 @@
     "bilan": "11-9"
    },
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 12,
-    "pct_bons": 50.0,
-    "bilan": "5-7"
+    "nom": "ATP 250",
+    "matchs": 9,
+    "pct_bons": 55.6,
+    "bilan": "4-5"
    },
    {
     "nom": "Grand Chelem",
@@ -63629,6 +64601,12 @@
     "nom": "Coupe Davis / BJK Cup",
     "matchs": 3,
     "pct_bons": 100.0,
+    "bilan": "1-2"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 3,
+    "pct_bons": 33.3,
     "bilan": "1-2"
    }
   ],
@@ -63851,10 +64829,16 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 9,
-    "pct_bons": 44.4,
-    "bilan": "2-7"
+    "nom": "ATP 250",
+    "matchs": 7,
+    "pct_bons": 28.6,
+    "bilan": "2-5"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 2,
+    "pct_bons": 100.0,
+    "bilan": "0-2"
    },
    {
     "nom": "Coupe Davis / BJK Cup",
@@ -64046,10 +65030,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 41,
-    "pct_bons": 58.5,
-    "bilan": "23-18"
+    "nom": "ATP 250",
+    "matchs": 30,
+    "pct_bons": 56.7,
+    "bilan": "21-9"
    },
    {
     "nom": "Masters 1000",
@@ -64062,6 +65046,12 @@
     "matchs": 13,
     "pct_bons": 61.5,
     "bilan": "6-7"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 11,
+    "pct_bons": 63.6,
+    "bilan": "2-9"
    },
    {
     "nom": "Masters de fin d'année",
@@ -64325,10 +65315,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 33,
-    "pct_bons": 57.6,
-    "bilan": "17-16"
+    "nom": "ATP 250",
+    "matchs": 27,
+    "pct_bons": 55.6,
+    "bilan": "16-11"
    },
    {
     "nom": "Grand Chelem",
@@ -64341,6 +65331,12 @@
     "matchs": 12,
     "pct_bons": 41.7,
     "bilan": "5-7"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 6,
+    "pct_bons": 66.7,
+    "bilan": "1-5"
    },
    {
     "nom": "Coupe Davis / BJK Cup",
@@ -64805,10 +65801,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 42,
-    "pct_bons": 52.4,
-    "bilan": "19-23"
+    "nom": "ATP 250",
+    "matchs": 35,
+    "pct_bons": 48.6,
+    "bilan": "16-19"
    },
    {
     "nom": "Grand Chelem",
@@ -64821,6 +65817,12 @@
     "matchs": 8,
     "pct_bons": 87.5,
     "bilan": "4-4"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 7,
+    "pct_bons": 71.4,
+    "bilan": "3-4"
    },
    {
     "nom": "Coupe Davis / BJK Cup",
@@ -65774,10 +66776,16 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 18,
-    "pct_bons": 44.4,
-    "bilan": "11-7"
+    "nom": "ATP 250",
+    "matchs": 12,
+    "pct_bons": 41.7,
+    "bilan": "7-5"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 6,
+    "pct_bons": 50.0,
+    "bilan": "4-2"
    },
    {
     "nom": "Coupe Davis / BJK Cup",
@@ -66164,10 +67172,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 71,
-    "pct_bons": 60.6,
-    "bilan": "31-40"
+    "nom": "ATP 250",
+    "matchs": 50,
+    "pct_bons": 60.0,
+    "bilan": "23-27"
    },
    {
     "nom": "Masters 1000",
@@ -66182,10 +67190,22 @@
     "bilan": "13-12"
    },
    {
+    "nom": "ATP 500",
+    "matchs": 19,
+    "pct_bons": 68.4,
+    "bilan": "7-12"
+   },
+   {
     "nom": "Coupe Davis / BJK Cup",
     "matchs": 5,
     "pct_bons": 40.0,
     "bilan": "3-2"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 2,
+    "pct_bons": 0.0,
+    "bilan": "1-1"
    }
   ],
   "tournois": [
@@ -66740,16 +67760,22 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 93,
-    "pct_bons": 55.9,
-    "bilan": "52-41"
+    "nom": "ATP 500",
+    "matchs": 49,
+    "pct_bons": 57.1,
+    "bilan": "29-20"
    },
    {
     "nom": "Masters 1000",
     "matchs": 48,
     "pct_bons": 52.1,
     "bilan": "24-24"
+   },
+   {
+    "nom": "ATP 250",
+    "matchs": 37,
+    "pct_bons": 54.1,
+    "bilan": "20-17"
    },
    {
     "nom": "Grand Chelem",
@@ -66762,6 +67788,12 @@
     "matchs": 8,
     "pct_bons": 50.0,
     "bilan": "4-4"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 7,
+    "pct_bons": 57.1,
+    "bilan": "3-4"
    },
    {
     "nom": "Masters de fin d'année",
@@ -67121,10 +68153,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 33,
-    "pct_bons": 51.5,
-    "bilan": "19-14"
+    "nom": "ATP 250",
+    "matchs": 29,
+    "pct_bons": 55.2,
+    "bilan": "17-12"
    },
    {
     "nom": "Masters 1000",
@@ -67137,6 +68169,12 @@
     "matchs": 9,
     "pct_bons": 66.7,
     "bilan": "3-6"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 4,
+    "pct_bons": 25.0,
+    "bilan": "2-2"
    },
    {
     "nom": "Coupe Davis / BJK Cup",
@@ -67940,16 +68978,22 @@
     "bilan": "18-14"
    },
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 31,
-    "pct_bons": 51.6,
-    "bilan": "18-13"
-   },
-   {
     "nom": "Grand Chelem",
     "matchs": 19,
     "pct_bons": 31.6,
     "bilan": "12-7"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 16,
+    "pct_bons": 56.2,
+    "bilan": "9-7"
+   },
+   {
+    "nom": "ATP 250",
+    "matchs": 14,
+    "pct_bons": 42.9,
+    "bilan": "8-6"
    },
    {
     "nom": "Coupe Davis / BJK Cup",
@@ -67962,6 +69006,12 @@
     "matchs": 5,
     "pct_bons": 40.0,
     "bilan": "5-0"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 1,
+    "pct_bons": 100.0,
+    "bilan": "1-0"
    }
   ],
   "tournois": [
@@ -68220,15 +69270,9 @@
   "categories": [
    {
     "nom": "WTA 250",
-    "matchs": 37,
-    "pct_bons": 48.6,
-    "bilan": "21-16"
-   },
-   {
-    "nom": "WTA 1000",
-    "matchs": 19,
-    "pct_bons": 47.4,
-    "bilan": "5-14"
+    "matchs": 33,
+    "pct_bons": 45.5,
+    "bilan": "20-13"
    },
    {
     "nom": "WTA 500",
@@ -68237,10 +69281,22 @@
     "bilan": "8-11"
    },
    {
+    "nom": "WTA 1000",
+    "matchs": 19,
+    "pct_bons": 47.4,
+    "bilan": "5-14"
+   },
+   {
     "nom": "Grand Chelem",
     "matchs": 16,
     "pct_bons": 62.5,
     "bilan": "5-11"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 4,
+    "pct_bons": 75.0,
+    "bilan": "1-3"
    },
    {
     "nom": "Jeux olympiques",
@@ -68855,10 +69911,16 @@
     "bilan": "19-11"
    },
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 24,
-    "pct_bons": 45.8,
-    "bilan": "12-12"
+    "nom": "ATP 500",
+    "matchs": 13,
+    "pct_bons": 46.2,
+    "bilan": "10-3"
+   },
+   {
+    "nom": "ATP 250",
+    "matchs": 11,
+    "pct_bons": 45.5,
+    "bilan": "2-9"
    },
    {
     "nom": "Coupe Davis / BJK Cup",
@@ -69116,16 +70178,16 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 15,
-    "pct_bons": 46.7,
-    "bilan": "7-8"
-   },
-   {
     "nom": "Grand Chelem",
     "matchs": 14,
     "pct_bons": 57.1,
     "bilan": "7-7"
+   },
+   {
+    "nom": "ATP 250",
+    "matchs": 11,
+    "pct_bons": 27.3,
+    "bilan": "5-6"
    },
    {
     "nom": "Masters 1000",
@@ -69138,6 +70200,18 @@
     "matchs": 4,
     "pct_bons": 50.0,
     "bilan": "3-1"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 3,
+    "pct_bons": 100.0,
+    "bilan": "2-1"
+   },
+   {
+    "nom": "Épreuves par équipes",
+    "matchs": 1,
+    "pct_bons": 100.0,
+    "bilan": "0-1"
    }
   ],
   "tournois": [
@@ -69347,7 +70421,7 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
+    "nom": "ATP 250",
     "matchs": 18,
     "pct_bons": 44.4,
     "bilan": "10-8"
@@ -69773,10 +70847,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 34,
-    "pct_bons": 47.1,
-    "bilan": "16-18"
+    "nom": "ATP 250",
+    "matchs": 30,
+    "pct_bons": 43.3,
+    "bilan": "16-14"
    },
    {
     "nom": "Masters 1000",
@@ -69789,6 +70863,12 @@
     "matchs": 16,
     "pct_bons": 62.5,
     "bilan": "7-9"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 4,
+    "pct_bons": 75.0,
+    "bilan": "0-4"
    }
   ],
   "tournois": [
@@ -70070,10 +71150,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 18,
-    "pct_bons": 27.8,
-    "bilan": "8-10"
+    "nom": "ATP 250",
+    "matchs": 12,
+    "pct_bons": 25.0,
+    "bilan": "4-8"
    },
    {
     "nom": "Masters 1000",
@@ -70086,6 +71166,12 @@
     "matchs": 8,
     "pct_bons": 87.5,
     "bilan": "4-4"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 6,
+    "pct_bons": 33.3,
+    "bilan": "4-2"
    },
    {
     "nom": "Coupe Davis / BJK Cup",
@@ -70289,10 +71375,16 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 36,
-    "pct_bons": 38.9,
-    "bilan": "22-14"
+    "nom": "ATP 250",
+    "matchs": 24,
+    "pct_bons": 33.3,
+    "bilan": "14-10"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 12,
+    "pct_bons": 50.0,
+    "bilan": "8-4"
    },
    {
     "nom": "Masters 1000",
@@ -70763,10 +71855,10 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
-    "matchs": 12,
-    "pct_bons": 41.7,
-    "bilan": "8-4"
+    "nom": "ATP 250",
+    "matchs": 9,
+    "pct_bons": 33.3,
+    "bilan": "7-2"
    },
    {
     "nom": "Grand Chelem",
@@ -70779,6 +71871,12 @@
     "matchs": 6,
     "pct_bons": 33.3,
     "bilan": "4-2"
+   },
+   {
+    "nom": "ATP 500",
+    "matchs": 3,
+    "pct_bons": 66.7,
+    "bilan": "1-2"
    }
   ],
   "tournois": [
@@ -70940,7 +72038,7 @@
   ],
   "categories": [
    {
-    "nom": "ATP 250 / 500",
+    "nom": "ATP 250",
     "matchs": 5,
     "pct_bons": 20.0,
     "bilan": "1-4"

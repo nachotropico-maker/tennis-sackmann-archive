@@ -17,6 +17,21 @@ NIV = {"G": "Grand Chelem", "M": "Masters 1000", "PM": "WTA 1000", "P": "WTA 500
        "I": "WTA 250", "F": "Masters de fin d'année", "D": "Coupe Davis / BJK Cup", "O": "Jeux olympiques"}
 SURF = {"Hard": "Dur", "Clay": "Terre battue", "Grass": "Gazon"}
 
+# Les archives classent les ATP 250 et 500 dans le même niveau « A » : on les sépare par la liste officielle des 500.
+ATP500 = {"rotterdam", "rio de janeiro", "acapulco", "dubai", "barcelona", "halle", "queen's club", "hamburg",
+          "washington", "beijing", "tokyo", "basel", "vienna"}
+ATP500_DEPUIS_2025 = {"doha", "munich", "dallas"}
+EQUIPES = {"united cup", "laver cup"}
+
+def categorie(niveau, tournoi, annee, tour):
+    if tour == "atp" and niveau == "A":
+        t = str(tournoi).lower()
+        if t in EQUIPES: return "Épreuves par équipes"
+        if t in ATP500 or (t in ATP500_DEPUIS_2025 and annee >= 2025): return "ATP 500"
+        return "ATP 250"
+    if str(tournoi).lower() == "united cup": return "Épreuves par équipes"
+    return NIV.get(niveau, "Autre")
+
 def nom_tournoi(t, tour):
     """Une même épreuve porte parfois deux noms selon la source (archive / saisie live)."""
     t = str(t); low = t.lower()
@@ -71,7 +86,7 @@ for tour in ["atp", "wta"]:
         m["p_joueur"] = m.p_gagnant.where(m.victoire, 1 - m.p_gagnant)
         m["bon"] = m.p_gagnant > .5
         m["annee"] = (m.date // 10000).astype(str)
-        m["categorie"] = m.niveau.map(NIV).fillna("Autre")
+        m["categorie"] = [categorie(n, t, d // 10000, tour) for n, t, d in zip(m.niveau, m.tournoi, m.date)]
         m["tournoi"] = m.tournoi.map(lambda t: nom_tournoi(t, tour))
         m["surf"] = m.surface.map(SURF).fillna("Autre")
         m["adversaire"] = m.perdant.where(m.victoire, m.gagnant)
