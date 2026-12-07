@@ -53,3 +53,10 @@ Le **tennis est le sujet principal** de la conversation de développement (déci
 - Résultat : aucune amélioration nette (écarts ≤ 0,2 pt de précision, Brier identique, bruit statistique ±0,45 pt). Modèle inchangé.
 - Enseignement : quand on découpe, les poids les plus forts sont la solidité de SA 2e balle et le retour sur la 1re adverse (cohérent avec Bologne), mais l'info est déjà contenue dans service/retour globaux + Elo.
 - Utile en revanche pour l'explication des matchs (à afficher dans les raisons plus tard).
+
+### 07/12 — Tests 1, 2, 3, 4, 6 (agent/exp_tests_bologne.py)
+- 1 Séries de défaites (brute, « mauvaises », surprise cumulée) : aucun gain, la forme pondérée par l'adversaire suffit. Affichage corrigé : la raison précise si les défaites étaient attendues.
+- 2 Domicile : bonus constant suffisant (≈ +0,13 ATP / +0,09 WTA) ; aucune interaction avec l'écart de niveau. Attention : home × Elo est symétrique → fuite (résultat factice +1,7 pt écarté). Pas de Coupe Davis « à domicile » dans l'historique.
+- 3 Outsider : pas d'effet ; calibration ATP Coupe Davis favoris 75-85 % : 75 % réel pour 80 % annoncé (n=132, non significatif). WTA : favoris légèrement sous-estimés (réel +2-3 pts) → à surveiller.
+- 4 Points importants : corrélation d'une saison à l'autre ≈ +0,03 (BP sauvées/converties au-delà du niveau au service/retour) → pas un trait stable, surtout du hasard. Aucun gain.
+- 6 Face-à-face : 1, 2, 3, 5 ans ou aucun → équivalents ; on garde 3 ans. Pauses par tranches (45-90 j, 3-6 mois, > 6 mois) MIEUX que « > 45 j » → ADOPTÉ (Brier ATP 0,2107 → 0,2101).

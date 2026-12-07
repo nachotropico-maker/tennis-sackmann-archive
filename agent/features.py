@@ -184,7 +184,7 @@ def load_all(tour):
 
 FEATURES = ["elo", "tendance", "service", "retour", "bp_sauvees", "bp_converties", "style_vitesse",
             "forme", "tie_breaks", "sets_decisifs", "titre_recent", "matchs_7j", "sets_7j", "minutes_7j",
-            "abandon_recent", "rouille", "cinq_sets", "fin_de_tournoi", "grand_chelem", "face_a_face", "domicile"]
+            "abandon_recent", "pause_45_90", "pause_90_180", "pause_180", "cinq_sets", "fin_de_tournoi", "grand_chelem", "face_a_face", "domicile"]
 
 LABELS = {"elo": "Niveau Elo (surface + global)", "tendance": "Tendance de l'Elo (3 mois)",
           "service": "Points gagnés au service (12 mois)", "retour": "Points gagnés au retour (12 mois)",
@@ -193,12 +193,23 @@ LABELS = {"elo": "Niveau Elo (surface + global)", "tendance": "Tendance de l'Elo
           "tie_breaks": "Tie-breaks (12 mois)", "sets_decisifs": "Sets décisifs (12 mois)",
           "titre_recent": "Titre ou finale ces 14 jours", "matchs_7j": "Matchs joués (7 jours)",
           "sets_7j": "Sets joués (7 jours)", "minutes_7j": "Minutes de jeu (7 jours)",
-          "abandon_recent": "Abandon récent (30 jours)", "rouille": "Retour après une longue pause",
+          "abandon_recent": "Abandon récent (30 jours)", "pause_45_90": "Retour après 45 à 90 jours sans match", "pause_90_180": "Retour après 3 à 6 mois sans match",
+          "pause_180": "Retour après plus de 6 mois sans match",
           "cinq_sets": "Format en 5 sets", "fin_de_tournoi": "Fin de tournoi (quarts et après)",
           "grand_chelem": "Grand Chelem", "face_a_face": "Face-à-face récent sur la surface",
           "domicile": "Joue à domicile"}
 
 MEANS = {"atp": (0.635, 0.365), "wta": (0.565, 0.435)}
+
+
+def pause_bands(g):
+    """Longue pause par tranches (test du 07/12 : mieux qu'un simple « plus de 45 jours »)."""
+    return {"pause_45_90": float(45 < g <= 90), "pause_90_180": float(90 < g <= 180), "pause_180": float(g > 180)}
+
+
+def pause_diff(ga, gb):
+    a, b = pause_bands(ga), pause_bands(gb)
+    return {k: a[k] - b[k] for k in a}
 
 
 def _manuel():
@@ -260,6 +271,7 @@ class State:
         min7 = sum((x[4] if x[4] == x[4] and x[4] else x[3] * 42) for x in w7) / 100
         ret = 1.0 if any(x[8] and not x[1] for x in h if x[0] >= day - 30) else 0.0
         rust = 1.0 if (not h or day - h[-1][0] > 45) else 0.0
+        gap = day - h[-1][0] if h else 999
         titre = 0.0
         for x in reversed(h):
             if x[0] < day - 14:
@@ -279,7 +291,7 @@ class State:
         g_now = self.g.get(pid, 1500); g_old = self.elo_at(pid, day - 90)
         trend = (g_now - g_old) / 100 if g_old is not None else 0.0
         return {"forme": forme, "tb": (tbw + 5) / (tbw + tbl + 10), "dec": (dw + 5) / (dw + dl + 10),
-                "m7": m7, "s7": s7, "min7": min7, "ret": ret, "rust": rust, "titre": titre,
+                "m7": m7, "s7": s7, "min7": min7, "ret": ret, "rust": rust, "gap": gap, "titre": titre,
                 "spw": spw, "rpw": rpw, "orient": (spw - ms) / 0.04 - (rpw - mr) / 0.04,
                 "bps": bps_r, "bpc": bpc_r, "trend": trend}
 
@@ -374,7 +386,7 @@ class State:
             "sets_7j": fa["s7"] - fb["s7"],
             "minutes_7j": fa["min7"] - fb["min7"],
             "abandon_recent": fa["ret"] - fb["ret"],
-            "rouille": fa["rust"] - fb["rust"],
+            **pause_diff(fa["gap"], fb["gap"]),
             "cinq_sets": x0 * (1.0 if best_of == 5 else 0.0),
             "fin_de_tournoi": x0 * (1.0 if rnd in LATE else 0.0),
             "grand_chelem": x0 * (1.0 if level == "G" else 0.0),

@@ -7,7 +7,7 @@ Sortie : même liste enrichie de la probabilité, des facteurs et des raisons, +
 """
 import json, sys, os, math, datetime
 from engine import Model, DATA
-from features import build, FEATURES, LABELS, tourney_country, tourney_altitude
+from features import build, FEATURES, LABELS, tourney_country, tourney_altitude, pause_diff
 
 ROUND_CODES = {"1er tour": "R1", "2e tour": "R2", "3e tour": "R3", "8e de finale": "R16", "huitième": "R16",
                "quart": "QF", "demi": "SF", "finale": "F", "groupes": "RR", "qualif": "Q1"}
@@ -50,8 +50,8 @@ def score_full(st, poids, a, b, m, day):
     # une « longue pause » peut n'être qu'un trou dans les données. On neutralise alors ce critère.
     for q, pid in ((pa, a), (pb, b)):
         if q["rust"] and st.ng.get(pid, 0) and st.nmain.get(pid, 0) / st.ng[pid] < 0.6:
-            q["rust"] = 0.0
-    f["rouille"] = pa["rust"] - pb["rust"]
+            q["rust"] = 0.0; q["gap"] = 0
+    f.update(pause_diff(pa["gap"], pb["gap"]))
     z = sum(poids[k] * f[k] for k in FEATURES)
     sig = lambda v: 1 / (1 + math.exp(-v))
     p = sig(z)
@@ -68,14 +68,15 @@ def score_full(st, poids, a, b, m, day):
         h = [x for x in st.hist[pid] if x[0] < day]
         if not h:
             return {"jours_sans_match": None, "defaites_de_suite": 0, "titre_au_dernier_match": None}
-        streak = 0
+        streak = attendues = 0
         for x in reversed(h):
             if x[1]:
                 break
-            streak += 1
+            streak += 1; attendues += x[2] < 0.5   # défaite « logique » : il n'était pas favori
+
         last = h[-1]
         titre = last[9] if (last[10] == "F" and last[1]) else None
-        return {"jours_sans_match": day - last[0], "defaites_de_suite": streak, "titre_au_dernier_match": titre}
+        return {"jours_sans_match": day - last[0], "defaites_de_suite": streak, "defaites_attendues": attendues, "titre_au_dernier_match": titre}
     ra, rb = reprise(a), reprise(b)
     extra = lambda q: {"service_12m": round(q["spw"] * 100, 1), "retour_12m": round(q["rpw"] * 100, 1),
                        "minutes_7j": round(q["min7"] * 100), "sets_7j": q["s7"],
@@ -136,7 +137,13 @@ def reasons(a, b, fa, fb, h2h, surf, tournoi, p, today):
         if js is not None and js >= 30:
             r.append(f"{n} n'a plus joué depuis {js} jours : premier match après une longue pause.")
         if f.get("defaites_de_suite", 0) >= 3:
-            r.append(f"{n} reste sur {f['defaites_de_suite']} défaites de suite.")
+            k, att = f["defaites_de_suite"], f.get("defaites_attendues", 0)
+            if att == k:
+                r.append(f"{n} reste sur {k} défaites de suite, toutes contre des joueurs mieux classés : pas d'inquiétude (test du 07/12).")
+            elif att:
+                r.append(f"{n} reste sur {k} défaites de suite, dont {att} contre des joueurs mieux classés.")
+            else:
+                r.append(f"{n} reste sur {k} défaites de suite, alors qu'il était favori à chaque fois.")
         if f.get("titre_au_dernier_match") and f["titre_au_dernier_match"] != tournoi.lower():
             r.append(f"{n} joue son premier match depuis son titre à {f['titre_au_dernier_match'].title()}.")
         if f["matchs_surface"] < 15:
