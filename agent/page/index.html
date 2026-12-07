@@ -164,6 +164,47 @@ input[type=search]{border:1px solid var(--line);background:var(--surface);border
 .loading{color:var(--muted);font-size:13px}
 @media (max-width:520px){.pl{grid-template-columns:14px 1fr auto}.pl .elo{display:none}.daytitle{min-width:0;font-size:19px}}
 @media (prefers-reduced-motion: reduce){*{transition:none!important}}
+
+/* ---------- onglet Joueurs ---------- */
+.jlist{display:grid;gap:10px}
+.jrow{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.jrow > button{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;align-items:center;padding:12px 16px}
+.jrow > button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.jname{font:600 20px/1.1 var(--display);text-transform:uppercase;letter-spacing:.4px}
+.jname small{font:500 12px/1 var(--body);color:var(--muted);text-transform:none;letter-spacing:0;margin-left:8px}
+.jpct{font:700 30px/1 var(--display);text-align:right}
+.jpct small{font-size:16px}
+.jtrack{grid-column:1/-1;position:relative;height:10px;border-radius:999px;background:var(--line)}
+.jtrack .f{position:absolute;inset:0 auto 0 0;border-radius:999px;background:var(--accent)}
+.jtrack .m{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ink);opacity:.55}
+.jmeta{grid-column:1/-1;display:flex;justify-content:space-between;gap:10px;font-size:12.5px;color:var(--muted)}
+.jrow[data-open="1"]{border-color:var(--accent)}
+.jdet{border-top:1px solid var(--line);padding:14px 16px 18px;display:grid;gap:18px}
+.jkpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.jkpi{background:var(--bg);border-radius:10px;padding:10px 12px}
+.jkpi .v{font:700 26px/1 var(--display)}
+.jkpi .l{font-size:12px;color:var(--muted);margin-top:4px}
+.jsec h3{font:600 16px/1.1 var(--display);text-transform:uppercase;letter-spacing:.4px;margin:0 0 8px}
+.jseasons{display:flex;gap:12px;align-items:flex-end;height:150px;padding-top:18px}
+.jseason{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;height:100%;justify-content:flex-end;min-width:0}
+.jseason .col{width:100%;max-width:70px;border-radius:6px 6px 0 0;background:var(--accent);position:relative}
+.jseason .col b{position:absolute;top:-20px;left:0;right:0;text-align:center;font:600 15px/1 var(--display)}
+.jseason .y{font-size:12.5px;color:var(--muted);text-align:center}
+.jbars{display:grid;gap:7px}
+.jbar{display:grid;grid-template-columns:minmax(0,1fr) 58px;gap:2px 10px;align-items:center;font-size:13.5px}
+.jbar .lab{grid-column:1/-1}
+@media (min-width:640px){.jbar{grid-template-columns:minmax(140px,34%) 1fr 58px}.jbar .lab{grid-column:auto}}
+.jbar .lab{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.jbar .lab small{color:var(--muted)}
+.jbar .t{position:relative;height:12px;border-radius:999px;background:var(--line)}
+.jbar .t span{position:absolute;inset:0 auto 0 0;border-radius:999px}
+.jbar .t i{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--ink);opacity:.5}
+.jbar .p{text-align:right;font-weight:600}
+.jbar.few{opacity:.55}
+.jmiss{display:grid;gap:6px;margin:0;padding:0;list-style:none}
+.jmiss li{display:flex;justify-content:space-between;gap:10px;font-size:13.5px;border-bottom:1px solid var(--line);padding-bottom:6px}
+.jmiss li span:last-child{color:var(--muted);white-space:nowrap}
+.linkbtn{all:unset;cursor:pointer;color:var(--accent);font-size:13px;text-decoration:underline}
 </style>
 </head>
 <body>
@@ -183,6 +224,7 @@ input[type=search]{border:1px solid var(--line);background:var(--surface);border
     <a href="#discuter" data-view="discuter">Discuter</a>
     <a href="#jour" data-view="jour">Matchs du jour</a>
     <a href="#bilan" data-view="bilan">Bilan</a>
+    <a href="#joueurs" data-view="joueurs">Joueurs</a>
     <a href="#classements" data-view="classements">Classements Elo</a>
     <a href="#methode" data-view="methode">Méthode</a>
   </nav>
@@ -194,7 +236,7 @@ input[type=search]{border:1px solid var(--line);background:var(--surface);border
 const SURF = {Hard:"Dur", Clay:"Terre battue", Grass:"Gazon"};
 const MONTHS = ["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."];
 const DAYS = ["dimanche","lundi","mardi","mercredi","jeudi","vendredi","samedi"];
-const state = {view:"jour", tour:"all", day:null, days:[], matches:{}, bilan:null, modele:null, rank:{}, rankTour:"atp", rankSurf:"global", q:"", db:null, err:null, loaded:false};
+const state = {view:"jour", tour:"all", day:null, days:[], matches:{}, bilan:null, modele:null, rank:{}, rankTour:"atp", rankSurf:"global", q:"", joueurs:[], openJ:null, allTn:false, db:null, err:null, loaded:false};
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const pct = x => x == null ? "–" : Math.round(x * 100) + " %";
@@ -208,7 +250,7 @@ function render(){
   renderFresh();
   if(!state.loaded && state.view !== "discuter"){ v.innerHTML = `<p class="loading">${state.err ? esc(state.err) : "Chargement des pronostics…"}</p>`; return; }
   if(state.view === "discuter"){ renderChat(v); return; }
-  v.innerHTML = ({jour:viewDay, bilan:viewBilan, classements:viewRank, methode:viewMethode}[state.view] || viewDay)();
+  v.innerHTML = ({jour:viewDay, bilan:viewBilan, joueurs:viewJoueurs, classements:viewRank, methode:viewMethode}[state.view] || viewDay)();
   bind();
 }
 
@@ -402,6 +444,61 @@ function calib(rows){
   return rows.map(r => `<div class="calrow"><span>${esc(r.tranche)}</span>
     <div class="caltrack"><span class="r" style="width:${r.reel*100}%"></span><span class="e" style="left:${r.annonce*100}%"></span></div>
     <span class="note">${pct(r.reel)} réel · ${r.matchs} m.</span></div>`).join("");
+}
+
+
+/* ---------- onglet Joueurs ---------- */
+const jColor = v => v >= 75 ? "var(--good)" : v >= 60 ? "var(--wait)" : "var(--bad)";
+const jFmt = v => v == null ? "–" : String(Math.round(v * 10) / 10).replace(".", ",");
+const SURF_COL = {"Dur":"var(--hard)", "Terre battue":"var(--clay)", "Gazon":"var(--grass)"};
+function jBars(rows, moy, colorBy){
+  return `<div class="jbars">${rows.map(r => `<div class="jbar${r.matchs < 4 ? " few" : ""}">
+    <span class="lab" title="${esc(r.nom)}">${esc(r.nom)} <small>${r.matchs} m. · ${esc(r.bilan)}</small></span>
+    <span class="t" role="img" aria-label="${esc(r.nom)} : ${jFmt(r.pct_bons)} % de bons pronos"><span style="width:${r.pct_bons}%;background:${colorBy ? (colorBy(r) || jColor(r.pct_bons)) : jColor(r.pct_bons)}"></span><i style="left:${moy}%"></i></span>
+    <span class="p">${jFmt(r.pct_bons)} %</span></div>`).join("")}</div>`;
+}
+function jDetail(j){
+  const tn = state.allTn ? j.tournois : j.tournois.slice(0, 10);
+  const maxS = 100;
+  return `<div class="jdet">
+    <div class="jkpis">
+      <div class="jkpi"><div class="v">${jFmt(j.pct_victoires)} %</div><div class="l">de matchs gagnés (${j.matchs} matchs)</div></div>
+      <div class="jkpi"><div class="v">${jFmt(j.pct_favori)} %</div><div class="l">des matchs où l'agent le donnait favori</div></div>
+      <div class="jkpi"><div class="v">${jFmt(j.bons_quand_favori)} %</div><div class="l">de bons pronos quand il était favori</div></div>
+      <div class="jkpi"><div class="v">${jFmt(j.bons_quand_outsider)} %</div><div class="l">de bons pronos quand il était outsider</div></div>
+    </div>
+    <div class="jsec"><h3>Saison par saison</h3>
+      <div class="jseasons" role="img" aria-label="% de bons pronos par saison : ${j.saisons.map(s => s.nom + " " + jFmt(s.pct_bons) + " %").join(", ")}">
+        ${j.saisons.map(s => `<div class="jseason"><div class="col" style="height:${Math.max(4, s.pct_bons / maxS * 100)}%;background:${jColor(s.pct_bons)}"><b>${jFmt(s.pct_bons)}</b></div><div class="y">${esc(s.nom)}<br>${s.matchs} m. · ${esc(s.bilan)}</div></div>`).join("")}
+      </div></div>
+    <div class="jsec"><h3>Par surface</h3>${jBars(j.surfaces, j.moyenne_circuit, r => SURF_COL[r.nom])}</div>
+    <div class="jsec"><h3>Par catégorie de tournoi</h3>${jBars(j.categories, j.moyenne_circuit)}</div>
+    <div class="jsec"><h3>Par tournoi</h3>${jBars(tn, j.moyenne_circuit)}
+      ${j.tournois.length > 10 ? `<p style="margin:8px 0 0"><button class="linkbtn" data-alltn>${state.allTn ? "Voir seulement les 10 principaux" : "Voir les " + j.tournois.length + " tournois"}</button></p>` : ""}
+      <p class="note">Tournois joués au moins 2 fois depuis 2024. Grisé : moins de 4 matchs, le pourcentage dépend surtout du hasard. Trait vertical : moyenne de l'agent sur tout le circuit ${esc(j.circuit)} (${jFmt(j.moyenne_circuit)} %).</p></div>
+    <div class="jsec"><h3>Les 5 plus grosses erreurs de l'agent</h3>
+      <ul class="jmiss">${j.plus_gros_rates.map(m => `<li><span>${m.victoire ? "Victoire" : "Défaite"} contre <b>${esc(m.adversaire)}</b> · ${esc(m.tournoi)} ${esc(m.tour)} · ${esc(m.score)}</span><span>${esc(fmtNum(m.date))} · donné à ${m.proba_joueur} %</span></li>`).join("")}</ul></div>
+  </div>`;
+}
+function jNorm(j){
+  const bar = r => Array.isArray(r) ? {nom:r[0], matchs:r[1], pct_bons:r[2], bilan:r[3]} : r;
+  const out = {...j};
+  ["saisons","surfaces","categories","tournois"].forEach(k => out[k] = (j[k] || []).map(bar));
+  out.plus_gros_rates = (j.plus_gros_rates || []).map(r => Array.isArray(r) ? {date:r[0], tournoi:r[1], tour:r[2], adversaire:r[3], victoire:!!r[4], score:r[5], proba_joueur:r[6]} : r);
+  return out;
+}
+function viewJoueurs(){
+  const js = state.joueurs.filter(j => state.tour === "all" || j.circuit.toLowerCase() === state.tour);
+  if(!state.joueurs.length) return `<div class="empty">Statistiques des joueurs indisponibles pour l'instant.</div>`;
+  return `<div class="toolbar"><p class="note" style="margin:0;max-width:560px">Part des matchs où le favori de l'agent a gagné, depuis janvier 2024. Le modèle n'a jamais vu ces résultats : il a été réglé sur 2012-2022. Touche un joueur pour voir le détail.</p>${tourSeg()}</div>
+  <div class="jlist">${js.map(j => { const open = state.openJ === j.id; return `<article class="jrow" data-open="${open ? 1 : 0}">
+    <button data-j="${esc(j.id)}" aria-expanded="${open}">
+      <span class="jname">${esc(j.nom)}<small>${esc(j.circuit)} · ${j.matchs} matchs</small></span>
+      <span class="jpct" style="color:${jColor(j.pct_bons)}">${jFmt(j.pct_bons)}<small> %</small></span>
+      <span class="jtrack" aria-hidden="true"><span class="f" style="width:${j.pct_bons}%;background:${jColor(j.pct_bons)}"></span><span class="m" style="left:${j.moyenne_circuit}%"></span></span>
+      <span class="jmeta"><span>${jFmt(j.pct_victoires)} % de victoires · favori ${jFmt(j.pct_favori)} % du temps</span><span>${open ? "Fermer ▴" : "Détail ▾"}</span></span>
+    </button>${open ? jDetail(j) : ""}</article>`; }).join("")}</div>
+  <p class="note">Trait vertical : moyenne de l'agent sur tout le circuit (${state.joueurs[0] ? jFmt(state.joueurs.find(x => x.circuit === "ATP")?.moyenne_circuit) + " % ATP, " + jFmt(state.joueurs.find(x => x.circuit === "WTA")?.moyenne_circuit) + " % WTA" : ""}). Plus un joueur gagne souvent quand il est favori, plus l'agent a raison avec lui.</p>`;
 }
 
 function viewRank(){
@@ -618,6 +715,8 @@ function bind(){
   const i = state.days.findIndex(d => d.date === state.day);
   if(p) p.onclick = () => { if(i < state.days.length-1){ state.day = state.days[i+1].date; loadMatches(state.day); } };
   if(n) n.onclick = () => { if(i > 0){ state.day = state.days[i-1].date; loadMatches(state.day); } };
+  document.querySelectorAll("[data-j]").forEach(b => b.onclick = () => { state.openJ = state.openJ === b.dataset.j ? null : b.dataset.j; state.allTn = false; render(); const el = document.querySelector(`[data-j="${b.dataset.j}"]`); if(el && state.openJ) el.scrollIntoView({block:"start", behavior:"smooth"}); });
+  const at = document.querySelector("[data-alltn]"); if(at) at.onclick = () => { state.allTn = !state.allTn; render(); };
   document.querySelectorAll("[data-rt]").forEach(b => b.onclick = () => { state.rankTour = b.dataset.rt; render(); });
   document.querySelectorAll("[data-rs]").forEach(b => b.onclick = () => { state.rankSurf = b.dataset.rs; render(); });
   const q = document.getElementById("q");
@@ -626,7 +725,7 @@ function bind(){
 
 function route(){
   const h = (location.hash || "#jour").slice(1);
-  state.view = ["discuter","jour","bilan","classements","methode"].includes(h) ? h : "jour";
+  state.view = ["discuter","jour","bilan","joueurs","classements","methode"].includes(h) ? h : "jour";
   render();
 }
 window.addEventListener("hashchange", route);
@@ -658,6 +757,7 @@ function loadMatches(date){
   }, e => { clearTimeout(timer); state.loaded = true; state.err = null; render(); });
   db.doc("meta/bilan").onSnapshot(s => { state.bilan = s.exists ? s.data() : null; render(); }, () => {});
   db.doc("meta/modele").onSnapshot(s => { state.modele = s.exists ? s.data() : null; render(); }, () => {});
+  db.collection("joueurs").onSnapshot(s => { state.joueurs = s.docs.map(d => jNorm(d.data())).sort((a,b) => b.pct_bons - a.pct_bons); if(state.view === "joueurs") render(); }, () => {});
   ["atp","wta"].forEach(t => db.doc("classements/" + t).onSnapshot(s => { state.rank[t] = s.exists ? (s.data().lignes || []) : []; if(state.view === "classements") render(); }, () => {}));
 })();
 </script>

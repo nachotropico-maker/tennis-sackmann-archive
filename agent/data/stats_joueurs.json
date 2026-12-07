@@ -1,0 +1,2920 @@
+[
+ {
+  "id": "jannik-sinner",
+  "nom": "Jannik Sinner",
+  "circuit": "ATP",
+  "depuis": 20240101,
+  "moyenne_circuit": 66.1,
+  "matchs": 190,
+  "pct_bons": 90.5,
+  "pct_victoires": 92.1,
+  "pct_favori": 98.4,
+  "bons_quand_favori": 92.0,
+  "bons_quand_outsider": 0.0,
+  "saisons": [
+   {
+    "nom": "2024",
+    "matchs": 79,
+    "pct_bons": 91.1,
+    "bilan": "73-6"
+   },
+   {
+    "nom": "2025",
+    "matchs": 64,
+    "pct_bons": 87.5,
+    "bilan": "58-6"
+   },
+   {
+    "nom": "2026",
+    "matchs": 47,
+    "pct_bons": 93.6,
+    "bilan": "44-3"
+   }
+  ],
+  "surfaces": [
+   {
+    "nom": "Dur",
+    "matchs": 119,
+    "pct_bons": 92.4,
+    "bilan": "111-8"
+   },
+   {
+    "nom": "Terre battue",
+    "matchs": 45,
+    "pct_bons": 88.9,
+    "bilan": "40-5"
+   },
+   {
+    "nom": "Gazon",
+    "matchs": 26,
+    "pct_bons": 84.6,
+    "bilan": "24-2"
+   }
+  ],
+  "categories": [
+   {
+    "nom": "Masters 1000",
+    "matchs": 79,
+    "pct_bons": 92.4,
+    "bilan": "73-6"
+   },
+   {
+    "nom": "Grand Chelem",
+    "matchs": 68,
+    "pct_bons": 86.8,
+    "bilan": "62-6"
+   },
+   {
+    "nom": "ATP 250 / 500",
+    "matchs": 30,
+    "pct_bons": 90.0,
+    "bilan": "27-3"
+   },
+   {
+    "nom": "Masters de fin d'année",
+    "matchs": 10,
+    "pct_bons": 100.0,
+    "bilan": "10-0"
+   },
+   {
+    "nom": "Coupe Davis / BJK Cup",
+    "matchs": 3,
+    "pct_bons": 100.0,
+    "bilan": "3-0"
+   }
+  ],
+  "tournois": [
+   {
+    "nom": "Australian Open",
+    "matchs": 20,
+    "pct_bons": 90.0,
+    "bilan": "19-1"
+   },
+   {
+    "nom": "Wimbledon",
+    "matchs": 19,
+    "pct_bons": 84.2,
+    "bilan": "18-1"
+   },
+   {
+    "nom": "Roland Garros",
+    "matchs": 15,
+    "pct_bons": 80.0,
+    "bilan": "12-3"
+   },
+   {
+    "nom": "US Open",
+    "matchs": 14,
+    "pct_bons": 92.9,
+    "bilan": "13-1"
+   },
+   {
+    "nom": "Miami Masters",
+    "matchs": 12,
+    "pct_bons": 100.0,
+    "bilan": "12-0"
+   },
+   {
+    "nom": "Rome Masters",
+    "matchs": 12,
+    "pct_bons": 91.7,
+    "bilan": "11-1"
+   },
+   {
+    "nom": "Indian Wells Masters",
+    "matchs": 11,
+    "pct_bons": 90.9,
+    "bilan": "10-1"
+   },
+   {
+    "nom": "Beijing",
+    "matchs": 10,
+    "pct_bons": 90.0,
+    "bilan": "9-1"
+   },
+   {
+    "nom": "Cincinnati Masters",
+    "matchs": 10,
+    "pct_bons": 90.0,
+    "bilan": "9-1"
+   },
+   {
+    "nom": "ATP Finals",
+    "matchs": 10,
+    "pct_bons": 100.0,
+    "bilan": "10-0"
+   },
+   {
+    "nom": "Madrid Masters",
+    "matchs": 9,
+    "pct_bons": 100.0,
+    "bilan": "9-0"
+   },
+   {
+    "nom": "Monte Carlo Masters",
+    "matchs": 9,
+    "pct_bons": 88.9,
+    "bilan": "8-1"
+   },
+   {
+    "nom": "Shanghai Masters",
+    "matchs": 8,
+    "pct_bons": 87.5,
+    "bilan": "7-1"
+   },
+   {
+    "nom": "Halle",
+    "matchs": 7,
+    "pct_bons": 85.7,
+    "bilan": "6-1"
+   },
+   {
+    "nom": "Rotterdam",
+    "matchs": 5,
+    "pct_bons": 100.0,
+    "bilan": "5-0"
+   },
+   {
+    "nom": "Paris Masters",
+    "matchs": 5,
+    "pct_bons": 100.0,
+    "bilan": "5-0"
+   },
+   {
+    "nom": "Vienna",
+    "matchs": 5,
+    "pct_bons": 100.0,
+    "bilan": "5-0"
+   },
+   {
+    "nom": "Canada (Montréal / Toronto)",
+    "matchs": 3,
+    "pct_bons": 66.7,
+    "bilan": "2-1"
+   },
+   {
+    "nom": "Coupe Davis",
+    "matchs": 3,
+    "pct_bons": 100.0,
+    "bilan": "3-0"
+   },
+   {
+    "nom": "Doha",
+    "matchs": 3,
+    "pct_bons": 66.7,
+    "bilan": "2-1"
+   }
+  ],
+  "plus_gros_rates": [
+   {
+    "date": 20260525,
+    "tournoi": "Roland Garros",
+    "tour": "R64",
+    "adversaire": "Juan Manuel Cerundolo",
+    "victoire": false,
+    "score": "3-6 2-6 7-5 6-1 6-1",
+    "proba_joueur": 99
+   },
+   {
+    "date": 20251001,
+    "tournoi": "Shanghai Masters",
+    "tour": "R32",
+    "adversaire": "Tallon Griekspoor",
+    "victoire": false,
+    "score": "6-7(3) 7-5 3-2 RET",
+    "proba_joueur": 97
+   },
+   {
+    "date": 20260216,
+    "tournoi": "Doha",
+    "tour": "QF",
+    "adversaire": "Jakub Mensik",
+    "victoire": false,
+    "score": "7-6(3) 2-6 6-3",
+    "proba_joueur": 89
+   },
+   {
+    "date": 20250616,
+    "tournoi": "Halle",
+    "tour": "R16",
+    "adversaire": "Alexander Bublik",
+    "victoire": false,
+    "score": "3-6 6-3 6-4",
+    "proba_joueur": 88
+   },
+   {
+    "date": 20240805,
+    "tournoi": "Canada (Montréal / Toronto)",
+    "tour": "QF",
+    "adversaire": "Andrey Rublev",
+    "victoire": false,
+    "score": "6-3 1-6 6-2",
+    "proba_joueur": 83
+   }
+  ]
+ },
+ {
+  "id": "carlos-alcaraz",
+  "nom": "Carlos Alcaraz",
+  "circuit": "ATP",
+  "depuis": 20240101,
+  "moyenne_circuit": 66.1,
+  "matchs": 201,
+  "pct_bons": 84.6,
+  "pct_victoires": 86.6,
+  "pct_favori": 94.0,
+  "bons_quand_favori": 87.8,
+  "bons_quand_outsider": 33.3,
+  "saisons": [
+   {
+    "nom": "2024",
+    "matchs": 67,
+    "pct_bons": 76.1,
+    "bilan": "54-13"
+   },
+   {
+    "nom": "2025",
+    "matchs": 80,
+    "pct_bons": 86.2,
+    "bilan": "71-9"
+   },
+   {
+    "nom": "2026",
+    "matchs": 54,
+    "pct_bons": 92.6,
+    "bilan": "49-5"
+   }
+  ],
+  "surfaces": [
+   {
+    "nom": "Dur",
+    "matchs": 130,
+    "pct_bons": 83.8,
+    "bilan": "111-19"
+   },
+   {
+    "nom": "Terre battue",
+    "matchs": 50,
+    "pct_bons": 86.0,
+    "bilan": "44-6"
+   },
+   {
+    "nom": "Gazon",
+    "matchs": 21,
+    "pct_bons": 85.7,
+    "bilan": "19-2"
+   }
+  ],
+  "categories": [
+   {
+    "nom": "Masters 1000",
+    "matchs": 63,
+    "pct_bons": 77.8,
+    "bilan": "51-12"
+   },
+   {
+    "nom": "Grand Chelem",
+    "matchs": 59,
+    "pct_bons": 86.4,
+    "bilan": "54-5"
+   },
+   {
+    "nom": "ATP 250 / 500",
+    "matchs": 55,
+    "pct_bons": 87.3,
+    "bilan": "49-6"
+   },
+   {
+    "nom": "Masters de fin d'année",
+    "matchs": 10,
+    "pct_bons": 80.0,
+    "bilan": "7-3"
+   },
+   {
+    "nom": "Jeux olympiques",
+    "matchs": 6,
+    "pct_bons": 100.0,
+    "bilan": "5-1"
+   },
+   {
+    "nom": "Coupe Davis / BJK Cup",
+    "matchs": 5,
+    "pct_bons": 100.0,
+    "bilan": "5-0"
+   },
+   {
+    "nom": "Autre",
+    "matchs": 3,
+    "pct_bons": 100.0,
+    "bilan": "3-0"
+   }
+  ],
+  "tournois": [
+   {
+    "nom": "Australian Open",
+    "matchs": 17,
+    "pct_bons": 94.1,
+    "bilan": "15-2"
+   },
+   {
+    "nom": "Indian Wells Masters",
+    "matchs": 16,
+    "pct_bons": 81.2,
+    "bilan": "14-2"
+   },
+   {
+    "nom": "Roland Garros",
+    "matchs": 14,
+    "pct_bons": 85.7,
+    "bilan": "14-0"
+   },
+   {
+    "nom": "Wimbledon",
+    "matchs": 14,
+    "pct_bons": 85.7,
+    "bilan": "13-1"
+   },
+   {
+    "nom": "US Open",
+    "matchs": 14,
+    "pct_bons": 78.6,
+    "bilan": "12-2"
+   },
+   {
+    "nom": "ATP Finals",
+    "matchs": 13,
+    "pct_bons": 84.6,
+    "bilan": "10-3"
+   },
+   {
+    "nom": "Monte Carlo Masters",
+    "matchs": 10,
+    "pct_bons": 100.0,
+    "bilan": "9-1"
+   },
+   {
+    "nom": "Tokyo",
+    "matchs": 10,
+    "pct_bons": 100.0,
+    "bilan": "10-0"
+   },
+   {
+    "nom": "Doha",
+    "matchs": 8,
+    "pct_bons": 87.5,
+    "bilan": "7-1"
+   },
+   {
+    "nom": "Miami Masters",
+    "matchs": 7,
+    "pct_bons": 57.1,
+    "bilan": "4-3"
+   },
+   {
+    "nom": "Cincinnati Masters",
+    "matchs": 7,
+    "pct_bons": 71.4,
+    "bilan": "6-1"
+   },
+   {
+    "nom": "Paris Masters",
+    "matchs": 7,
+    "pct_bons": 71.4,
+    "bilan": "5-2"
+   },
+   {
+    "nom": "Queen's Club",
+    "matchs": 7,
+    "pct_bons": 85.7,
+    "bilan": "6-1"
+   },
+   {
+    "nom": "Rome Masters",
+    "matchs": 6,
+    "pct_bons": 83.3,
+    "bilan": "6-0"
+   },
+   {
+    "nom": "Barcelona",
+    "matchs": 6,
+    "pct_bons": 83.3,
+    "bilan": "5-1"
+   },
+   {
+    "nom": "Shanghai Masters",
+    "matchs": 6,
+    "pct_bons": 66.7,
+    "bilan": "4-2"
+   },
+   {
+    "nom": "Paris Olympics",
+    "matchs": 6,
+    "pct_bons": 100.0,
+    "bilan": "5-1"
+   },
+   {
+    "nom": "Laver Cup",
+    "matchs": 5,
+    "pct_bons": 80.0,
+    "bilan": "4-1"
+   },
+   {
+    "nom": "Beijing",
+    "matchs": 5,
+    "pct_bons": 80.0,
+    "bilan": "5-0"
+   },
+   {
+    "nom": "Rotterdam",
+    "matchs": 5,
+    "pct_bons": 100.0,
+    "bilan": "5-0"
+   },
+   {
+    "nom": "Coupe Davis",
+    "matchs": 5,
+    "pct_bons": 100.0,
+    "bilan": "5-0"
+   },
+   {
+    "nom": "Vienna",
+    "matchs": 5,
+    "pct_bons": 100.0,
+    "bilan": "5-0"
+   },
+   {
+    "nom": "Madrid Masters",
+    "matchs": 4,
+    "pct_bons": 75.0,
+    "bilan": "3-1"
+   },
+   {
+    "nom": "Buenos Aires",
+    "matchs": 3,
+    "pct_bons": 66.7,
+    "bilan": "2-1"
+   },
+   {
+    "nom": "Rio de Janeiro",
+    "matchs": 1,
+    "pct_bons": 0.0,
+    "bilan": "0-1"
+   }
+  ],
+  "plus_gros_rates": [
+   {
+    "date": 20240826,
+    "tournoi": "US Open",
+    "tour": "R64",
+    "adversaire": "Botic Van De Zandschulp",
+    "victoire": false,
+    "score": "6-1 7-5 6-4",
+    "proba_joueur": 96
+   },
+   {
+    "date": 20251027,
+    "tournoi": "Paris Masters",
+    "tour": "R32",
+    "adversaire": "Cameron Norrie",
+    "victoire": false,
+    "score": "4-6 6-3 6-4",
+    "proba_joueur": 92
+   },
+   {
+    "date": 20261012,
+    "tournoi": "Shanghai Masters",
+    "tour": "R32",
+    "adversaire": "Zizou Bergs",
+    "victoire": false,
+    "score": "7-5 7-6",
+    "proba_joueur": 92
+   },
+   {
+    "date": 20240219,
+    "tournoi": "Rio de Janeiro",
+    "tour": "R32",
+    "adversaire": "Thiago Monteiro",
+    "victoire": false,
+    "score": "1-1 RET",
+    "proba_joueur": 92
+   },
+   {
+    "date": 20250319,
+    "tournoi": "Miami Masters",
+    "tour": "R64",
+    "adversaire": "David Goffin",
+    "victoire": false,
+    "score": "5-7 6-4 6-3",
+    "proba_joueur": 89
+   }
+  ]
+ },
+ {
+  "id": "aryna-sabalenka",
+  "nom": "Aryna Sabalenka",
+  "circuit": "WTA",
+  "depuis": 20240101,
+  "moyenne_circuit": 65.9,
+  "matchs": 206,
+  "pct_bons": 81.1,
+  "pct_victoires": 81.1,
+  "pct_favori": 97.1,
+  "bons_quand_favori": 82.0,
+  "bons_quand_outsider": 50.0,
+  "saisons": [
+   {
+    "nom": "2024",
+    "matchs": 75,
+    "pct_bons": 81.3,
+    "bilan": "61-14"
+   },
+   {
+    "nom": "2025",
+    "matchs": 70,
+    "pct_bons": 82.9,
+    "bilan": "58-12"
+   },
+   {
+    "nom": "2026",
+    "matchs": 61,
+    "pct_bons": 78.7,
+    "bilan": "48-13"
+   }
+  ],
+  "surfaces": [
+   {
+    "nom": "Dur",
+    "matchs": 138,
+    "pct_bons": 82.6,
+    "bilan": "114-24"
+   },
+   {
+    "nom": "Terre battue",
+    "matchs": 50,
+    "pct_bons": 80.0,
+    "bilan": "40-10"
+   },
+   {
+    "nom": "Gazon",
+    "matchs": 18,
+    "pct_bons": 72.2,
+    "bilan": "13-5"
+   }
+  ],
+  "categories": [
+   {
+    "nom": "WTA 1000",
+    "matchs": 94,
+    "pct_bons": 80.9,
+    "bilan": "76-18"
+   },
+   {
+    "nom": "Grand Chelem",
+    "matchs": 68,
+    "pct_bons": 86.8,
+    "bilan": "60-8"
+   },
+   {
+    "nom": "WTA 500",
+    "matchs": 29,
+    "pct_bons": 75.9,
+    "bilan": "22-7"
+   },
+   {
+    "nom": "Masters de fin d'année",
+    "matchs": 11,
+    "pct_bons": 72.7,
+    "bilan": "7-4"
+   },
+   {
+    "nom": "WTA 250",
+    "matchs": 3,
+    "pct_bons": 66.7,
+    "bilan": "2-1"
+   },
+   {
+    "nom": "Autre",
+    "matchs": 1,
+    "pct_bons": 0.0,
+    "bilan": "0-1"
+   }
+  ],
+  "tournois": [
+   {
+    "nom": "Australian Open",
+    "matchs": 21,
+    "pct_bons": 90.5,
+    "bilan": "19-2"
+   },
+   {
+    "nom": "US Open",
+    "matchs": 20,
+    "pct_bons": 95.0,
+    "bilan": "19-1"
+   },
+   {
+    "nom": "Roland Garros",
+    "matchs": 17,
+    "pct_bons": 76.5,
+    "bilan": "14-3"
+   },
+   {
+    "nom": "Madrid",
+    "matchs": 16,
+    "pct_bons": 87.5,
+    "bilan": "14-2"
+   },
+   {
+    "nom": "Brisbane",
+    "matchs": 15,
+    "pct_bons": 93.3,
+    "bilan": "14-1"
+   },
+   {
+    "nom": "Indian Wells",
+    "matchs": 15,
+    "pct_bons": 86.7,
+    "bilan": "13-2"
+   },
+   {
+    "nom": "Miami",
+    "matchs": 14,
+    "pct_bons": 92.9,
+    "bilan": "13-1"
+   },
+   {
+    "nom": "Cincinnati",
+    "matchs": 12,
+    "pct_bons": 75.0,
+    "bilan": "10-2"
+   },
+   {
+    "nom": "Rome",
+    "matchs": 12,
+    "pct_bons": 83.3,
+    "bilan": "9-3"
+   },
+   {
+    "nom": "WTA Finals",
+    "matchs": 12,
+    "pct_bons": 66.7,
+    "bilan": "7-5"
+   },
+   {
+    "nom": "Wimbledon",
+    "matchs": 10,
+    "pct_bons": 80.0,
+    "bilan": "8-2"
+   },
+   {
+    "nom": "Wuhan",
+    "matchs": 10,
+    "pct_bons": 80.0,
+    "bilan": "8-2"
+   },
+   {
+    "nom": "Berlin",
+    "matchs": 8,
+    "pct_bons": 62.5,
+    "bilan": "5-3"
+   },
+   {
+    "nom": "Beijing",
+    "matchs": 6,
+    "pct_bons": 66.7,
+    "bilan": "4-2"
+   },
+   {
+    "nom": "Canada (Montréal / Toronto)",
+    "matchs": 6,
+    "pct_bons": 66.7,
+    "bilan": "4-2"
+   },
+   {
+    "nom": "Stuttgart",
+    "matchs": 5,
+    "pct_bons": 60.0,
+    "bilan": "3-2"
+   },
+   {
+    "nom": "Dubai",
+    "matchs": 3,
+    "pct_bons": 33.3,
+    "bilan": "1-2"
+   },
+   {
+    "nom": "Washington",
+    "matchs": 3,
+    "pct_bons": 66.7,
+    "bilan": "2-1"
+   },
+   {
+    "nom": "Doha",
+    "matchs": 1,
+    "pct_bons": 0.0,
+    "bilan": "0-1"
+   }
+  ],
+  "plus_gros_rates": [
+   {
+    "date": 20260421,
+    "tournoi": "Madrid",
+    "tour": "QF",
+    "adversaire": "Hailey Baptiste",
+    "victoire": false,
+    "score": "2-6 6-2 7-6(6)",
+    "proba_joueur": 88
+   },
+   {
+    "date": 20240318,
+    "tournoi": "Miami",
+    "tour": "R32",
+    "adversaire": "Anhelina Kalinina",
+    "victoire": false,
+    "score": "6-4 1-6 6-1",
+    "proba_joueur": 87
+   },
+   {
+    "date": 20260820,
+    "tournoi": "Cincinnati",
+    "tour": "R16",
+    "adversaire": "Sara Bejlek",
+    "victoire": false,
+    "score": "7-6 6-4",
+    "proba_joueur": 86
+   },
+   {
+    "date": 20250414,
+    "tournoi": "Stuttgart",
+    "tour": "F",
+    "adversaire": "Jelena Ostapenko",
+    "victoire": false,
+    "score": "6-4 6-1",
+    "proba_joueur": 86
+   },
+   {
+    "date": 20260808,
+    "tournoi": "Canada (Montréal / Toronto)",
+    "tour": "R16",
+    "adversaire": "Ekaterina Alexandrova",
+    "victoire": false,
+    "score": "7-6 4-6 6-4",
+    "proba_joueur": 86
+   }
+  ]
+ },
+ {
+  "id": "alexander-zverev",
+  "nom": "Alexander Zverev",
+  "circuit": "ATP",
+  "depuis": 20240101,
+  "moyenne_circuit": 66.1,
+  "matchs": 259,
+  "pct_bons": 79.5,
+  "pct_victoires": 74.9,
+  "pct_favori": 91.5,
+  "bons_quand_favori": 79.7,
+  "bons_quand_outsider": 77.3,
+  "saisons": [
+   {
+    "nom": "2024",
+    "matchs": 92,
+    "pct_bons": 77.2,
+    "bilan": "71-21"
+   },
+   {
+    "nom": "2025",
+    "matchs": 80,
+    "pct_bons": 75.0,
+    "bilan": "55-25"
+   },
+   {
+    "nom": "2026",
+    "matchs": 87,
+    "pct_bons": 86.2,
+    "bilan": "68-19"
+   }
+  ],
+  "surfaces": [
+   {
+    "nom": "Dur",
+    "matchs": 153,
+    "pct_bons": 78.4,
+    "bilan": "112-41"
+   },
+   {
+    "nom": "Terre battue",
+    "matchs": 78,
+    "pct_bons": 82.1,
+    "bilan": "61-17"
+   },
+   {
+    "nom": "Gazon",
+    "matchs": 28,
+    "pct_bons": 78.6,
+    "bilan": "21-7"
+   }
+  ],
+  "categories": [
+   {
+    "nom": "Masters 1000",
+    "matchs": 96,
+    "pct_bons": 81.2,
+    "bilan": "71-25"
+   },
+   {
+    "nom": "ATP 250 / 500",
+    "matchs": 79,
+    "pct_bons": 69.6,
+    "bilan": "54-25"
+   },
+   {
+    "nom": "Grand Chelem",
+    "matchs": 65,
+    "pct_bons": 89.2,
+    "bilan": "55-10"
+   },
+   {
+    "nom": "Masters de fin d'année",
+    "matchs": 10,
+    "pct_bons": 70.0,
+    "bilan": "7-3"
+   },
+   {
+    "nom": "Jeux olympiques",
+    "matchs": 4,
+    "pct_bons": 75.0,
+    "bilan": "3-1"
+   },
+   {
+    "nom": "Coupe Davis / BJK Cup",
+    "matchs": 3,
+    "pct_bons": 100.0,
+    "bilan": "3-0"
+   },
+   {
+    "nom": "Autre",
+    "matchs": 2,
+    "pct_bons": 100.0,
+    "bilan": "1-1"
+   }
+  ],
+  "tournois": [
+   {
+    "nom": "Australian Open",
+    "matchs": 19,
+    "pct_bons": 89.5,
+    "bilan": "16-3"
+   },
+   {
+    "nom": "Roland Garros",
+    "matchs": 19,
+    "pct_bons": 94.7,
+    "bilan": "17-2"
+   },
+   {
+    "nom": "US Open",
+    "matchs": 15,
+    "pct_bons": 86.7,
+    "bilan": "13-2"
+   },
+   {
+    "nom": "Miami Masters",
+    "matchs": 13,
+    "pct_bons": 84.6,
+    "bilan": "10-3"
+   },
+   {
+    "nom": "Rome Masters",
+    "matchs": 13,
+    "pct_bons": 84.6,
+    "bilan": "11-2"
+   },
+   {
+    "nom": "Halle",
+    "matchs": 12,
+    "pct_bons": 75.0,
+    "bilan": "9-3"
+   },
+   {
+    "nom": "Wimbledon",
+    "matchs": 12,
+    "pct_bons": 83.3,
+    "bilan": "9-3"
+   },
+   {
+    "nom": "Madrid Masters",
+    "matchs": 12,
+    "pct_bons": 83.3,
+    "bilan": "9-3"
+   },
+   {
+    "nom": "ATP Finals",
+    "matchs": 12,
+    "pct_bons": 75.0,
+    "bilan": "8-4"
+   },
+   {
+    "nom": "Cincinnati Masters",
+    "matchs": 12,
+    "pct_bons": 91.7,
+    "bilan": "9-3"
+   },
+   {
+    "nom": "Munich",
+    "matchs": 11,
+    "pct_bons": 81.8,
+    "bilan": "9-2"
+   },
+   {
+    "nom": "Vienna",
+    "matchs": 11,
+    "pct_bons": 81.8,
+    "bilan": "8-3"
+   },
+   {
+    "nom": "Indian Wells Masters",
+    "matchs": 10,
+    "pct_bons": 80.0,
+    "bilan": "7-3"
+   },
+   {
+    "nom": "Paris Masters",
+    "matchs": 10,
+    "pct_bons": 90.0,
+    "bilan": "8-2"
+   },
+   {
+    "nom": "Shanghai Masters",
+    "matchs": 10,
+    "pct_bons": 70.0,
+    "bilan": "7-3"
+   },
+   {
+    "nom": "United Cup",
+    "matchs": 9,
+    "pct_bons": 77.8,
+    "bilan": "7-2"
+   },
+   {
+    "nom": "Canada (Montréal / Toronto)",
+    "matchs": 9,
+    "pct_bons": 66.7,
+    "bilan": "6-3"
+   },
+   {
+    "nom": "Hamburg",
+    "matchs": 7,
+    "pct_bons": 71.4,
+    "bilan": "5-2"
+   },
+   {
+    "nom": "Monte Carlo Masters",
+    "matchs": 7,
+    "pct_bons": 71.4,
+    "bilan": "4-3"
+   },
+   {
+    "nom": "Laver Cup",
+    "matchs": 6,
+    "pct_bons": 33.3,
+    "bilan": "2-4"
+   },
+   {
+    "nom": "Beijing",
+    "matchs": 6,
+    "pct_bons": 66.7,
+    "bilan": "4-2"
+   },
+   {
+    "nom": "Acapulco",
+    "matchs": 5,
+    "pct_bons": 40.0,
+    "bilan": "2-3"
+   },
+   {
+    "nom": "Stuttgart",
+    "matchs": 4,
+    "pct_bons": 75.0,
+    "bilan": "3-1"
+   },
+   {
+    "nom": "Paris Olympics",
+    "matchs": 4,
+    "pct_bons": 75.0,
+    "bilan": "3-1"
+   },
+   {
+    "nom": "Los Cabos",
+    "matchs": 3,
+    "pct_bons": 66.7,
+    "bilan": "2-1"
+   },
+   {
+    "nom": "Rio de Janeiro",
+    "matchs": 3,
+    "pct_bons": 66.7,
+    "bilan": "2-1"
+   },
+   {
+    "nom": "Coupe Davis",
+    "matchs": 3,
+    "pct_bons": 100.0,
+    "bilan": "3-0"
+   },
+   {
+    "nom": "Buenos Aires",
+    "matchs": 2,
+    "pct_bons": 50.0,
+    "bilan": "1-1"
+   }
+  ],
+  "plus_gros_rates": [
+   {
+    "date": 20250217,
+    "tournoi": "Rio de Janeiro",
+    "tour": "QF",
+    "adversaire": "Francisco Comesana",
+    "victoire": false,
+    "score": "4-6 6-3 6-4",
+    "proba_joueur": 92
+   },
+   {
+    "date": 20250630,
+    "tournoi": "Wimbledon",
+    "tour": "R128",
+    "adversaire": "Arthur Rinderknech",
+    "victoire": false,
+    "score": "7-6(3) 6-7(8) 6-3 6-7(5) 6-4",
+    "proba_joueur": 91
+   },
+   {
+    "date": 20240226,
+    "tournoi": "Acapulco",
+    "tour": "R32",
+    "adversaire": "Daniel Altmaier",
+    "victoire": false,
+    "score": "6-3 3-6 6-3",
+    "proba_joueur": 90
+   },
+   {
+    "date": 20250518,
+    "tournoi": "Hamburg",
+    "tour": "R16",
+    "adversaire": "Alexandre Muller",
+    "victoire": false,
+    "score": "6-3 4-6 7-6(5)",
+    "proba_joueur": 88
+   },
+   {
+    "date": 20260105,
+    "tournoi": "United Cup",
+    "tour": "RR",
+    "adversaire": "Hubert Hurkacz",
+    "victoire": false,
+    "score": "6-3 6-4",
+    "proba_joueur": 88
+   }
+  ]
+ },
+ {
+  "id": "iga-swiatek",
+  "nom": "Iga Swiatek",
+  "circuit": "WTA",
+  "depuis": 20240101,
+  "moyenne_circuit": 65.9,
+  "matchs": 208,
+  "pct_bons": 79.3,
+  "pct_victoires": 79.8,
+  "pct_favori": 98.6,
+  "bons_quand_favori": 80.0,
+  "bons_quand_outsider": 33.3,
+  "saisons": [
+   {
+    "nom": "2024",
+    "matchs": 76,
+    "pct_bons": 86.8,
+    "bilan": "66-10"
+   },
+   {
+    "nom": "2025",
+    "matchs": 74,
+    "pct_bons": 78.4,
+    "bilan": "58-16"
+   },
+   {
+    "nom": "2026",
+    "matchs": 58,
+    "pct_bons": 70.7,
+    "bilan": "42-16"
+   }
+  ],
+  "surfaces": [
+   {
+    "nom": "Dur",
+    "matchs": 134,
+    "pct_bons": 78.4,
+    "bilan": "106-28"
+   },
+   {
+    "nom": "Terre battue",
+    "matchs": 56,
+    "pct_bons": 82.1,
+    "bilan": "46-10"
+   },
+   {
+    "nom": "Gazon",
+    "matchs": 18,
+    "pct_bons": 77.8,
+    "bilan": "14-4"
+   }
+  ],
+  "categories": [
+   {
+    "nom": "WTA 1000",
+    "matchs": 96,
+    "pct_bons": 78.1,
+    "bilan": "77-19"
+   },
+   {
+    "nom": "Grand Chelem",
+    "matchs": 58,
+    "pct_bons": 84.5,
+    "bilan": "48-10"
+   },
+   {
+    "nom": "WTA 500",
+    "matchs": 23,
+    "pct_bons": 78.3,
+    "bilan": "18-5"
+   },
+   {
+    "nom": "WTA 250",
+    "matchs": 16,
+    "pct_bons": 75.0,
+    "bilan": "12-4"
+   },
+   {
+    "nom": "Jeux olympiques",
+    "matchs": 6,
+    "pct_bons": 83.3,
+    "bilan": "5-1"
+   },
+   {
+    "nom": "Masters de fin d'année",
+    "matchs": 6,
+    "pct_bons": 50.0,
+    "bilan": "3-3"
+   },
+   {
+    "nom": "Coupe Davis / BJK Cup",
+    "matchs": 3,
+    "pct_bons": 100.0,
+    "bilan": "3-0"
+   }
+  ],
+  "tournois": [
+   {
+    "nom": "Roland Garros",
+    "matchs": 17,
+    "pct_bons": 88.2,
+    "bilan": "15-2"
+   },
+   {
+    "nom": "Indian Wells",
+    "matchs": 15,
+    "pct_bons": 86.7,
+    "bilan": "13-2"
+   },
+   {
+    "nom": "United Cup",
+    "matchs": 15,
+    "pct_bons": 80.0,
+    "bilan": "12-3"
+   },
+   {
+    "nom": "Cincinnati",
+    "matchs": 14,
+    "pct_bons": 78.6,
+    "bilan": "12-2"
+   },
+   {
+    "nom": "Australian Open",
+    "matchs": 14,
+    "pct_bons": 85.7,
+    "bilan": "11-3"
+   },
+   {
+    "nom": "US Open",
+    "matchs": 14,
+    "pct_bons": 78.6,
+    "bilan": "11-3"
+   },
+   {
+    "nom": "Madrid",
+    "matchs": 13,
+    "pct_bons": 84.6,
+    "bilan": "11-2"
+   },
+   {
+    "nom": "Wimbledon",
+    "matchs": 13,
+    "pct_bons": 84.6,
+    "bilan": "11-2"
+   },
+   {
+    "nom": "Rome",
+    "matchs": 13,
+    "pct_bons": 84.6,
+    "bilan": "11-2"
+   },
+   {
+    "nom": "Doha",
+    "matchs": 11,
+    "pct_bons": 81.8,
+    "bilan": "9-2"
+   },
+   {
+    "nom": "Canada (Montréal / Toronto)",
+    "matchs": 9,
+    "pct_bons": 77.8,
+    "bilan": "8-1"
+   },
+   {
+    "nom": "Miami",
+    "matchs": 8,
+    "pct_bons": 62.5,
+    "bilan": "5-3"
+   },
+   {
+    "nom": "Dubai",
+    "matchs": 7,
+    "pct_bons": 71.4,
+    "bilan": "5-2"
+   },
+   {
+    "nom": "Beijing",
+    "matchs": 7,
+    "pct_bons": 71.4,
+    "bilan": "5-2"
+   },
+   {
+    "nom": "Stuttgart",
+    "matchs": 7,
+    "pct_bons": 57.1,
+    "bilan": "4-3"
+   },
+   {
+    "nom": "Wuhan",
+    "matchs": 7,
+    "pct_bons": 71.4,
+    "bilan": "5-2"
+   },
+   {
+    "nom": "Paris Olympics",
+    "matchs": 6,
+    "pct_bons": 83.3,
+    "bilan": "5-1"
+   },
+   {
+    "nom": "WTA Finals",
+    "matchs": 6,
+    "pct_bons": 50.0,
+    "bilan": "3-3"
+   },
+   {
+    "nom": "Bad Homburg",
+    "matchs": 5,
+    "pct_bons": 60.0,
+    "bilan": "3-2"
+   },
+   {
+    "nom": "Seoul",
+    "matchs": 4,
+    "pct_bons": 100.0,
+    "bilan": "4-0"
+   },
+   {
+    "nom": "BJK Cup",
+    "matchs": 3,
+    "pct_bons": 100.0,
+    "bilan": "3-0"
+   }
+  ],
+  "plus_gros_rates": [
+   {
+    "date": 20250318,
+    "tournoi": "Miami",
+    "tour": "QF",
+    "adversaire": "Alexandra Eala",
+    "victoire": false,
+    "score": "6-2 7-5",
+    "proba_joueur": 93
+   },
+   {
+    "date": 20240318,
+    "tournoi": "Miami",
+    "tour": "R16",
+    "adversaire": "Ekaterina Alexandrova",
+    "victoire": false,
+    "score": "6-4 6-2",
+    "proba_joueur": 90
+   },
+   {
+    "date": 20250414,
+    "tournoi": "Stuttgart",
+    "tour": "QF",
+    "adversaire": "Jelena Ostapenko",
+    "victoire": false,
+    "score": "6-3 3-6 6-2",
+    "proba_joueur": 88
+   },
+   {
+    "date": 20240115,
+    "tournoi": "Australian Open",
+    "tour": "R32",
+    "adversaire": "Linda Noskova",
+    "victoire": false,
+    "score": "3-6 6-3 6-4",
+    "proba_joueur": 88
+   },
+   {
+    "date": 20260317,
+    "tournoi": "Miami",
+    "tour": "R64",
+    "adversaire": "Magda Linette",
+    "victoire": false,
+    "score": "1-6 7-5 6-3",
+    "proba_joueur": 85
+   }
+  ]
+ },
+ {
+  "id": "elena-rybakina",
+  "nom": "Elena Rybakina",
+  "circuit": "WTA",
+  "depuis": 20240101,
+  "moyenne_circuit": 65.9,
+  "matchs": 197,
+  "pct_bons": 79.2,
+  "pct_victoires": 77.7,
+  "pct_favori": 90.4,
+  "bons_quand_favori": 81.5,
+  "bons_quand_outsider": 57.9,
+  "saisons": [
+   {
+    "nom": "2024",
+    "matchs": 57,
+    "pct_bons": 78.9,
+    "bilan": "45-12"
+   },
+   {
+    "nom": "2025",
+    "matchs": 72,
+    "pct_bons": 80.6,
+    "bilan": "54-18"
+   },
+   {
+    "nom": "2026",
+    "matchs": 68,
+    "pct_bons": 77.9,
+    "bilan": "54-14"
+   }
+  ],
+  "surfaces": [
+   {
+    "nom": "Dur",
+    "matchs": 136,
+    "pct_bons": 80.9,
+    "bilan": "108-28"
+   },
+   {
+    "nom": "Terre battue",
+    "matchs": 39,
+    "pct_bons": 79.5,
+    "bilan": "31-8"
+   },
+   {
+    "nom": "Gazon",
+    "matchs": 22,
+    "pct_bons": 68.2,
+    "bilan": "14-8"
+   }
+  ],
+  "categories": [
+   {
+    "nom": "WTA 1000",
+    "matchs": 76,
+    "pct_bons": 77.6,
+    "bilan": "54-22"
+   },
+   {
+    "nom": "WTA 500",
+    "matchs": 48,
+    "pct_bons": 83.3,
+    "bilan": "40-8"
+   },
+   {
+    "nom": "Grand Chelem",
+    "matchs": 48,
+    "pct_bons": 77.1,
+    "bilan": "39-9"
+   },
+   {
+    "nom": "WTA 250",
+    "matchs": 16,
+    "pct_bons": 87.5,
+    "bilan": "13-3"
+   },
+   {
+    "nom": "Masters de fin d'année",
+    "matchs": 8,
+    "pct_bons": 62.5,
+    "bilan": "6-2"
+   },
+   {
+    "nom": "Coupe Davis / BJK Cup",
+    "matchs": 1,
+    "pct_bons": 100.0,
+    "bilan": "1-0"
+   }
+  ],
+  "tournois": [
+   {
+    "nom": "Australian Open",
+    "matchs": 13,
+    "pct_bons": 76.9,
+    "bilan": "11-2"
+   },
+   {
+    "nom": "Miami",
+    "matchs": 12,
+    "pct_bons": 83.3,
+    "bilan": "9-3"
+   },
+   {
+    "nom": "Wimbledon",
+    "matchs": 12,
+    "pct_bons": 75.0,
+    "bilan": "9-3"
+   },
+   {
+    "nom": "US Open",
+    "matchs": 12,
+    "pct_bons": 75.0,
+    "bilan": "11-1"
+   },
+   {
+    "nom": "Doha",
+    "matchs": 11,
+    "pct_bons": 90.9,
+    "bilan": "8-3"
+   },
+   {
+    "nom": "Roland Garros",
+    "matchs": 11,
+    "pct_bons": 81.8,
+    "bilan": "8-3"
+   },
+   {
+    "nom": "Canada (Montréal / Toronto)",
+    "matchs": 11,
+    "pct_bons": 81.8,
+    "bilan": "9-2"
+   },
+   {
+    "nom": "Madrid",
+    "matchs": 10,
+    "pct_bons": 70.0,
+    "bilan": "7-3"
+   },
+   {
+    "nom": "Cincinnati",
+    "matchs": 10,
+    "pct_bons": 70.0,
+    "bilan": "7-3"
+   },
+   {
+    "nom": "Indian Wells",
+    "matchs": 9,
+    "pct_bons": 100.0,
+    "bilan": "7-2"
+   },
+   {
+    "nom": "Brisbane",
+    "matchs": 8,
+    "pct_bons": 75.0,
+    "bilan": "7-1"
+   },
+   {
+    "nom": "Dubai",
+    "matchs": 8,
+    "pct_bons": 75.0,
+    "bilan": "6-2"
+   },
+   {
+    "nom": "Ningbo",
+    "matchs": 8,
+    "pct_bons": 100.0,
+    "bilan": "8-0"
+   },
+   {
+    "nom": "WTA Finals",
+    "matchs": 8,
+    "pct_bons": 62.5,
+    "bilan": "6-2"
+   },
+   {
+    "nom": "Stuttgart",
+    "matchs": 8,
+    "pct_bons": 87.5,
+    "bilan": "8-0"
+   },
+   {
+    "nom": "Abu Dhabi",
+    "matchs": 7,
+    "pct_bons": 85.7,
+    "bilan": "6-1"
+   },
+   {
+    "nom": "Rome",
+    "matchs": 6,
+    "pct_bons": 66.7,
+    "bilan": "4-2"
+   },
+   {
+    "nom": "Berlin",
+    "matchs": 6,
+    "pct_bons": 66.7,
+    "bilan": "3-3"
+   },
+   {
+    "nom": "Strasbourg",
+    "matchs": 4,
+    "pct_bons": 100.0,
+    "bilan": "4-0"
+   },
+   {
+    "nom": "United Cup",
+    "matchs": 4,
+    "pct_bons": 100.0,
+    "bilan": "3-1"
+   },
+   {
+    "nom": "Wuhan",
+    "matchs": 3,
+    "pct_bons": 100.0,
+    "bilan": "2-1"
+   },
+   {
+    "nom": "Tokyo",
+    "matchs": 3,
+    "pct_bons": 100.0,
+    "bilan": "3-0"
+   },
+   {
+    "nom": "Beijing",
+    "matchs": 3,
+    "pct_bons": 33.3,
+    "bilan": "1-2"
+   },
+   {
+    "nom": "Washington",
+    "matchs": 3,
+    "pct_bons": 66.7,
+    "bilan": "2-1"
+   },
+   {
+    "nom": "Adelaide",
+    "matchs": 2,
+    "pct_bons": 50.0,
+    "bilan": "1-1"
+   },
+   {
+    "nom": "Queen's Club",
+    "matchs": 2,
+    "pct_bons": 50.0,
+    "bilan": "1-1"
+   },
+   {
+    "nom": "London",
+    "matchs": 2,
+    "pct_bons": 50.0,
+    "bilan": "1-1"
+   },
+   {
+    "nom": "BJK Cup",
+    "matchs": 1,
+    "pct_bons": 100.0,
+    "bilan": "1-0"
+   }
+  ],
+  "plus_gros_rates": [
+   {
+    "date": 20261003,
+    "tournoi": "Beijing",
+    "tour": "R64",
+    "adversaire": "Alina Charaeva",
+    "victoire": false,
+    "score": "3-6 6-4 6-3",
+    "proba_joueur": 93
+   },
+   {
+    "date": 20260215,
+    "tournoi": "Dubai",
+    "tour": "R16",
+    "adversaire": "Antonia Ruzic",
+    "victoire": false,
+    "score": "5-7 6-4 1-0 RET",
+    "proba_joueur": 92
+   },
+   {
+    "date": 20240115,
+    "tournoi": "Australian Open",
+    "tour": "R64",
+    "adversaire": "Anna Blinkova",
+    "victoire": false,
+    "score": "6-4 4-6 7-6(20)",
+    "proba_joueur": 90
+   },
+   {
+    "date": 20260525,
+    "tournoi": "Roland Garros",
+    "tour": "R64",
+    "adversaire": "Yuliia Starodubtseva",
+    "victoire": false,
+    "score": "3-6 6-1 7-6(4)",
+    "proba_joueur": 88
+   },
+   {
+    "date": 20250609,
+    "tournoi": "Queen's Club",
+    "tour": "QF",
+    "adversaire": "Tatjana Maria",
+    "victoire": false,
+    "score": "6-4 7-6(4)",
+    "proba_joueur": 87
+   }
+  ]
+ },
+ {
+  "id": "novak-djokovic",
+  "nom": "Novak Djokovic",
+  "circuit": "ATP",
+  "depuis": 20240101,
+  "moyenne_circuit": 66.1,
+  "matchs": 126,
+  "pct_bons": 78.6,
+  "pct_victoires": 76.2,
+  "pct_favori": 94.4,
+  "bons_quand_favori": 79.0,
+  "bons_quand_outsider": 71.4,
+  "saisons": [
+   {
+    "nom": "2024",
+    "matchs": 49,
+    "pct_bons": 81.6,
+    "bilan": "39-10"
+   },
+   {
+    "nom": "2025",
+    "matchs": 47,
+    "pct_bons": 83.0,
+    "bilan": "37-10"
+   },
+   {
+    "nom": "2026",
+    "matchs": 30,
+    "pct_bons": 66.7,
+    "bilan": "20-10"
+   }
+  ],
+  "surfaces": [
+   {
+    "nom": "Dur",
+    "matchs": 73,
+    "pct_bons": 75.3,
+    "bilan": "54-19"
+   },
+   {
+    "nom": "Terre battue",
+    "matchs": 35,
+    "pct_bons": 80.0,
+    "bilan": "27-8"
+   },
+   {
+    "nom": "Gazon",
+    "matchs": 18,
+    "pct_bons": 88.9,
+    "bilan": "15-3"
+   }
+  ],
+  "categories": [
+   {
+    "nom": "Grand Chelem",
+    "matchs": 59,
+    "pct_bons": 86.4,
+    "bilan": "48-11"
+   },
+   {
+    "nom": "Masters 1000",
+    "matchs": 36,
+    "pct_bons": 63.9,
+    "bilan": "22-14"
+   },
+   {
+    "nom": "ATP 250 / 500",
+    "matchs": 24,
+    "pct_bons": 75.0,
+    "bilan": "19-5"
+   },
+   {
+    "nom": "Jeux olympiques",
+    "matchs": 6,
+    "pct_bons": 100.0,
+    "bilan": "6-0"
+   },
+   {
+    "nom": "Coupe Davis / BJK Cup",
+    "matchs": 1,
+    "pct_bons": 100.0,
+    "bilan": "1-0"
+   }
+  ],
+  "tournois": [
+   {
+    "nom": "Australian Open",
+    "matchs": 18,
+    "pct_bons": 83.3,
+    "bilan": "15-3"
+   },
+   {
+    "nom": "Wimbledon",
+    "matchs": 18,
+    "pct_bons": 88.9,
+    "bilan": "15-3"
+   },
+   {
+    "nom": "Roland Garros",
+    "matchs": 13,
+    "pct_bons": 92.3,
+    "bilan": "11-2"
+   },
+   {
+    "nom": "Shanghai Masters",
+    "matchs": 12,
+    "pct_bons": 83.3,
+    "bilan": "9-3"
+   },
+   {
+    "nom": "US Open",
+    "matchs": 10,
+    "pct_bons": 80.0,
+    "bilan": "7-3"
+   },
+   {
+    "nom": "Geneva",
+    "matchs": 7,
+    "pct_bons": 85.7,
+    "bilan": "6-1"
+   },
+   {
+    "nom": "Paris Olympics",
+    "matchs": 6,
+    "pct_bons": 100.0,
+    "bilan": "6-0"
+   },
+   {
+    "nom": "Miami Masters",
+    "matchs": 6,
+    "pct_bons": 83.3,
+    "bilan": "5-1"
+   },
+   {
+    "nom": "Indian Wells Masters",
+    "matchs": 6,
+    "pct_bons": 50.0,
+    "bilan": "3-3"
+   },
+   {
+    "nom": "Monte Carlo Masters",
+    "matchs": 5,
+    "pct_bons": 60.0,
+    "bilan": "3-2"
+   },
+   {
+    "nom": "Athens",
+    "matchs": 4,
+    "pct_bons": 100.0,
+    "bilan": "4-0"
+   },
+   {
+    "nom": "Beijing",
+    "matchs": 4,
+    "pct_bons": 75.0,
+    "bilan": "4-0"
+   },
+   {
+    "nom": "United Cup",
+    "matchs": 3,
+    "pct_bons": 66.7,
+    "bilan": "2-1"
+   },
+   {
+    "nom": "Rome Masters",
+    "matchs": 3,
+    "pct_bons": 33.3,
+    "bilan": "1-2"
+   },
+   {
+    "nom": "Brisbane",
+    "matchs": 3,
+    "pct_bons": 66.7,
+    "bilan": "2-1"
+   },
+   {
+    "nom": "Paris Masters",
+    "matchs": 2,
+    "pct_bons": 50.0,
+    "bilan": "1-1"
+   },
+   {
+    "nom": "Basel",
+    "matchs": 2,
+    "pct_bons": 50.0,
+    "bilan": "1-1"
+   },
+   {
+    "nom": "Coupe Davis",
+    "matchs": 1,
+    "pct_bons": 100.0,
+    "bilan": "1-0"
+   },
+   {
+    "nom": "Doha",
+    "matchs": 1,
+    "pct_bons": 0.0,
+    "bilan": "0-1"
+   },
+   {
+    "nom": "Madrid Masters",
+    "matchs": 1,
+    "pct_bons": 0.0,
+    "bilan": "0-1"
+   },
+   {
+    "nom": "Cincinnati Masters",
+    "matchs": 1,
+    "pct_bons": 0.0,
+    "bilan": "0-1"
+   }
+  ],
+  "plus_gros_rates": [
+   {
+    "date": 20240304,
+    "tournoi": "Indian Wells Masters",
+    "tour": "R32",
+    "adversaire": "Luca Nardi",
+    "victoire": false,
+    "score": "6-4 3-6 6-3",
+    "proba_joueur": 96
+   },
+   {
+    "date": 20240826,
+    "tournoi": "US Open",
+    "tour": "R32",
+    "adversaire": "Alexei Popyrin",
+    "victoire": false,
+    "score": "6-4 6-4 2-6 6-4",
+    "proba_joueur": 94
+   },
+   {
+    "date": 20260830,
+    "tournoi": "US Open",
+    "tour": "R128",
+    "adversaire": "Mariano Navone",
+    "victoire": false,
+    "score": "7-6 5-7 4-6 6-2 6-1",
+    "proba_joueur": 94
+   },
+   {
+    "date": 20250407,
+    "tournoi": "Monte Carlo Masters",
+    "tour": "R32",
+    "adversaire": "Alejandro Tabilo",
+    "victoire": false,
+    "score": "6-3 6-4",
+    "proba_joueur": 92
+   },
+   {
+    "date": 20241230,
+    "tournoi": "Brisbane",
+    "tour": "QF",
+    "adversaire": "Reilly Opelka",
+    "victoire": false,
+    "score": "7-6(6) 6-3",
+    "proba_joueur": 92
+   }
+  ]
+ },
+ {
+  "id": "coco-gauff",
+  "nom": "Coco Gauff",
+  "circuit": "WTA",
+  "depuis": 20240101,
+  "moyenne_circuit": 65.9,
+  "matchs": 200,
+  "pct_bons": 74.5,
+  "pct_victoires": 76.0,
+  "pct_favori": 89.5,
+  "bons_quand_favori": 78.2,
+  "bons_quand_outsider": 42.9,
+  "saisons": [
+   {
+    "nom": "2024",
+    "matchs": 76,
+    "pct_bons": 77.6,
+    "bilan": "59-17"
+   },
+   {
+    "nom": "2025",
+    "matchs": 59,
+    "pct_bons": 71.2,
+    "bilan": "43-16"
+   },
+   {
+    "nom": "2026",
+    "matchs": 65,
+    "pct_bons": 73.8,
+    "bilan": "50-15"
+   }
+  ],
+  "surfaces": [
+   {
+    "nom": "Dur",
+    "matchs": 130,
+    "pct_bons": 76.2,
+    "bilan": "100-30"
+   },
+   {
+    "nom": "Terre battue",
+    "matchs": 54,
+    "pct_bons": 75.9,
+    "bilan": "42-12"
+   },
+   {
+    "nom": "Gazon",
+    "matchs": 16,
+    "pct_bons": 56.2,
+    "bilan": "10-6"
+   }
+  ],
+  "categories": [
+   {
+    "nom": "WTA 1000",
+    "matchs": 100,
+    "pct_bons": 76.0,
+    "bilan": "76-24"
+   },
+   {
+    "nom": "Grand Chelem",
+    "matchs": 57,
+    "pct_bons": 80.7,
+    "bilan": "46-11"
+   },
+   {
+    "nom": "WTA 250",
+    "matchs": 15,
+    "pct_bons": 73.3,
+    "bilan": "13-2"
+   },
+   {
+    "nom": "WTA 500",
+    "matchs": 14,
+    "pct_bons": 50.0,
+    "bilan": "7-7"
+   },
+   {
+    "nom": "Masters de fin d'année",
+    "matchs": 10,
+    "pct_bons": 60.0,
+    "bilan": "7-3"
+   },
+   {
+    "nom": "Jeux olympiques",
+    "matchs": 3,
+    "pct_bons": 66.7,
+    "bilan": "2-1"
+   },
+   {
+    "nom": "Coupe Davis / BJK Cup",
+    "matchs": 1,
+    "pct_bons": 100.0,
+    "bilan": "1-0"
+   }
+  ],
+  "tournois": [
+   {
+    "nom": "Rome",
+    "matchs": 17,
+    "pct_bons": 82.4,
+    "bilan": "14-3"
+   },
+   {
+    "nom": "Roland Garros",
+    "matchs": 16,
+    "pct_bons": 87.5,
+    "bilan": "14-2"
+   },
+   {
+    "nom": "Australian Open",
+    "matchs": 16,
+    "pct_bons": 87.5,
+    "bilan": "13-3"
+   },
+   {
+    "nom": "Beijing",
+    "matchs": 14,
+    "pct_bons": 78.6,
+    "bilan": "12-2"
+   },
+   {
+    "nom": "US Open",
+    "matchs": 14,
+    "pct_bons": 78.6,
+    "bilan": "11-3"
+   },
+   {
+    "nom": "Madrid",
+    "matchs": 12,
+    "pct_bons": 66.7,
+    "bilan": "9-3"
+   },
+   {
+    "nom": "Miami",
+    "matchs": 12,
+    "pct_bons": 75.0,
+    "bilan": "9-3"
+   },
+   {
+    "nom": "Wimbledon",
+    "matchs": 11,
+    "pct_bons": 63.6,
+    "bilan": "8-3"
+   },
+   {
+    "nom": "Indian Wells",
+    "matchs": 10,
+    "pct_bons": 70.0,
+    "bilan": "7-3"
+   },
+   {
+    "nom": "WTA Finals",
+    "matchs": 10,
+    "pct_bons": 60.0,
+    "bilan": "7-3"
+   },
+   {
+    "nom": "Cincinnati",
+    "matchs": 10,
+    "pct_bons": 80.0,
+    "bilan": "8-2"
+   },
+   {
+    "nom": "United Cup",
+    "matchs": 9,
+    "pct_bons": 66.7,
+    "bilan": "8-1"
+   },
+   {
+    "nom": "Canada (Montréal / Toronto)",
+    "matchs": 9,
+    "pct_bons": 77.8,
+    "bilan": "6-3"
+   },
+   {
+    "nom": "Wuhan",
+    "matchs": 9,
+    "pct_bons": 100.0,
+    "bilan": "8-1"
+   },
+   {
+    "nom": "Dubai",
+    "matchs": 8,
+    "pct_bons": 62.5,
+    "bilan": "5-3"
+   },
+   {
+    "nom": "Stuttgart",
+    "matchs": 6,
+    "pct_bons": 50.0,
+    "bilan": "3-3"
+   },
+   {
+    "nom": "Auckland",
+    "matchs": 5,
+    "pct_bons": 100.0,
+    "bilan": "5-0"
+   },
+   {
+    "nom": "Berlin",
+    "matchs": 5,
+    "pct_bons": 40.0,
+    "bilan": "2-3"
+   },
+   {
+    "nom": "Doha",
+    "matchs": 3,
+    "pct_bons": 0.0,
+    "bilan": "0-3"
+   },
+   {
+    "nom": "Paris Olympics",
+    "matchs": 3,
+    "pct_bons": 66.7,
+    "bilan": "2-1"
+   },
+   {
+    "nom": "BJK Cup",
+    "matchs": 1,
+    "pct_bons": 100.0,
+    "bilan": "1-0"
+   }
+  ],
+  "plus_gros_rates": [
+   {
+    "date": 20250318,
+    "tournoi": "Miami",
+    "tour": "R16",
+    "adversaire": "Magda Linette",
+    "victoire": false,
+    "score": "6-4 6-4",
+    "proba_joueur": 86
+   },
+   {
+    "date": 20260105,
+    "tournoi": "United Cup",
+    "tour": "RR",
+    "adversaire": "Jessica Bouzas Maneiro",
+    "victoire": false,
+    "score": "6-1 6-7(3) 6-0",
+    "proba_joueur": 86
+   },
+   {
+    "date": 20250209,
+    "tournoi": "Doha",
+    "tour": "R32",
+    "adversaire": "Marta Kostyuk",
+    "victoire": false,
+    "score": "6-2 7-5",
+    "proba_joueur": 85
+   },
+   {
+    "date": 20240212,
+    "tournoi": "Doha",
+    "tour": "R32",
+    "adversaire": "Katerina Siniakova",
+    "victoire": false,
+    "score": "6-2 6-4",
+    "proba_joueur": 83
+   },
+   {
+    "date": 20250616,
+    "tournoi": "Berlin",
+    "tour": "R16",
+    "adversaire": "Xin Yu Wang",
+    "victoire": false,
+    "score": "6-3 6-3",
+    "proba_joueur": 80
+   }
+  ]
+ },
+ {
+  "id": "jasmine-paolini",
+  "nom": "Jasmine Paolini",
+  "circuit": "WTA",
+  "depuis": 20240101,
+  "moyenne_circuit": 65.9,
+  "matchs": 168,
+  "pct_bons": 67.3,
+  "pct_victoires": 64.3,
+  "pct_favori": 69.6,
+  "bons_quand_favori": 72.6,
+  "bons_quand_outsider": 54.9,
+  "saisons": [
+   {
+    "nom": "2024",
+    "matchs": 66,
+    "pct_bons": 63.6,
+    "bilan": "44-22"
+   },
+   {
+    "nom": "2025",
+    "matchs": 64,
+    "pct_bons": 73.4,
+    "bilan": "44-20"
+   },
+   {
+    "nom": "2026",
+    "matchs": 38,
+    "pct_bons": 63.2,
+    "bilan": "20-18"
+   }
+  ],
+  "surfaces": [
+   {
+    "nom": "Dur",
+    "matchs": 106,
+    "pct_bons": 69.8,
+    "bilan": "65-41"
+   },
+   {
+    "nom": "Terre battue",
+    "matchs": 40,
+    "pct_bons": 67.5,
+    "bilan": "28-12"
+   },
+   {
+    "nom": "Gazon",
+    "matchs": 22,
+    "pct_bons": 54.5,
+    "bilan": "15-7"
+   }
+  ],
+  "categories": [
+   {
+    "nom": "WTA 1000",
+    "matchs": 66,
+    "pct_bons": 66.7,
+    "bilan": "42-24"
+   },
+   {
+    "nom": "Grand Chelem",
+    "matchs": 47,
+    "pct_bons": 72.3,
+    "bilan": "35-12"
+   },
+   {
+    "nom": "WTA 500",
+    "matchs": 29,
+    "pct_bons": 48.3,
+    "bilan": "18-11"
+   },
+   {
+    "nom": "WTA 250",
+    "matchs": 11,
+    "pct_bons": 81.8,
+    "bilan": "5-6"
+   },
+   {
+    "nom": "Masters de fin d'année",
+    "matchs": 6,
+    "pct_bons": 83.3,
+    "bilan": "1-5"
+   },
+   {
+    "nom": "Coupe Davis / BJK Cup",
+    "matchs": 6,
+    "pct_bons": 83.3,
+    "bilan": "5-1"
+   },
+   {
+    "nom": "Jeux olympiques",
+    "matchs": 3,
+    "pct_bons": 66.7,
+    "bilan": "2-1"
+   }
+  ],
+  "tournois": [
+   {
+    "nom": "Wimbledon",
+    "matchs": 14,
+    "pct_bons": 64.3,
+    "bilan": "11-3"
+   },
+   {
+    "nom": "Roland Garros",
+    "matchs": 13,
+    "pct_bons": 69.2,
+    "bilan": "10-3"
+   },
+   {
+    "nom": "Australian Open",
+    "matchs": 10,
+    "pct_bons": 70.0,
+    "bilan": "7-3"
+   },
+   {
+    "nom": "US Open",
+    "matchs": 10,
+    "pct_bons": 90.0,
+    "bilan": "7-3"
+   },
+   {
+    "nom": "Wuhan",
+    "matchs": 10,
+    "pct_bons": 80.0,
+    "bilan": "7-3"
+   },
+   {
+    "nom": "Miami",
+    "matchs": 9,
+    "pct_bons": 77.8,
+    "bilan": "6-3"
+   },
+   {
+    "nom": "Indian Wells",
+    "matchs": 9,
+    "pct_bons": 55.6,
+    "bilan": "6-3"
+   },
+   {
+    "nom": "Rome",
+    "matchs": 9,
+    "pct_bons": 77.8,
+    "bilan": "7-2"
+   },
+   {
+    "nom": "Dubai",
+    "matchs": 8,
+    "pct_bons": 12.5,
+    "bilan": "6-2"
+   },
+   {
+    "nom": "Stuttgart",
+    "matchs": 8,
+    "pct_bons": 62.5,
+    "bilan": "5-3"
+   },
+   {
+    "nom": "Cincinnati",
+    "matchs": 8,
+    "pct_bons": 87.5,
+    "bilan": "6-2"
+   },
+   {
+    "nom": "United Cup",
+    "matchs": 7,
+    "pct_bons": 85.7,
+    "bilan": "4-3"
+   },
+   {
+    "nom": "Beijing",
+    "matchs": 7,
+    "pct_bons": 57.1,
+    "bilan": "4-3"
+   },
+   {
+    "nom": "Madrid",
+    "matchs": 7,
+    "pct_bons": 57.1,
+    "bilan": "4-3"
+   },
+   {
+    "nom": "BJK Cup",
+    "matchs": 6,
+    "pct_bons": 83.3,
+    "bilan": "5-1"
+   },
+   {
+    "nom": "WTA Finals",
+    "matchs": 6,
+    "pct_bons": 83.3,
+    "bilan": "1-5"
+   },
+   {
+    "nom": "Ningbo",
+    "matchs": 5,
+    "pct_bons": 100.0,
+    "bilan": "3-2"
+   },
+   {
+    "nom": "Doha",
+    "matchs": 4,
+    "pct_bons": 50.0,
+    "bilan": "1-3"
+   },
+   {
+    "nom": "Eastbourne",
+    "matchs": 4,
+    "pct_bons": 0.0,
+    "bilan": "2-2"
+   },
+   {
+    "nom": "Merida",
+    "matchs": 3,
+    "pct_bons": 66.7,
+    "bilan": "2-1"
+   },
+   {
+    "nom": "Bad Homburg",
+    "matchs": 3,
+    "pct_bons": 100.0,
+    "bilan": "2-1"
+   },
+   {
+    "nom": "Paris Olympics",
+    "matchs": 3,
+    "pct_bons": 66.7,
+    "bilan": "2-1"
+   },
+   {
+    "nom": "Adelaide",
+    "matchs": 1,
+    "pct_bons": 0.0,
+    "bilan": "0-1"
+   },
+   {
+    "nom": "Linz",
+    "matchs": 1,
+    "pct_bons": 0.0,
+    "bilan": "0-1"
+   },
+   {
+    "nom": "Berlin",
+    "matchs": 1,
+    "pct_bons": 0.0,
+    "bilan": "0-1"
+   },
+   {
+    "nom": "Canada (Montréal / Toronto)",
+    "matchs": 1,
+    "pct_bons": 0.0,
+    "bilan": "0-1"
+   },
+   {
+    "nom": "Tokyo",
+    "matchs": 1,
+    "pct_bons": 100.0,
+    "bilan": "0-1"
+   }
+  ],
+  "plus_gros_rates": [
+   {
+    "date": 20250727,
+    "tournoi": "Canada (Montréal / Toronto)",
+    "tour": "R64",
+    "adversaire": "Aoi Ito",
+    "victoire": false,
+    "score": "2-6 7-5 7-6(5)",
+    "proba_joueur": 83
+   },
+   {
+    "date": 20240527,
+    "tournoi": "Roland Garros",
+    "tour": "QF",
+    "adversaire": "Elena Rybakina",
+    "victoire": true,
+    "score": "6-2 4-6 6-4",
+    "proba_joueur": 19
+   },
+   {
+    "date": 20240729,
+    "tournoi": "Paris Olympics",
+    "tour": "R16",
+    "adversaire": "Anna Karolina Schmiedlova",
+    "victoire": false,
+    "score": "7-5 3-6 7-5",
+    "proba_joueur": 81
+   },
+   {
+    "date": 20250630,
+    "tournoi": "Wimbledon",
+    "tour": "R64",
+    "adversaire": "Kamilla Rakhimova",
+    "victoire": false,
+    "score": "4-6 6-4 6-4",
+    "proba_joueur": 81
+   },
+   {
+    "date": 20240925,
+    "tournoi": "Beijing",
+    "tour": "R32",
+    "adversaire": "Magda Linette",
+    "victoire": false,
+    "score": "6-4 6-0",
+    "proba_joueur": 76
+   }
+  ]
+ },
+ {
+  "id": "flavio-cobolli",
+  "nom": "Flavio Cobolli",
+  "circuit": "ATP",
+  "depuis": 20240101,
+  "moyenne_circuit": 66.1,
+  "matchs": 189,
+  "pct_bons": 56.1,
+  "pct_victoires": 55.6,
+  "pct_favori": 42.3,
+  "bons_quand_favori": 63.7,
+  "bons_quand_outsider": 50.5,
+  "saisons": [
+   {
+    "nom": "2024",
+    "matchs": 65,
+    "pct_bons": 60.0,
+    "bilan": "37-28"
+   },
+   {
+    "nom": "2025",
+    "matchs": 58,
+    "pct_bons": 50.0,
+    "bilan": "32-26"
+   },
+   {
+    "nom": "2026",
+    "matchs": 66,
+    "pct_bons": 57.6,
+    "bilan": "36-30"
+   }
+  ],
+  "surfaces": [
+   {
+    "nom": "Dur",
+    "matchs": 109,
+    "pct_bons": 56.9,
+    "bilan": "54-55"
+   },
+   {
+    "nom": "Terre battue",
+    "matchs": 58,
+    "pct_bons": 51.7,
+    "bilan": "38-20"
+   },
+   {
+    "nom": "Gazon",
+    "matchs": 22,
+    "pct_bons": 63.6,
+    "bilan": "13-9"
+   }
+  ],
+  "categories": [
+   {
+    "nom": "ATP 250 / 500",
+    "matchs": 93,
+    "pct_bons": 55.9,
+    "bilan": "52-41"
+   },
+   {
+    "nom": "Masters 1000",
+    "matchs": 48,
+    "pct_bons": 52.1,
+    "bilan": "24-24"
+   },
+   {
+    "nom": "Grand Chelem",
+    "matchs": 37,
+    "pct_bons": 59.5,
+    "bilan": "25-12"
+   },
+   {
+    "nom": "Coupe Davis / BJK Cup",
+    "matchs": 8,
+    "pct_bons": 50.0,
+    "bilan": "4-4"
+   },
+   {
+    "nom": "Masters de fin d'année",
+    "matchs": 2,
+    "pct_bons": 100.0,
+    "bilan": "0-2"
+   },
+   {
+    "nom": "Autre",
+    "matchs": 1,
+    "pct_bons": 100.0,
+    "bilan": "0-1"
+   }
+  ],
+  "tournois": [
+   {
+    "nom": "Wimbledon",
+    "matchs": 12,
+    "pct_bons": 58.3,
+    "bilan": "9-3"
+   },
+   {
+    "nom": "Roland Garros",
+    "matchs": 11,
+    "pct_bons": 63.6,
+    "bilan": "8-3"
+   },
+   {
+    "nom": "Madrid Masters",
+    "matchs": 10,
+    "pct_bons": 40.0,
+    "bilan": "7-3"
+   },
+   {
+    "nom": "Cincinnati Masters",
+    "matchs": 9,
+    "pct_bons": 44.4,
+    "bilan": "6-3"
+   },
+   {
+    "nom": "US Open",
+    "matchs": 9,
+    "pct_bons": 77.8,
+    "bilan": "6-3"
+   },
+   {
+    "nom": "Acapulco",
+    "matchs": 8,
+    "pct_bons": 62.5,
+    "bilan": "6-2"
+   },
+   {
+    "nom": "Hamburg",
+    "matchs": 8,
+    "pct_bons": 37.5,
+    "bilan": "6-2"
+   },
+   {
+    "nom": "Coupe Davis",
+    "matchs": 8,
+    "pct_bons": 50.0,
+    "bilan": "4-4"
+   },
+   {
+    "nom": "Washington",
+    "matchs": 7,
+    "pct_bons": 42.9,
+    "bilan": "5-2"
+   },
+   {
+    "nom": "Canada (Montréal / Toronto)",
+    "matchs": 6,
+    "pct_bons": 33.3,
+    "bilan": "3-3"
+   },
+   {
+    "nom": "Vienna",
+    "matchs": 6,
+    "pct_bons": 66.7,
+    "bilan": "3-3"
+   },
+   {
+    "nom": "Munich",
+    "matchs": 6,
+    "pct_bons": 66.7,
+    "bilan": "4-2"
+   },
+   {
+    "nom": "Delray Beach",
+    "matchs": 6,
+    "pct_bons": 66.7,
+    "bilan": "4-2"
+   },
+   {
+    "nom": "Beijing",
+    "matchs": 6,
+    "pct_bons": 66.7,
+    "bilan": "3-3"
+   },
+   {
+    "nom": "Australian Open",
+    "matchs": 5,
+    "pct_bons": 20.0,
+    "bilan": "2-3"
+   },
+   {
+    "nom": "Montpellier",
+    "matchs": 5,
+    "pct_bons": 40.0,
+    "bilan": "2-3"
+   },
+   {
+    "nom": "United Cup",
+    "matchs": 5,
+    "pct_bons": 40.0,
+    "bilan": "3-2"
+   },
+   {
+    "nom": "Halle",
+    "matchs": 5,
+    "pct_bons": 60.0,
+    "bilan": "2-3"
+   },
+   {
+    "nom": "Rome Masters",
+    "matchs": 5,
+    "pct_bons": 60.0,
+    "bilan": "2-3"
+   },
+   {
+    "nom": "Miami Masters",
+    "matchs": 4,
+    "pct_bons": 50.0,
+    "bilan": "1-3"
+   },
+   {
+    "nom": "Monte Carlo Masters",
+    "matchs": 4,
+    "pct_bons": 75.0,
+    "bilan": "2-2"
+   },
+   {
+    "nom": "Bucharest",
+    "matchs": 4,
+    "pct_bons": 50.0,
+    "bilan": "4-0"
+   },
+   {
+    "nom": "Indian Wells Masters",
+    "matchs": 4,
+    "pct_bons": 75.0,
+    "bilan": "1-3"
+   },
+   {
+    "nom": "Eastbourne",
+    "matchs": 4,
+    "pct_bons": 75.0,
+    "bilan": "2-2"
+   },
+   {
+    "nom": "Shanghai Masters",
+    "matchs": 4,
+    "pct_bons": 75.0,
+    "bilan": "1-3"
+   },
+   {
+    "nom": "Geneva",
+    "matchs": 4,
+    "pct_bons": 50.0,
+    "bilan": "3-1"
+   },
+   {
+    "nom": "Lyon",
+    "matchs": 3,
+    "pct_bons": 66.7,
+    "bilan": "2-1"
+   },
+   {
+    "nom": "ATP Finals",
+    "matchs": 3,
+    "pct_bons": 100.0,
+    "bilan": "0-3"
+   },
+   {
+    "nom": "Umag",
+    "matchs": 3,
+    "pct_bons": 0.0,
+    "bilan": "1-2"
+   },
+   {
+    "nom": "Marrakech",
+    "matchs": 2,
+    "pct_bons": 50.0,
+    "bilan": "1-1"
+   },
+   {
+    "nom": "Paris Masters",
+    "matchs": 2,
+    "pct_bons": 50.0,
+    "bilan": "1-1"
+   },
+   {
+    "nom": "Almaty",
+    "matchs": 2,
+    "pct_bons": 50.0,
+    "bilan": "1-1"
+   },
+   {
+    "nom": "Laver Cup",
+    "matchs": 2,
+    "pct_bons": 100.0,
+    "bilan": "0-2"
+   },
+   {
+    "nom": "Los Cabos",
+    "matchs": 1,
+    "pct_bons": 100.0,
+    "bilan": "0-1"
+   },
+   {
+    "nom": "Barcelona",
+    "matchs": 1,
+    "pct_bons": 100.0,
+    "bilan": "0-1"
+   },
+   {
+    "nom": "Stuttgart",
+    "matchs": 1,
+    "pct_bons": 100.0,
+    "bilan": "0-1"
+   },
+   {
+    "nom": "Auckland",
+    "matchs": 1,
+    "pct_bons": 0.0,
+    "bilan": "0-1"
+   },
+   {
+    "nom": "Rotterdam",
+    "matchs": 1,
+    "pct_bons": 100.0,
+    "bilan": "0-1"
+   },
+   {
+    "nom": "Dallas",
+    "matchs": 1,
+    "pct_bons": 0.0,
+    "bilan": "0-1"
+   },
+   {
+    "nom": "Metz",
+    "matchs": 1,
+    "pct_bons": 100.0,
+    "bilan": "0-1"
+   }
+  ],
+  "plus_gros_rates": [
+   {
+    "date": 20260413,
+    "tournoi": "Munich",
+    "tour": "SF",
+    "adversaire": "Alexander Zverev",
+    "victoire": true,
+    "score": "6-3 6-3",
+    "proba_joueur": 20
+   },
+   {
+    "date": 20250423,
+    "tournoi": "Madrid Masters",
+    "tour": "R64",
+    "adversaire": "Holger Rune",
+    "victoire": true,
+    "score": "6-2 0-0 RET",
+    "proba_joueur": 22
+   },
+   {
+    "date": 20260819,
+    "tournoi": "Cincinnati Masters",
+    "tour": "R16",
+    "adversaire": "Rafael Jodar",
+    "victoire": true,
+    "score": "4-6 7-6 6-3",
+    "proba_joueur": 23
+   },
+   {
+    "date": 20240115,
+    "tournoi": "Australian Open",
+    "tour": "R128",
+    "adversaire": "Nicolas Jarry",
+    "victoire": true,
+    "score": "6-4 3-6 6-3 2-6 7-5",
+    "proba_joueur": 24
+   },
+   {
+    "date": 20240129,
+    "tournoi": "Montpellier",
+    "tour": "R32",
+    "adversaire": "Gael Monfils",
+    "victoire": true,
+    "score": "6-7(8) 6-3 6-0",
+    "proba_joueur": 25
+   }
+  ]
+ }
+]

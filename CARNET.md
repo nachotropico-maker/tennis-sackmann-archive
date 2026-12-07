@@ -66,3 +66,9 @@ Le **tennis est le sujet principal** de la conversation de développement (déci
 - ATP a = 0,923 : validé (appris 2023-24, vérifié 2025-26 : Brier 0,21208 → 0,21188 ; favoris > 75 % annoncés 84 %, réels 81 %).
 - WTA a = 1,083 : l'effet existe sur 2023+ (favorites > 75 % : 82 % annoncé, 84 % réel en 2025-26) mais varie d'une année à l'autre ; gain non confirmé sur 2025-26 → à vérifier à l'Open d'Australie.
 - La précision (bon favori) ne change pas : seules les probabilités sont recalées.
+
+### 07/12 — Onglet « Joueurs » sur la page Agent Tennis
+- agent/stats_joueurs.py : % de bons pronos par joueur depuis 2024 (modèle entraîné 2012-2022, hors échantillon), par saison, surface, catégorie, tournoi (noms d'épreuves unifiés), 5 plus grosses erreurs. Sortie agent/data/stats_joueurs.json.
+- Publié dans la base de la page, collection `joueurs` (format compact : listes [nom, matchs, %, bilan]) ; onglet « Joueurs » : clic sur un joueur = détail dépliable.
+- 10 joueurs pour commencer (Sinner, Alcaraz, Zverev, Djokovic, Cobolli ; Sabalenka, Swiatek, Gauff, Rybakina, Paolini). Moyenne de l'agent depuis 2024 : 66,1 % ATP, 65,9 % WTA.
+- Pour ajouter des joueurs : éditer JOUEURS dans stats_joueurs.py, relancer, réécrire les documents `joueurs/<id>`.
