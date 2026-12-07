@@ -31,6 +31,24 @@ for tour in ["atp", "wta"]:
     sub = lambda p, msk: round(float(((p[msk] > .5) == (y[te][msk] == 1)).mean()), 4)
     extra = {"complet_2026": sub(pf, d26), "elo_2026": sub(pb, d26), "complet_gc": sub(pf, gs), "elo_gc": sub(pb, gs),
              "n_2026": int(d26.sum())}
+    # Calibration (07/12) : la WTA sous-estimait ses favoris, l'ATP les surestimait légèrement.
+    # p' = sigmoïde(a × logit(p)), a appris sur 2023-2024, vérifié sur 2025-2026, puis réappris sur tout 2023+.
+    zt = M[te] @ full.coef_[0]; yt = y[te]; dt = X.date[te].values
+    def fit_a(msk):
+        from scipy.optimize import minimize_scalar
+        f = lambda a: float(np.mean(np.logaddexp(0, -a * zt[msk]) * yt[msk] + np.logaddexp(0, a * zt[msk]) * (1 - yt[msk])))
+        return float(minimize_scalar(f, bounds=(0.5, 2.0), method="bounded").x)
+    a1 = fit_a(dt <= 20241231); v = dt >= 20250101
+    sg = lambda q: 1 / (1 + np.exp(-q))
+    br0 = float(np.mean((sg(zt[v]) - yt[v]) ** 2)); br1 = float(np.mean((sg(a1 * zt[v]) - yt[v]) ** 2))
+    fav = lambda pp: np.maximum(pp, 1 - pp); won = lambda pp: np.where(pp > .5, yt[v] == 1, yt[v] == 0)
+    cal = {}
+    for nm, pp in (("avant", sg(zt[v])), ("apres", sg(a1 * zt[v]))):
+        k = fav(pp) > .75
+        cal[nm] = {"annonce": round(float(fav(pp)[k].mean()), 3), "reel": round(float(won(pp)[k].mean()), 3), "n": int(k.sum())}
+    a = fit_a(np.ones(len(zt), bool))
+    extra["calibration"] = round(a, 3)
+    print(tour.upper(), f"calibration a={a1:.3f} (2023-24) -> Brier 2025-26 {br0:.5f} -> {br1:.5f} ; favoris >75 % {cal}")
     print(tour.upper(), extra)
     out[tour] = {**extra, "coef": {k: round(float(v), 4) for k, v in coef.items()},
                  "elo_seul": res(pb), "complet": res(pf), "n_test": int(te.sum()),

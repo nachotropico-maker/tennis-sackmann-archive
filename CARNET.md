@@ -60,3 +60,9 @@ Le **tennis est le sujet principal** de la conversation de développement (déci
 - 3 Outsider : pas d'effet ; calibration ATP Coupe Davis favoris 75-85 % : 75 % réel pour 80 % annoncé (n=132, non significatif). WTA : favoris légèrement sous-estimés (réel +2-3 pts) → à surveiller.
 - 4 Points importants : corrélation d'une saison à l'autre ≈ +0,03 (BP sauvées/converties au-delà du niveau au service/retour) → pas un trait stable, surtout du hasard. Aucun gain.
 - 6 Face-à-face : 1, 2, 3, 5 ans ou aucun → équivalents ; on garde 3 ans. Pauses par tranches (45-90 j, 3-6 mois, > 6 mois) MIEUX que « > 45 j » → ADOPTÉ (Brier ATP 0,2107 → 0,2101).
+
+### 07/12 — Calibration par circuit (demande utilisateur : « WTA favorites sous-estimées, plus de surprises à l'ATP »)
+- fit.py apprend un facteur a par circuit : p' = sigmoïde(a × logit(p)), appliqué dans predict.full_model (tous les poids × a).
+- ATP a = 0,923 : validé (appris 2023-24, vérifié 2025-26 : Brier 0,21208 → 0,21188 ; favoris > 75 % annoncés 84 %, réels 81 %).
+- WTA a = 1,083 : l'effet existe sur 2023+ (favorites > 75 % : 82 % annoncé, 84 % réel en 2025-26) mais varie d'une année à l'autre ; gain non confirmé sur 2025-26 → à vérifier à l'Open d'Australie.
+- La précision (bon favori) ne change pas : seules les probabilités sont recalées.

@@ -5,6 +5,7 @@
   "complet_gc": 0.7204,
   "elo_gc": 0.7115,
   "n_2026": 2756,
+  "calibration": 0.923,
   "coef": {
    "elo": 0.9395,
    "tendance": -0.0042,
@@ -71,6 +72,7 @@
   "complet_gc": 0.7118,
   "elo_gc": 0.7059,
   "n_2026": 2546,
+  "calibration": 1.083,
   "coef": {
    "elo": 0.9597,
    "tendance": 0.016,

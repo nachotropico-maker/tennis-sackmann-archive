@@ -33,7 +33,11 @@ def code_level(cat):
 
 
 def full_model(tour):
-    poids = json.load(open(os.path.join(DATA, "poids.json")))[tour]["coef"]
+    j = json.load(open(os.path.join(DATA, "poids.json")))[tour]
+    # Calibration par circuit (07/12) : multiplie tous les poids, donc l'écart entre les joueurs.
+    # ATP < 1 (plus de surprises qu'annoncé), WTA > 1 (favorites sous-estimées).
+    a = j.get("calibration", 1.0)
+    poids = {k: v * a for k, v in j["coef"].items()}
     st, _ = build(tour, collect_from=99990101)
     return st, poids
 
