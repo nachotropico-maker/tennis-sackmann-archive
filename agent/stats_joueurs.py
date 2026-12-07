@@ -152,13 +152,14 @@ def match_long(q):
 def contexte(m):
     """Colonnes : match précédent du joueur dans le même tournoi (long ou non), fin de tournoi, 1er set."""
     m = m.sort_values(["jour", "date"]).copy()
-    prev_long, prev_court = [], []
+    prev_long, prev_court, premier = [], [], []
     last = None
     for q in m.itertuples():
         same = last is not None and last.tournoi == q.tournoi and last.date == q.date and 0 <= q.jour - last.jour <= 2
-        prev_long.append(same and match_long(last)); prev_court.append(same and not match_long(last))
+        prev_long.append(same and match_long(last)); prev_court.append(same and not match_long(last)); premier.append(not same)
         last = q
     m["apres_long"] = prev_long; m["apres_court"] = prev_court
+    m["premier_match"] = premier   # 1er match du joueur dans le tournoi, même au 2e tour (tête de série exemptée)
     m["fin_tournoi"] = m.tour_tab.isin(FIN)
     ps = m.score.map(premier_set)
     m["set1"] = np.where(ps == 0, 0, np.where(m.victoire, ps, -ps))   # +1 : le joueur a gagné le 1er set
@@ -167,7 +168,9 @@ def contexte(m):
 def physique(x):
     rows = []
     for nom, k in (("Le lendemain d'un match long", x.apres_long), ("Le lendemain d'un match rapide", x.apres_court),
-                   ("Premiers tours", ~x.fin_tournoi), ("Quarts de finale et après", x.fin_tournoi)):
+                   ("Premier match du tournoi (exemptés compris)", x.premier_match),
+                   ("Matchs suivants, avant les quarts", ~x.premier_match & ~x.fin_tournoi),
+                   ("Quarts de finale et après", x.fin_tournoi)):
         g = x[k]
         if len(g): rows.append({"nom": nom, "matchs": int(len(g)), "pct_bons": round(g.victoire.mean() * 100, 1),
                                 "bilan": f"{int(g.victoire.sum())}-{int(len(g) - g.victoire.sum())}",

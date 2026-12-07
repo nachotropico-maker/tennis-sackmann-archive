@@ -81,3 +81,9 @@ Le **tennis est le sujet principal** de la conversation de développement (déci
   3 moments qui comptent (TB, sets décisifs, BP) ; 4 bilan selon le classement de l'adversaire + surprises ; 5 physique (lendemain d'un match long/rapide, premiers tours vs QF+, matchs longs) ; 6 retournements (remontées après 1er set perdu, défaites après 1er set gagné, moyenne ≈ 20 %).
 - Tout est filtrable par saison. Données dans page/joueurs.js (~1,8 Mo, ~330 Ko compressé).
 - Constats : Cobolli +16 victoires vs attentes depuis 2024 (le plus sous-estimé de l'ATP), 67 % de sets décisifs gagnés, 4-18 contre le top 10 ; Sinner remonte 80 % des matchs après un 1er set perdu (20/25).
+
+### 07/12 — Premier match du tournoi / têtes de série exemptées (question utilisateur)
+- exp_premier_match.py : dans 20-23 % des matchs, l'un débute dans le tournoi (souvent tête de série exemptée au 2e tour) et l'autre a déjà joué.
+- ATP test 2023+ : celui qui débute gagne 61,5 % pour 63,7 % attendus (≈ −2 pts, léger « rouille du 1er match ») ; WTA : 62,9 % pour 62,0 % → pas d'effet.
+- Critère ajouté au modèle : aucun gain global (précision −0,1 pt) → NON adopté. À garder comme contexte ATP (pas d'ajustement automatique).
+- Fiches joueurs : « Premiers tours » remplacé par « Premier match du tournoi (exemptés compris) » + « Matchs suivants, avant les quarts ».
