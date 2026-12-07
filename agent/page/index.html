@@ -185,8 +185,12 @@ input[type=search]{border:1px solid var(--line);background:var(--surface);border
 .jkpi .v{font:700 26px/1 var(--display)}
 .jkpi .l{font-size:12px;color:var(--muted);margin-top:4px}
 .jsec h3{font:600 16px/1.1 var(--display);text-transform:uppercase;letter-spacing:.4px;margin:0 0 8px}
-.jseasons{display:flex;gap:12px;align-items:flex-end;height:150px;padding-top:18px}
-.jseason{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;height:100%;justify-content:flex-end;min-width:0}
+.jseasons{display:flex;gap:8px;align-items:flex-end;height:190px;padding-top:22px}
+.jseason{all:unset;box-sizing:border-box;cursor:pointer;flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;height:100%;justify-content:flex-end;min-width:0;border-radius:8px;padding:4px 2px;border:2px solid transparent}
+.jseason[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft)}
+.jseason:focus-visible{outline:2px solid var(--accent)}
+.jseason.jall .col{opacity:.75}
+.jper{font:500 12px/1 var(--body);color:var(--muted);text-transform:none;letter-spacing:0;margin-left:6px}
 .jseason .col{width:100%;max-width:70px;border-radius:6px 6px 0 0;background:var(--accent);position:relative}
 .jseason .col b{position:absolute;top:-20px;left:0;right:0;text-align:center;font:600 15px/1 var(--display)}
 .jseason .y{font-size:12.5px;color:var(--muted);text-align:center}
@@ -239,7 +243,7 @@ input[type=search]{border:1px solid var(--line);background:var(--surface);border
 const SURF = {Hard:"Dur", Clay:"Terre battue", Grass:"Gazon"};
 const MONTHS = ["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."];
 const DAYS = ["dimanche","lundi","mardi","mercredi","jeudi","vendredi","samedi"];
-const state = {view:"jour", tour:"all", day:null, days:[], matches:{}, bilan:null, modele:null, rank:{}, rankTour:"atp", rankSurf:"global", q:"", joueurs:[], openJ:null, allTn:false, jq:"", jsort:"elo", jmax:30, db:null, err:null, loaded:false};
+const state = {view:"jour", tour:"all", day:null, days:[], matches:{}, bilan:null, modele:null, rank:{}, rankTour:"atp", rankSurf:"global", q:"", joueurs:[], openJ:null, allTn:false, jq:"", jsort:"elo", jmax:30, jyear:null, db:null, err:null, loaded:false};
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const pct = x => x == null ? "–" : Math.round(x * 100) + " %";
@@ -461,26 +465,30 @@ function jBars(rows, moy, colorBy){
     <span class="p">${jFmt(r.pct_bons)} %</span></div>`).join("")}</div>`;
 }
 function jDetail(j){
-  const tn = state.allTn ? j.tournois : j.tournois.slice(0, 10);
-  const maxS = 100;
+  const y = state.jyear && j.annees && j.annees[state.jyear] ? state.jyear : null;
+  const d = y ? {...j.annees[y], circuit:j.circuit, moyenne_circuit:j.moyenne_circuit} : j;
+  const tn = state.allTn ? d.tournois : d.tournois.slice(0, 10);
+  const per = y ? ` <small class="jper">${esc(y)}</small>` : ` <small class="jper">depuis 2024</small>`;
   return `<div class="jdet">
-    <div class="jkpis">
-      <div class="jkpi"><div class="v">${jFmt(j.pct_victoires)} %</div><div class="l">de matchs gagnés (${j.matchs} matchs)</div></div>
-      <div class="jkpi"><div class="v">${jFmt(j.pct_favori)} %</div><div class="l">des matchs où l'agent le donnait favori</div></div>
-      <div class="jkpi"><div class="v">${jFmt(j.bons_quand_favori)} %</div><div class="l">de bons pronos quand il était favori</div></div>
-      <div class="jkpi"><div class="v">${jFmt(j.bons_quand_outsider)} %</div><div class="l">de bons pronos quand il était outsider</div></div>
-    </div>
-    <div class="jsec"><h3>Saison par saison</h3>
-      <div class="jseasons" role="img" aria-label="% de bons pronos par saison : ${j.saisons.map(s => s.nom + " " + jFmt(s.pct_bons) + " %").join(", ")}">
-        ${j.saisons.map(s => `<div class="jseason"><div class="col" style="height:${Math.max(4, s.pct_bons / maxS * 100)}%;background:${jColor(s.pct_bons)}"><b>${jFmt(s.pct_bons)}</b></div><div class="y">${esc(s.nom)}<br>${s.matchs} m. · ${esc(s.bilan)}</div></div>`).join("")}
+    <div class="jsec"><h3>Saison par saison <small class="jper">touche une année pour filtrer la fiche</small></h3>
+      <div class="jseasons" role="group" aria-label="Choisir une saison">
+        ${j.saisons.map(s => `<button class="jseason" data-jy="${esc(s.nom)}" aria-pressed="${y === s.nom}" aria-label="Saison ${esc(s.nom)} : ${jFmt(s.pct_bons)} % de bons pronos"><div class="col" style="height:${Math.max(4, s.pct_bons)}%;background:${jColor(s.pct_bons)}"><b>${jFmt(s.pct_bons)}</b></div><div class="y"><b style="position:static;font:600 13px/1 var(--body)">${esc(s.nom)}</b><br>${s.matchs} m.<br>${esc(s.bilan)}</div></button>`).join("")}
+        <button class="jseason jall" data-jy="" aria-pressed="${!y}"><div class="col" style="height:${Math.max(4, j.pct_bons)}%;background:${jColor(j.pct_bons)}"><b>${jFmt(j.pct_bons)}</b></div><div class="y"><b style="position:static;font:600 13px/1 var(--body)">Toutes</b><br>${j.matchs} m.<br>${esc(j.saisons.reduce((a,s)=>{const [w,l]=s.bilan.split("-").map(Number);return [a[0]+w,a[1]+l];},[0,0]).join("-"))}</div></button>
       </div></div>
-    <div class="jsec"><h3>Par surface</h3>${jBars(j.surfaces, j.moyenne_circuit, r => SURF_COL[r.nom])}</div>
-    <div class="jsec"><h3>Par catégorie de tournoi</h3>${jBars(j.categories, j.moyenne_circuit)}</div>
-    <div class="jsec"><h3>Par tournoi</h3>${jBars(tn, j.moyenne_circuit)}
-      ${j.tournois.length > 10 ? `<p style="margin:8px 0 0"><button class="linkbtn" data-alltn>${state.allTn ? "Voir seulement les 10 principaux" : "Voir les " + j.tournois.length + " tournois"}</button></p>` : ""}
-      <p class="note">Tournois joués au moins 2 fois depuis 2024. Grisé : moins de 4 matchs, le pourcentage dépend surtout du hasard. Trait vertical : moyenne de l'agent sur tout le circuit ${esc(j.circuit)} (${jFmt(j.moyenne_circuit)} %).</p></div>
-    <div class="jsec"><h3>Les 5 plus grosses erreurs de l'agent</h3>
-      <ul class="jmiss">${j.plus_gros_rates.map(m => `<li><span>${m.victoire ? "Victoire" : "Défaite"} contre <b>${esc(m.adversaire)}</b> · ${esc(m.tournoi)} ${esc(m.tour)} · ${esc(m.score)}</span><span>${esc(fmtNum(m.date))} · donné à ${m.proba_joueur} %</span></li>`).join("")}</ul></div>
+    <div class="jkpis">
+      <div class="jkpi"><div class="v">${jFmt(d.pct_bons)} %</div><div class="l">de bons pronos${y ? " en " + esc(y) : ""}</div></div>
+      <div class="jkpi"><div class="v">${jFmt(d.pct_victoires)} %</div><div class="l">de matchs gagnés (${d.matchs} matchs)</div></div>
+      <div class="jkpi"><div class="v">${jFmt(d.pct_favori)} %</div><div class="l">des matchs où l'agent le donnait favori</div></div>
+      <div class="jkpi"><div class="v">${jFmt(d.bons_quand_favori)} %</div><div class="l">de bons pronos quand il était favori</div></div>
+      <div class="jkpi"><div class="v">${jFmt(d.bons_quand_outsider)} %</div><div class="l">de bons pronos quand il était outsider</div></div>
+    </div>
+    <div class="jsec"><h3>Par surface${per}</h3>${jBars(d.surfaces, j.moyenne_circuit, r => SURF_COL[r.nom])}</div>
+    <div class="jsec"><h3>Par catégorie de tournoi${per}</h3>${jBars(d.categories, j.moyenne_circuit)}</div>
+    <div class="jsec"><h3>Par tournoi${per}</h3>${tn.length ? jBars(tn, j.moyenne_circuit) : `<p class="note">Aucun tournoi.</p>`}
+      ${d.tournois.length > 10 ? `<p style="margin:8px 0 0"><button class="linkbtn" data-alltn>${state.allTn ? "Voir seulement les 10 principaux" : "Voir les " + d.tournois.length + " tournois"}</button></p>` : ""}
+      <p class="note">${y ? "Tournois joués en " + esc(y) + "." : "Tournois joués au moins 2 fois depuis 2024."} Grisé : moins de 4 matchs, le pourcentage dépend surtout du hasard. Trait vertical : moyenne de l'agent sur tout le circuit ${esc(j.circuit)} (${jFmt(j.moyenne_circuit)} %).</p></div>
+    <div class="jsec"><h3>Les plus grosses erreurs de l'agent${per}</h3>
+      ${d.plus_gros_rates.length ? `<ul class="jmiss">${d.plus_gros_rates.map(m => `<li><span>${m.victoire ? "Victoire" : "Défaite"} contre <b>${esc(m.adversaire)}</b> · ${esc(m.tournoi)} ${esc(m.tour)} · ${esc(m.score)}</span><span>${esc(fmtNum(m.date))} · donné à ${m.proba_joueur} %</span></li>`).join("")}</ul>` : `<p class="note">Aucune erreur cette saison.</p>`}</div>
   </div>`;
 }
 function jSlug(n){ return String(n).normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""); }
@@ -493,6 +501,7 @@ function jNorm(j){
   const out = {...j};
   ["saisons","surfaces","categories","tournois"].forEach(k => out[k] = (j[k] || []).map(bar));
   out.plus_gros_rates = (j.plus_gros_rates || []).map(r => Array.isArray(r) ? {date:r[0], tournoi:r[1], tour:r[2], adversaire:r[3], victoire:!!r[4], score:r[5], proba_joueur:r[6]} : r);
+  if(j.annees){ out.annees = {}; Object.keys(j.annees).forEach(a => out.annees[a] = jNorm(j.annees[a])); }
   return out;
 }
 function viewJoueurs(){
@@ -739,14 +748,15 @@ function bind(){
   const i = state.days.findIndex(d => d.date === state.day);
   if(p) p.onclick = () => { if(i < state.days.length-1){ state.day = state.days[i+1].date; loadMatches(state.day); } };
   if(n) n.onclick = () => { if(i > 0){ state.day = state.days[i-1].date; loadMatches(state.day); } };
-  document.querySelectorAll("[data-j]").forEach(b => b.onclick = () => { state.openJ = state.openJ === b.dataset.j ? null : b.dataset.j; state.allTn = false; render(); const el = document.querySelector(`[data-j="${b.dataset.j}"]`); if(el && state.openJ) el.scrollIntoView({block:"start", behavior:"smooth"}); });
+  document.querySelectorAll("[data-j]").forEach(b => b.onclick = () => { state.openJ = state.openJ === b.dataset.j ? null : b.dataset.j; state.allTn = false; state.jyear = null; render(); const el = document.querySelector(`[data-j="${b.dataset.j}"]`); if(el && state.openJ) el.scrollIntoView({block:"start", behavior:"smooth"}); });
   document.querySelectorAll("[data-goj]").forEach(a => a.onclick = e => {
     e.preventDefault();
     const j = state.joueurs.find(x => x.id === a.dataset.goj); if(!j) return;
-    state.openJ = j.id; state.jq = j.nom; state.allTn = false; state.view = "joueurs";
+    state.openJ = j.id; state.jq = j.nom; state.allTn = false; state.jyear = null; state.view = "joueurs";
     if(location.hash !== "#joueurs") location.hash = "joueurs"; else render();
     window.scrollTo({top: 0});
   });
+  document.querySelectorAll("[data-jy]").forEach(b => b.onclick = () => { state.jyear = b.dataset.jy || null; state.allTn = false; render(); });
   document.querySelectorAll("[data-js]").forEach(b => b.onclick = () => { state.jsort = b.dataset.js; state.jmax = 30; render(); });
   const jm = document.querySelector("[data-jmore]"); if(jm) jm.onclick = () => { state.jmax += 30; render(); };
   const jq = document.getElementById("jq");

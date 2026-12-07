@@ -90,6 +90,18 @@ for tour in ["atp", "wta"]:
         m["tournoi"] = m.tournoi.map(lambda t: nom_tournoi(t, tour))
         m["surf"] = m.surface.map(SURF).fillna("Autre")
         m["adversaire"] = m.perdant.where(m.victoire, m.gagnant)
+        def chiffres(x):
+            fav = x.p_joueur > .5
+            return {"matchs": int(len(x)), "pct_bons": round(x.bon.mean() * 100, 1),
+                    "pct_victoires": round(x.victoire.mean() * 100, 1), "pct_favori": round(fav.mean() * 100, 1),
+                    "bons_quand_favori": round(x[fav].victoire.mean() * 100, 1) if fav.any() else None,
+                    "bons_quand_outsider": round((~x[~fav].victoire).mean() * 100, 1) if (~fav).any() else None}
+        def rates(x, n):
+            r = x[~x.bon].assign(ecart=lambda z: (z.p_gagnant - .5).abs()).sort_values("ecart", ascending=False).head(n)
+            return [{"date": int(q.date), "tournoi": q.tournoi, "tour": q.tour_tab, "adversaire": q.adversaire,
+                     "victoire": bool(q.victoire), "score": str(q.score), "proba_joueur": round(float(q.p_joueur) * 100)} for q in r.itertuples()]
+        annees = {a: {**chiffres(x), "surfaces": bloc(x, "surf"), "categories": bloc(x, "categorie"),
+                      "tournois": bloc(x, "tournoi"), "plus_gros_rates": rates(x, 3)} for a, x in m.groupby("annee")}
         rate = m[~m.bon].assign(ecart=lambda x: (x.p_gagnant - .5).abs()).sort_values("ecart", ascending=False).head(5)
         out.append({
             "id": slug(j), "nom": j, "rang_elo": rang, "circuit": tour.upper(), "depuis": DEPUIS,
@@ -99,6 +111,7 @@ for tour in ["atp", "wta"]:
             "bons_quand_outsider": round((~m[m.p_joueur <= .5].victoire).mean() * 100, 1) if (m.p_joueur <= .5).any() else None,
             "saisons": sorted(bloc(m, "annee"), key=lambda x: x["nom"]),
             "surfaces": bloc(m, "surf"), "categories": bloc(m, "categorie"), "tournois": bloc(m, "tournoi"),
+            "annees": annees,
             "plus_gros_rates": [{"date": int(r.date), "tournoi": r.tournoi, "tour": r.tour_tab, "adversaire": r.adversaire,
                                  "victoire": bool(r.victoire), "score": str(r.score),
                                  "proba_joueur": round(float(r.p_joueur) * 100)} for r in rate.itertuples()],
@@ -106,13 +119,16 @@ for tour in ["atp", "wta"]:
 out.sort(key=lambda x: -x["pct_bons"])
 json.dump(out, open(os.path.join(DATA, "stats_joueurs.json"), "w"), ensure_ascii=False, indent=1)
 # Version compacte pour la page : listes [nom, matchs, %, bilan], tournois joués au moins 2 fois (25 au plus)
-def compact(x):
+def compact(x, min_tn=2, max_tn=25):
     y = dict(x)
     for k in ("saisons", "surfaces", "categories", "tournois"):
-        rows = x[k] if k != "tournois" else [r for r in x[k] if r["matchs"] >= 2][:25]
+        if k not in x: continue
+        rows = x[k] if k != "tournois" else [r for r in x[k] if r["matchs"] >= min_tn][:max_tn]
         y[k] = [[r["nom"], r["matchs"], r["pct_bons"], r["bilan"]] for r in rows]
     y["plus_gros_rates"] = [[r["date"], r["tournoi"], r["tour"], r["adversaire"], int(r["victoire"]), r["score"], r["proba_joueur"]]
                             for r in x["plus_gros_rates"]]
+    if "annees" in x:   # sur une saison, on garde tous les tournois joués (15 au plus)
+        y["annees"] = {a: compact(v, 1, 15) for a, v in x["annees"].items()}
     return y
 js = json.dumps([compact(x) for x in out], ensure_ascii=False, separators=(",", ":"))
 open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "page", "joueurs.js"), "w").write(
