@@ -182,6 +182,18 @@ def physique(x):
                                 "ecart": round(float(longs.victoire.sum() - longs.p_joueur.sum()), 1)})
     return rows
 
+def premier_par_categorie(x):
+    """Premier match du tournoi, par catégorie (ATP 250 / 500 / Masters 1000 / Grand Chelem…)."""
+    g = x[x.premier_match]
+    if g.empty: return []
+    out = []
+    for nom, h in g.groupby("categorie"):
+        out.append({"nom": nom, "matchs": int(len(h)), "pct_bons": round(h.victoire.mean() * 100, 1),
+                    "bilan": f"{int(h.victoire.sum())}-{int(len(h) - h.victoire.sum())}",
+                    "ecart": round(float(h.victoire.sum() - h.p_joueur.sum()), 1)})
+    ordre = ["Grand Chelem", "Masters 1000", "WTA 1000", "ATP 500", "WTA 500", "ATP 250", "WTA 250"]
+    return sorted(out, key=lambda r: (ordre.index(r["nom"]) if r["nom"] in ordre else 99, -r["matchs"]))
+
 def retournements(x):
     """[victoires après avoir perdu le 1er set, matchs où il a perdu le 1er set,
         défaites après avoir gagné le 1er set, matchs où il a gagné le 1er set]"""
@@ -231,7 +243,7 @@ for tour in ["atp", "wta"]:
                     "victoires": int(x.victoire.sum()), "attendues": round(float(x.p_joueur.sum()), 1),
                     "service": service_par_surface(x), "moments": moments(x),
                     **dict(zip(("adversaires", "surprises"), adversaires(x))),
-                    "physique": physique(x), "retournements": retournements(x)}
+                    "physique": physique(x), "premier_cat": premier_par_categorie(x), "retournements": retournements(x)}
         def rates(x, n):
             r = x[~x.bon].assign(ecart=lambda z: (z.p_gagnant - .5).abs()).sort_values("ecart", ascending=False).head(n)
             return [{"date": int(q.date), "tournoi": q.tournoi, "tour": q.tour_tab, "adversaire": q.adversaire,
@@ -247,7 +259,7 @@ for tour in ["atp", "wta"]:
             "bons_quand_outsider": round((~m[m.p_joueur <= .5].victoire).mean() * 100, 1) if (m.p_joueur <= .5).any() else None,
             "saisons": sorted(bloc(m, "annee"), key=lambda x: x["nom"]),
             "surfaces": bloc(m, "surf"), "categories": bloc(m, "categorie"), "tournois": bloc(m, "tournoi"),
-            "annees": annees, **{k: v for k, v in chiffres(m).items() if k in ("victoires", "attendues", "service", "moments", "adversaires", "surprises", "physique", "retournements")},
+            "annees": annees, **{k: v for k, v in chiffres(m).items() if k in ("victoires", "attendues", "service", "moments", "adversaires", "surprises", "physique", "premier_cat", "retournements")},
             "plus_gros_rates": [{"date": int(r.date), "tournoi": r.tournoi, "tour": r.tour_tab, "adversaire": r.adversaire,
                                  "victoire": bool(r.victoire), "score": str(r.score),
                                  "proba_joueur": round(float(r.p_joueur) * 100)} for r in rate.itertuples()],
@@ -257,7 +269,7 @@ json.dump(out, open(os.path.join(DATA, "stats_joueurs.json"), "w"), ensure_ascii
 # Version compacte pour la page : listes [nom, matchs, %, bilan], tournois joués au moins 2 fois (25 au plus)
 def compact(x, min_tn=2, max_tn=25):
     y = dict(x)
-    for k in ("saisons", "surfaces", "categories", "tournois", "adversaires", "physique"):
+    for k in ("saisons", "surfaces", "categories", "tournois", "adversaires", "physique", "premier_cat"):
         if k not in x: continue
         rows = x[k] if k != "tournois" else [r for r in x[k] if r["matchs"] >= min_tn][:max_tn]
         y[k] = [[r["nom"], r["matchs"], r["pct_bons"], r["bilan"], r.get("ecart")] for r in rows]

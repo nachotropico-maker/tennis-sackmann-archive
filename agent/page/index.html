@@ -517,7 +517,12 @@ function jPhys(d, per){
       <span class="lab">${esc(r.nom)} <small>${r.matchs} m. · ${esc(r.bilan)} · ${jSigned(r.ecart)} vs attendu</small></span>
       <span class="t" role="img" aria-label="${esc(r.nom)} : ${jFmt(r.pct_bons)} % de victoires"><span style="width:${r.pct_bons}%;background:${(r.ecart || 0) >= 0 ? "var(--good)" : "var(--bad)"}"></span><i style="left:50%"></i></span>
       <span class="p">${jFmt(r.pct_bons)} %</span></div>`).join("")}</div>
-    <p class="note">% de victoires. « Match long » : set décisif joué, ou plus de 2 h 30 (4 h en cinq sets). « Le lendemain » : match suivant dans le même tournoi, joué au plus 2 jours après. Barre verte : mieux que ce que l'agent prévoyait dans ces situations (il tient déjà compte de la fatigue), rouge : moins bien.</p></div>`;
+    ${d.premier_cat && d.premier_cat.length ? `<h3 style="margin-top:16px">Premier match du tournoi, par catégorie${per}</h3>
+    <div class="jbars">${d.premier_cat.map(r => `<div class="jbar${r.matchs < 4 ? " few" : ""}">
+      <span class="lab">${esc(r.nom)} <small>${r.matchs} m. · ${esc(r.bilan)} · ${jSigned(r.ecart)} vs attendu</small></span>
+      <span class="t" role="img" aria-label="${esc(r.nom)} : ${jFmt(r.pct_bons)} % de victoires au premier match"><span style="width:${r.pct_bons}%;background:${(r.ecart || 0) >= 0 ? "var(--good)" : "var(--bad)"}"></span><i style="left:50%"></i></span>
+      <span class="p">${jFmt(r.pct_bons)} %</span></div>`).join("")}</div>` : ""}
+    <p class="note">% de victoires. Premier match du tournoi : son entrée en lice, même au 2e tour quand il est exempté du 1er. « Match long » : set décisif joué, ou plus de 2 h 30 (4 h en cinq sets). « Le lendemain » : match suivant dans le même tournoi, joué au plus 2 jours après. Barre verte : mieux que ce que l'agent prévoyait dans ces situations (il tient déjà compte de la fatigue), rouge : moins bien.</p></div>`;
 }
 function jRet(j, d, per){
   const r = d.retournements; if(!r || !(r[1] + r[3])) return "";
@@ -597,7 +602,7 @@ function jLink(n){
 function jNorm(j){
   const bar = r => Array.isArray(r) ? {nom:r[0], matchs:r[1], pct_bons:r[2], bilan:r[3], ecart:r[4]} : r;
   const out = {...j};
-  ["saisons","surfaces","categories","tournois","adversaires","physique"].forEach(k => out[k] = (j[k] || []).map(bar));
+  ["saisons","surfaces","categories","tournois","adversaires","physique","premier_cat"].forEach(k => out[k] = (j[k] || []).map(bar));
   out.plus_gros_rates = (j.plus_gros_rates || []).map(r => Array.isArray(r) ? {date:r[0], tournoi:r[1], tour:r[2], adversaire:r[3], victoire:!!r[4], score:r[5], proba_joueur:r[6]} : r);
   if(j.annees){ out.annees = {}; Object.keys(j.annees).forEach(a => out.annees[a] = jNorm(j.annees[a])); }
   return out;
