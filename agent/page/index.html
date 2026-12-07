@@ -204,6 +204,8 @@ input[type=search]{border:1px solid var(--line);background:var(--surface);border
 .jmiss{display:grid;gap:6px;margin:0;padding:0;list-style:none}
 .jmiss li{display:flex;justify-content:space-between;gap:10px;font-size:13.5px;border-bottom:1px solid var(--line);padding-bottom:6px}
 .jmiss li span:last-child{color:var(--muted);white-space:nowrap}
+.plink{color:inherit;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.plink:hover{text-decoration-color:var(--accent)}
 .linkbtn{all:unset;cursor:pointer;color:var(--accent);font-size:13px;text-decoration:underline}
 </style>
 </head>
@@ -310,7 +312,7 @@ function card(m){
     : `<span class="res wait">Résultat en attente</span>`;
   const row = (n, p, f, fav) => `<div class="pl">
       <span>${fav ? '<span class="ball" title="Favori du modèle"></span>' : ""}</span>
-      <span class="name ${fav ? "fav" : ""}">${esc(n)}</span>
+      <span class="name ${fav ? "fav" : ""}">${jLink(n)}</span>
       <span class="elo">Elo ${esc(f.elo)}</span>
       <span class="pct">${pct(p)}</span></div>`;
   const pctv = v => v == null ? "–" : v + " %";
@@ -480,6 +482,11 @@ function jDetail(j){
     <div class="jsec"><h3>Les 5 plus grosses erreurs de l'agent</h3>
       <ul class="jmiss">${j.plus_gros_rates.map(m => `<li><span>${m.victoire ? "Victoire" : "Défaite"} contre <b>${esc(m.adversaire)}</b> · ${esc(m.tournoi)} ${esc(m.tour)} · ${esc(m.score)}</span><span>${esc(fmtNum(m.date))} · donné à ${m.proba_joueur} %</span></li>`).join("")}</ul></div>
   </div>`;
+}
+function jSlug(n){ return String(n).normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""); }
+function jLink(n){
+  const id = jSlug(n), j = state.joueurs.find(x => x.id === id);
+  return j ? `<a href="#joueurs" class="plink" data-goj="${esc(id)}" title="Voir les stats de l'agent sur ${esc(n)}">${esc(n)}</a>` : esc(n);
 }
 function jNorm(j){
   const bar = r => Array.isArray(r) ? {nom:r[0], matchs:r[1], pct_bons:r[2], bilan:r[3]} : r;
@@ -733,6 +740,13 @@ function bind(){
   if(p) p.onclick = () => { if(i < state.days.length-1){ state.day = state.days[i+1].date; loadMatches(state.day); } };
   if(n) n.onclick = () => { if(i > 0){ state.day = state.days[i-1].date; loadMatches(state.day); } };
   document.querySelectorAll("[data-j]").forEach(b => b.onclick = () => { state.openJ = state.openJ === b.dataset.j ? null : b.dataset.j; state.allTn = false; render(); const el = document.querySelector(`[data-j="${b.dataset.j}"]`); if(el && state.openJ) el.scrollIntoView({block:"start", behavior:"smooth"}); });
+  document.querySelectorAll("[data-goj]").forEach(a => a.onclick = e => {
+    e.preventDefault();
+    const j = state.joueurs.find(x => x.id === a.dataset.goj); if(!j) return;
+    state.openJ = j.id; state.jq = j.nom; state.allTn = false; state.view = "joueurs";
+    if(location.hash !== "#joueurs") location.hash = "joueurs"; else render();
+    window.scrollTo({top: 0});
+  });
   document.querySelectorAll("[data-js]").forEach(b => b.onclick = () => { state.jsort = b.dataset.js; state.jmax = 30; render(); });
   const jm = document.querySelector("[data-jmore]"); if(jm) jm.onclick = () => { state.jmax += 30; render(); };
   const jq = document.getElementById("jq");
