@@ -87,3 +87,8 @@ Le **tennis est le sujet principal** de la conversation de développement (déci
 - ATP test 2023+ : celui qui débute gagne 61,5 % pour 63,7 % attendus (≈ −2 pts, léger « rouille du 1er match ») ; WTA : 62,9 % pour 62,0 % → pas d'effet.
 - Critère ajouté au modèle : aucun gain global (précision −0,1 pt) → NON adopté. À garder comme contexte ATP (pas d'ajustement automatique).
 - Fiches joueurs : « Premiers tours » remplacé par « Premier match du tournoi (exemptés compris) » + « Matchs suivants, avant les quarts ».
+
+### 08/12 — Next Gen ATP Finals (Reggio de Calabre, 9-13/12) : fiches des 8 joueurs avec Challengers
+- stats_joueurs.py : AVEC_CHALLENGERS (Landaluce, Kouamé, Sakamoto, Cina, Blanch, Kumstat, Schwärzler, Basile) → matchs Challenger + qualifications depuis 2024, prédits par le même modèle (entraîné sur le circuit principal). Catégories « Challenger », « Qualifications », « Next Gen Finals ».
+- Onglet Joueurs : bouton « Next Gen » pour les afficher.
+- Vitesse : éditions passées ≈ +1,5-2 pts au service vs dur moyen (format en sets de 4 jeux) ; Reggio jamais mesuré → saisir les stats du 1er jour dans vitesse_courts.csv.

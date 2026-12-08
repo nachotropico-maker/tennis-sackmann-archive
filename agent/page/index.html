@@ -610,10 +610,10 @@ function jNorm(j){
 function viewJoueurs(){
   if(!state.joueurs.length) return `<div class="empty">Statistiques des joueurs indisponibles pour l'instant.</div>`;
   const q = state.jq.trim().toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
-  let js = state.joueurs.filter(j => (state.tour === "all" || j.circuit.toLowerCase() === state.tour)
+  let js = state.joueurs.filter(j => (state.jsort !== "nextgen" || j.challengers) && (state.tour === "all" || j.circuit.toLowerCase() === state.tour)
     && (!q || j.nom.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").includes(q)));
   const by = {elo:(a,b) => (a.circuit === b.circuit ? 0 : a.circuit < b.circuit ? -1 : 1) * (state.tour === "all" ? 0 : 1) || (a.rang_elo ?? 999) - (b.rang_elo ?? 999),
-              pct:(a,b) => b.pct_bons - a.pct_bons, bas:(a,b) => a.pct_bons - b.pct_bons, matchs:(a,b) => b.matchs - a.matchs}[state.jsort];
+              pct:(a,b) => b.pct_bons - a.pct_bons, nextgen:(a,b) => b.pct_bons - a.pct_bons, bas:(a,b) => a.pct_bons - b.pct_bons, matchs:(a,b) => b.matchs - a.matchs}[state.jsort];
   js = [...js].sort(by);
   if(state.jsort === "pct" || state.jsort === "bas") js = js.filter(j => j.matchs >= 30).concat(js.filter(j => j.matchs < 30));
   const shown = q ? js : js.slice(0, state.jmax);
@@ -621,20 +621,20 @@ function viewJoueurs(){
   return `<p class="note" style="margin:0">Part des matchs où le favori de l'agent a gagné, depuis janvier 2024, pour les 120 premiers du classement Elo de chaque circuit. Le modèle n'a jamais vu ces résultats : il a été réglé sur 2012-2022. Touche un joueur pour voir le détail.</p>
   <div class="toolbar">
     <div style="display:flex;gap:10px;flex-wrap:wrap">${tourSeg()}
-      <div class="seg" role="group" aria-label="Trier">${[["elo","Classement Elo"],["pct","Plus prévisibles"],["bas","Moins prévisibles"],["matchs","Matchs"]].map(([k,l]) => `<button data-js="${k}" aria-pressed="${state.jsort===k}">${l}</button>`).join("")}</div>
+      <div class="seg" role="group" aria-label="Trier">${[["elo","Classement Elo"],["pct","Plus prévisibles"],["bas","Moins prévisibles"],["matchs","Matchs"],["nextgen","Next Gen"]].map(([k,l]) => `<button data-js="${k}" aria-pressed="${state.jsort===k}">${l}</button>`).join("")}</div>
     </div>
     <label for="jq" style="position:absolute;left:-9999px">Chercher un joueur</label>
     <input type="search" id="jq" placeholder="Chercher un joueur…" value="${esc(state.jq)}">
   </div>
   <div class="jlist">${shown.map(j => { const open = state.openJ === j.id; const few = j.matchs < 30; return `<article class="jrow" data-open="${open ? 1 : 0}">
     <button data-j="${esc(j.id)}" aria-expanded="${open}">
-      <span class="jname">${esc(j.nom)}<small>${j.rang_elo ? "n° " + j.rang_elo + " Elo " : ""}${esc(j.circuit)} · ${j.matchs} matchs${few ? " · échantillon réduit" : ""}</small></span>
+      <span class="jname">${esc(j.nom)}<small>${j.rang_elo ? "n° " + j.rang_elo + " Elo " : ""}${esc(j.circuit)} · ${j.matchs} matchs${j.challengers ? " · Challengers et qualifs inclus" : ""}${few ? " · échantillon réduit" : ""}</small></span>
       <span class="jpct" style="color:${jColor(j.pct_bons)}${few ? ";opacity:.6" : ""}">${jFmt(j.pct_bons)}<small> %</small></span>
       <span class="jtrack" aria-hidden="true"><span class="f" style="width:${j.pct_bons}%;background:${jColor(j.pct_bons)}"></span><span class="m" style="left:${j.moyenne_circuit}%"></span></span>
       <span class="jmeta"><span>${jFmt(j.pct_victoires)} % de victoires · favori ${jFmt(j.pct_favori)} % du temps</span><span>${open ? "Fermer ▴" : "Détail ▾"}</span></span>
     </button>${open ? jDetail(j) : ""}</article>`; }).join("") || `<div class="empty">Aucun joueur ne correspond.</div>`}</div>
   ${!q && js.length > shown.length ? `<p style="text-align:center;margin:0"><button class="linkbtn" data-jmore>Voir ${Math.min(30, js.length - shown.length)} joueurs de plus (${js.length - shown.length} restants)</button></p>` : ""}
-  <p class="note">Trait vertical : moyenne de l'agent sur tout le circuit (${atp ? jFmt(atp.moyenne_circuit) + " % ATP" : ""}${wta ? ", " + jFmt(wta.moyenne_circuit) + " % WTA" : ""}). Moins de 30 matchs depuis 2024 : échantillon réduit, à lire avec prudence. Plus un joueur gagne souvent quand il est favori, plus l'agent a raison avec lui.</p>`;
+  <p class="note">Trait vertical : moyenne de l'agent sur tout le circuit (${atp ? jFmt(atp.moyenne_circuit) + " % ATP" : ""}${wta ? ", " + jFmt(wta.moyenne_circuit) + " % WTA" : ""}). Moins de 30 matchs depuis 2024 : échantillon réduit, à lire avec prudence. « Next Gen » : les 8 joueurs des Next Gen ATP Finals 2026, avec leurs matchs Challenger et de qualifications (comparés à la moyenne du circuit principal). Plus un joueur gagne souvent quand il est favori, plus l'agent a raison avec lui.</p>`;
 }
 
 function viewRank(){

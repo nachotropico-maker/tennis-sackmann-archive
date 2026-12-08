@@ -23,7 +23,11 @@ ATP500 = {"rotterdam", "rio de janeiro", "acapulco", "dubai", "barcelona", "hall
 ATP500_DEPUIS_2025 = {"doha", "munich", "dallas"}
 EQUIPES = {"united cup", "laver cup"}
 
-def categorie(niveau, tournoi, annee, tour):
+def categorie(niveau, tournoi, annee, tour, main=True):
+    t0 = str(tournoi).lower()
+    if "next gen" in t0 or "nextgen" in t0: return "Next Gen Finals"
+    if niveau == "C": return "Challenger"
+    if not main: return "Qualifications"
     if tour == "atp" and niveau == "A":
         t = str(tournoi).lower()
         if t in EQUIPES: return "Épreuves par équipes"
@@ -51,20 +55,25 @@ def slug(s):
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
     return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
 
+# Joueurs suivis AVEC leurs matchs Challenger et qualifications (Next Gen ATP Finals 2026, demande du 08/12).
+AVEC_CHALLENGERS = {"atp": ["Martin Landaluce", "Moise Kouame", "Rei Sakamoto", "Federico Cina", "Darwin Blanch",
+                            "Jan Kumstat", "Joel Schwaerzler", "Pierluigi Basile"], "wta": []}
+
 def predictions(tour):
     d = load_all(tour); st = State(tour); rows = []
+    extra = set(AVEC_CHALLENGERS.get(tour, []))
     for r in d.itertuples(index=False):
-        if r.main and r.tourney_date >= 20120101:
+        if (r.main and r.tourney_date >= 20120101) or (r.tourney_date >= DEPUIS and (r.winner_name in extra or r.loser_name in extra)):
             f, _, _, _ = st.features(r.winner_id, r.loser_id, r.surf, r.mdate, r.best_of, r.round, r.tourney_level,
                                      tourney_country(r.tourney_name), r.tourney_name)
             rows.append({"date": int(r.tourney_date), "tournoi": r.tourney_name, "niveau": str(r.tourney_level), "surface": r.surf,
-                         "tour_tab": r.round, "score": r.score, "gagnant": r.winner_name, "perdant": r.loser_name,
+                         "tour_tab": r.round, "score": r.score, "gagnant": r.winner_name, "perdant": r.loser_name, "main": bool(r.main),
                          "best_of": r.best_of, "w_rank": r.winner_rank, "l_rank": r.loser_rank, "jour": int(r.mdate), "minutes": r.minutes,
                          **{c: getattr(r, c) for c in STATS}, **f})
         st.update(r)
     X = pd.DataFrame(rows)
     rng = np.random.default_rng(1); flip = rng.random(len(X)) < .5; s = np.where(flip, -1., 1.); y = (~flip).astype(int)
-    tr = (X.date <= 20221231).values
+    tr = ((X.date <= 20221231) & X.main).values
     lr = LogisticRegression(fit_intercept=False, C=.5, max_iter=3000).fit((X[FEATURES].values * s[:, None])[tr], y[tr])
     X["p_gagnant"] = 1 / (1 + np.exp(-(X[FEATURES].values @ lr.coef_[0])))
     return X[X.date >= DEPUIS]
@@ -211,7 +220,11 @@ def bloc(m, key):
 out = []
 for tour in ["atp", "wta"]:
     noms = joueurs(tour)
-    P = predictions(tour)
+    extra = AVEC_CHALLENGERS.get(tour, [])
+    rangs = {n: r for r, n in noms}
+    noms = noms + [(None, n) for n in extra if n not in rangs]
+    PA = predictions(tour)
+    P = PA[PA.main]
     moy = round(float((P.p_gagnant > .5).mean() * 100), 1)
     ps = P.score.map(premier_set); moy_remontee = round(float((ps == -1).sum() / (ps != 0).sum() * 100), 1)
     Pc = P.assign(victoire=True, surf=P.surface.map(SURF).fillna("Autre"))
@@ -220,14 +233,15 @@ for tour in ["atp", "wta"]:
     ml = service_par_surface(cotes(Pl))
     moy_service = {k: [round((a + b) / 2, 1) if a is not None and b is not None else None for a, b in zip(moy_service[k], ml[k])] for k in moy_service}
     for rang, j in noms:
-        m = P[(P.gagnant == j) | (P.perdant == j)].copy()
+        src = PA if j in extra else P
+        m = src[(src.gagnant == j) | (src.perdant == j)].copy()
         if m.empty:
             continue
         m["victoire"] = m.gagnant == j
         m["p_joueur"] = m.p_gagnant.where(m.victoire, 1 - m.p_gagnant)
         m["bon"] = m.p_gagnant > .5
         m["annee"] = (m.date // 10000).astype(str)
-        m["categorie"] = [categorie(n, t, d // 10000, tour) for n, t, d in zip(m.niveau, m.tournoi, m.date)]
+        m["categorie"] = [categorie(n, t, d // 10000, tour, mn) for n, t, d, mn in zip(m.niveau, m.tournoi, m.date, m.main)]
         m["tournoi"] = m.tournoi.map(lambda t: nom_tournoi(t, tour))
         m["surf"] = m.surface.map(SURF).fillna("Autre")
         m["adversaire"] = m.perdant.where(m.victoire, m.gagnant)
@@ -252,7 +266,7 @@ for tour in ["atp", "wta"]:
                       "tournois": bloc(x, "tournoi"), "plus_gros_rates": rates(x, 3)} for a, x in m.groupby("annee")}
         rate = m[~m.bon].assign(ecart=lambda x: (x.p_gagnant - .5).abs()).sort_values("ecart", ascending=False).head(5)
         out.append({
-            "id": slug(j), "nom": j, "rang_elo": rang, "circuit": tour.upper(), "depuis": DEPUIS,
+            "id": slug(j), "nom": j, "rang_elo": rang, "challengers": j in extra, "circuit": tour.upper(), "depuis": DEPUIS,
             "moyenne_circuit": moy, "moyenne_service": moy_service, "moyenne_remontee": moy_remontee, "matchs": int(len(m)), "pct_bons": round(m.bon.mean() * 100, 1),
             "pct_victoires": round(m.victoire.mean() * 100, 1), "pct_favori": round((m.p_joueur > .5).mean() * 100, 1),
             "bons_quand_favori": round(m[m.p_joueur > .5].victoire.mean() * 100, 1) if (m.p_joueur > .5).any() else None,
