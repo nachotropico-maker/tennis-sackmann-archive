@@ -49,3 +49,7 @@ date,id,tour,tournoi,joueur_a,joueur_b,proba_a,proba_modele,ajustement,vainqueur
 2026-11-28,2026-11-28-atp-davis-norrie-jodar,atp,Coupe Davis,Cameron Norrie,Rafael Jodar,0.334,0.334,0,Rafael Jodar,6-2 7-5
 2026-11-29,2026-11-29-atp-davis-musetti-jodar,atp,Coupe Davis,Lorenzo Musetti,Rafael Jodar,0.547,0.547,0,Lorenzo Musetti,6-7(4) 6-2 6-1
 2026-11-29,2026-11-29-atp-davis-cobolli-alcaraz,atp,Coupe Davis,Flavio Cobolli,Carlos Alcaraz,0.07,0.07,0,Carlos Alcaraz,6-2 7-6(4)
+2026-12-09,2026-12-09-atp-next-gen-finals-kouame-basile,atp,Next Gen Finals,Moise Kouame,Pierluigi Basile,0.76,0.76,0,Moise Kouame,2-4 2-4 4-1 4-3(9) 4-3(7)
+2026-12-09,2026-12-09-atp-next-gen-finals-sakamoto-kumstat,atp,Next Gen Finals,Rei Sakamoto,Jan Kumstat,0.625,0.625,0,Jan Kumstat,4-1 4-1 4-1
+2026-12-09,2026-12-09-atp-next-gen-finals-cina-blanch,atp,Next Gen Finals,Federico Cina,Darwin Blanch,0.577,0.577,0,Darwin Blanch,2-4 4-2 4-2 4-3(5)
+2026-12-09,2026-12-09-atp-next-gen-finals-landaluce-schwaerzler,atp,Next Gen Finals,Martin Landaluce,Joel Schwaerzler,0.626,0.626,0,Martin Landaluce,4-1 4-2 4-2
