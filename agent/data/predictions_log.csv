@@ -61,3 +61,5 @@ date,id,tour,tournoi,joueur_a,joueur_b,proba_a,proba_modele,ajustement,vainqueur
 2026-12-11,2026-12-11-atp-next-gen-finals-kouame-sakamoto,atp,Next Gen Finals,Moise Kouame,Rei Sakamoto,0.402,0.402,0,Rei Sakamoto,4-3(4) 4-2 4-1
 2026-12-11,2026-12-11-atp-next-gen-finals-landaluce-cina,atp,Next Gen Finals,Martin Landaluce,Federico Cina,0.577,0.607,-3,Martin Landaluce,4-3(9) 4-0 4-3(3)
 2026-12-11,2026-12-11-atp-next-gen-finals-blanch-schwaerzler,atp,Next Gen Finals,Darwin Blanch,Joel Schwaerzler,0.547,0.547,0,Darwin Blanch,4-1 2-4 4-3(5) 4-3(5)
+2026-12-12,2026-12-12-atp-next-gen-finals-landaluce-sakamoto,atp,Next Gen Finals,Martin Landaluce,Rei Sakamoto,0.472,0.472,0,Martin Landaluce,4-0 3-4(4) 4-2 4-3(4)
+2026-12-12,2026-12-12-atp-next-gen-finals-kumstat-blanch,atp,Next Gen Finals,Jan Kumstat,Darwin Blanch,0.604,0.604,0,Darwin Blanch,1-4 4-1 4-3(7) 4-2

@@ -1,15 +1,15 @@
 {
  "global": {
-  "matchs": 58,
+  "matchs": 60,
   "reussis": 46,
-  "taux": 0.793,
-  "brier": 0.1729
+  "taux": 0.767,
+  "brier": 0.1778
  },
  "atp": {
-  "matchs": 50,
+  "matchs": 52,
   "reussis": 40,
-  "taux": 0.8,
-  "brier": 0.1601
+  "taux": 0.769,
+  "brier": 0.1663
  },
  "wta": {
   "matchs": 8,
@@ -164,20 +164,27 @@
    "reussis": 4,
    "taux": 1.0,
    "brier": 0.1477
+  },
+  {
+   "date": "2026-12-12",
+   "matchs": 2,
+   "reussis": 0,
+   "taux": 0.0,
+   "brier": 0.3218
   }
  ],
  "calibration": [
   {
    "tranche": "50–60 %",
-   "matchs": 19,
-   "annonce": 0.55,
-   "reel": 0.737
+   "matchs": 20,
+   "annonce": 0.549,
+   "reel": 0.7
   },
   {
    "tranche": "60–70 %",
-   "matchs": 19,
-   "annonce": 0.648,
-   "reel": 0.789
+   "matchs": 20,
+   "annonce": 0.646,
+   "reel": 0.75
   },
   {
    "tranche": "70–80 %",
@@ -193,9 +200,9 @@
   }
  ],
  "modele_seul": {
-  "matchs": 58,
-  "taux": 0.793,
-  "brier": 0.1728
+  "matchs": 60,
+  "taux": 0.767,
+  "brier": 0.1777
  },
  "ajustements": {
   "matchs": 5,
